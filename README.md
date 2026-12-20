@@ -10,7 +10,7 @@ This repository holds data and the pipeline that builds it, nothing else.
 
 | Election | Office | Level | Source |
 |---|---|---|---|
-| 2022 | President | County, diaspora, national | IEBC Form 34C, 15 August 2022 |
+| 2022 | President | County, diaspora, national | IEBC Form 34C, 15 August 2022; candidates from Gazette Notice 7995 |
 | 2022 | Governor, senator, woman rep, MP | Winners with party and votes | Gazette Notices 9949, 9950, 9951, 9955, 10535 |
 | 2022 | Register of voters | Ward, constituency, county, prison and diaspora polling stations | Gazette Notice 7290, 21 June 2022 |
 | 2017 (26 Oct) | President | County, diaspora, national | IEBC Data Report of 2017 Elections |

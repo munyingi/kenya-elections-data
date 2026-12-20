@@ -15,6 +15,7 @@ sources:
 extract:
 	$(PY) pipeline/extract/iebc_2022_register.py
 	$(PY) pipeline/extract/iebc_2022_form34c.py
+	$(PY) pipeline/extract/iebc_2022_candidates.py
 	$(PY) pipeline/extract/iebc_2022_gazette_winners.py
 	$(PY) pipeline/extract/iebc_2017_form34c.py
 	$(PY) pipeline/extract/iebc_2017_fresh_president.py --write

@@ -129,6 +129,16 @@ def _():
     return (n["William Samoei Ruto"], n["Raila Odinga"]) == (7176141, 6942930), n.to_dict()
 
 
+@check("President 2022", "Gazette Notice 7995 lists the four candidates with the parties used in the tables")
+def _():
+    c = b("iebc_2022_presidential_candidates.csv")
+    ref = pd.read_csv(REF / "presidential_candidates.csv")
+    ref = ref[ref.election_id == "2022-08-09-general"]
+    got = {f"{r.other_names} {r.surname}".split()[-1]: r.abbreviation for r in c.itertuples()}
+    want = {r.column_key.split("_")[0].capitalize(): r.party for r in ref.itertuples()}
+    return len(c) == 4 and got == want, f"gazette {got}; tables {want}"
+
+
 @check("Winners 2022", "Gazette notices give one winner for each of 47 governors, 47 senators, 47 woman reps and 290 MPs, all named")
 def _():
     w = g("winners")
