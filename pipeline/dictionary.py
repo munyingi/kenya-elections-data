@@ -25,11 +25,13 @@ TABLES = {
         "constituency_code": "Constituency the ward is in.",
         "county_code": "County the ward is in.",
     }),
-    "constituencies_1997_2007": ("The 210 constituencies used from 1997 to 2007. Their codes and boundaries do not match today's.", {
+    "constituencies_1997_2007": ("The 210 constituencies used from 1997 to 2007, each placed in one of today's 47 counties. Their codes and boundaries do not match today's constituencies.", {
         "constituency_code": "ECK code, 1 to 210.",
         "name_1997": "Name as printed in the ECK 1997 report.",
         "province": "Province, from the ECK's own grouping of codes.",
         "name_2007": "Name as printed on the ECK 2007 results sheets.",
+        "county_code": "Today's county the constituency lies in (the counties are the 1992 districts).",
+        "county_match": "same name as a 2012 constituency, or set by hand; either way the county lies in the same former province.",
     }),
     "register_2022": ("Registered voters for the 2022 election at every level printed in Gazette Notice 7290.", {
         "unit_level": "county, constituency, ward, prison_polling_station or diaspora_polling_station.",
@@ -41,11 +43,33 @@ TABLES = {
         "source_id": "Document in sources/sources.json.",
         "source_page": "PDF page.",
     }),
+    "register_2026": ("Registered voters at 8 December 2026 by county and constituency, by age band and sex. IEBC status figures "
+                      "(press release PR050/151226), not a certified register.", {
+        "as_at": "Date of the figures.",
+        "unit_level": "county or constituency.",
+        "unit_code": "County or constituency code.",
+        "unit_name": "Usual name (see counties and constituencies).",
+        "county_code": "County.",
+        "age18_35_male": "Registered men aged 18 to 35.", "age18_35_female": "Registered women aged 18 to 35.",
+        "age18_35_others": "Aged 18 to 35, sex recorded as others.", "age18_35_total": "All registered voters aged 18 to 35.",
+        "age36plus_male": "Registered men aged 36 and over.", "age36plus_female": "Registered women aged 36 and over.",
+        "age36plus_others": "Aged 36 and over, sex recorded as others.", "age36plus_total": "All registered voters aged 36 and over.",
+        "total": "All registered voters.",
+        "source_id": "Document in sources/sources.json.", "source_page": "PDF page.",
+    }),
+    "registration_drive_2026": ("New voters, transfers and changes of particulars by county in the Enhanced Continuous Voter "
+                                "Registration Phase 1, 30 March to 28 April 2026 (press release PR028/300426).", {
+        "period_start": "First day of the drive.", "period_end": "Last day of the drive.",
+        "county_code": "County.", "county_name": "Usual name.",
+        "enrolments": "New voters registered.", "transfers": "Voters who moved their registration into the county.",
+        "changes_of_particulars": "Registered voters whose details were changed.",
+        "source_id": "Document in sources/sources.json.", "source_page": "PDF page.",
+    }),
     "results": ("Votes for every candidate in every unit: one row per candidate per unit per office per election.", {
         "election_id": "See elections.",
-        "office": "president, governor, senator, woman_rep or mp.",
-        "unit_level": "county, constituency, province, constituency_1997_2007 or diaspora.",
-        "unit_code": "County or constituency code at that level; province code 1 to 8; 0 for the diaspora.",
+        "office": "president, governor, senator, woman_rep, mp or mca.",
+        "unit_level": "county, constituency, ward, province, constituency_1997_2007 or diaspora.",
+        "unit_code": "County, constituency or ward code at that level; province code 1 to 8; 0 for the diaspora.",
         "unit_name": "Name of the unit.",
         "county_code": "County, where the unit is in one (2013 onwards).",
         "candidate": "Cleaned name. Presidential candidates use the full name from the candidate list.",
@@ -53,7 +77,7 @@ TABLES = {
         "party": "Cleaned party label: the abbreviation where the source gives one, else the full name. Empty when it could not be resolved.",
         "party_as_printed": "Party exactly as extracted.",
         "party_rule": "Which cleaning rule set the party (see party_aliases).",
-        "votes": "Votes as printed.",
+        "votes": "Votes as printed. Empty only where the figure could not be read (2017 MCAs, flagged).",
         "source_id": "Document in sources/sources.json.",
         "source_page": "Page or section in that document.",
         "quality_flags": "Every cleaning rule applied to this row.",
@@ -66,19 +90,19 @@ TABLES = {
         "rejected": "Rejected ballots as printed.",
         "valid_printed": "Valid votes as printed.",
         "valid_sum_of_candidates": "Sum of the candidates' votes in results.",
-        "status": "adds up; form does not add up; sheet does not add up; votes only; no poll held; blank on the form; blank sheet; "
-                  "no page in the ECK file.",
+        "status": "adds up; form does not add up; sheet does not add up; votes only; votes not read for some candidates; no poll held; "
+                  "blank on the form; blank sheet; no page in the ECK file.",
         "source_id": "Document in sources/sources.json.", "source_page": "Page or section.",
         "note": "Anything specific to this unit.",
     }),
-    "winners": ("Who was elected in each county and constituency: governors, senators, woman reps and MPs in 2013, 2017 and 2022.", {
-        "election_id": "See elections.", "office": "governor, senator, woman_rep or mp.",
-        "unit_level": "county or constituency.", "unit_code": "Code.", "unit_name": "Name.", "county_code": "County.",
+    "winners": ("Who was elected: governors, senators, woman reps and MPs in 2013, 2017 and 2022; MCAs (ward representatives) in 2013 and 2017.", {
+        "election_id": "See elections.", "office": "governor, senator, woman_rep, mp or mca.",
+        "unit_level": "county, constituency or ward.", "unit_code": "Code.", "unit_name": "Name.", "county_code": "County.",
         "winner": "Name. 2022: as printed in the gazette, surname first; for governors the governor's and deputy's names together. "
-                  "2013 MPs: full name from Gazette Notice 3159.",
+                  "2013 MPs: full name from Gazette Notice 3159. MCAs: 2013 as in the gazette schedule; 2017 as printed, surname first.",
         "party": "Cleaned party label.", "party_as_printed": "Party as printed.",
-        "votes": "Winner's votes.", "declared": "2022 only: when declared.", "elected_unopposed": "True where there was one candidate.",
-        "method": "How the winner is known: a gazette notice, or most votes in the results table.",
+        "votes": "Winner's votes (empty for 2013 MCAs: the schedule prints none).", "declared": "2022 only: when declared.", "elected_unopposed": "True where there was one candidate.",
+        "method": "How the winner is known: a gazette notice or schedule, or most votes in the results table.",
         "source_id": "Document in sources/sources.json.", "line_as_printed": "2022 only: the gazette line, unchanged.",
         "quality_flags": "Cleaning rules applied.",
         "winner_in_results_table": "2013 MPs only: the name as extracted from the results table.",

@@ -180,13 +180,14 @@ def _():
     return all(v == 0 for v in diff.values()), f"differences {diff}"
 
 
-@check("Other offices 2013 and 2017", "Every unit has candidates and exactly one winner (47 counties; 290 MPs in 2013, 289 in 2017)")
+@check("Other offices 2013 and 2017", "One winner per unit: 47 counties; 290 MPs in 2013, 289 in 2017; MCAs 1,438 wards in 2013, 1,439 in 2017")
 def _():
     w = g("winners")
     w = w[w.election_id.isin(["2013-03-04-general", "2017-08-08-general"])]
     counts = w.groupby(["election_id", "office"]).size().to_dict()
     expect = {(e, o): 47 for e in ("2013-03-04-general", "2017-08-08-general") for o in ("governor", "senator", "woman_rep")}
-    expect |= {("2013-03-04-general", "mp"): 290, ("2017-08-08-general", "mp"): 289}
+    expect |= {("2013-03-04-general", "mp"): 290, ("2017-08-08-general", "mp"): 289,
+               ("2013-03-04-general", "mca"): 1438, ("2017-08-08-general", "mca"): 1439}
     dup = int(w.duplicated(["election_id", "office", "unit_code"]).sum())
     return counts == expect and dup == 0, f"{counts}; {dup} duplicates"
 
@@ -194,7 +195,7 @@ def _():
 @check("MPs 2013", "Seats per party from the results table match Gazette Notice 3159 for all 290 seats")
 def _():
     q = g("quality_flags")
-    mism = q[(q.table == "winners") & (q.election_id == "2013-03-04-general")]
+    mism = q[(q.table == "winners") & (q.election_id == "2013-03-04-general") & q.record.str.startswith("mp,")]
     w = g("winners")
     w = w[(w.election_id == "2013-03-04-general") & (w.office == "mp")]
     return len(mism) == 0 and w.winner.notna().all(), f"{len(mism)} party disagreements; {int(w.winner.isna().sum())} unnamed"
@@ -272,19 +273,151 @@ def _():
     return (a, c) == (210, 210), f"1997 {a}, 2002 {c}"
 
 
+
+# ----------------------------------------------------------------------------- County assemblies (MCAs)
+
+PARTY_KEY = lambda n: re.sub(r"[^A-Z]", "", str(n).upper())[:18]
+
+
+@check("MCAs 2017", "11,846 candidates in 1,447 wards; running numbers 1 to 11,848 with none repeated")
+def _():
+    m = b("iebc_2017_mca_results.csv")
+    ok = (len(m), m.ward_code.nunique(), m.no.is_unique, int(m.no.max())) == (11846, 1447, True, 11848)
+    return ok, f"{len(m)} candidates, {m.ward_code.nunique()} wards, max number {m.no.max()}"
+
+
+@check("MCAs 2017", "Winners per party against the report's Table 8 (1,448 seats): 14 parties differ, as listed")
+def _():
+    t8 = b("iebc_2017_mca_seats_table8.csv")
+    want = {}
+    for r in t8.itertuples():
+        k = PARTY_KEY("INDEPENDENT" if r.party_as_printed.strip().upper().startswith("INDEPENDENT") else r.party_as_printed)
+        want[k] = want.get(k, 0) + r.seats
+    w = g("winners")
+    w = w[(w.election_id == "2017-08-08-general") & (w.office == "mca")]
+    got = w.party_as_printed.map(PARTY_KEY).value_counts().to_dict()
+    diff = {k: (want.get(k, 0), got.get(k, 0)) for k in sorted(set(want) | set(got)) if want.get(k, 0) != got.get(k, 0)}
+    expect = {"CHAMACHAMASHINANI": (11, 12), "CHAMACHAUZALENDO": (1, 2), "FEDERALPARTYOFKENY": (3, 2), "FORUMFORRESTORATIO": (46, 48),
+              "FRONTIERALLIANCEPA": (5, 6), "JUBILEEPARTY": (582, 581), "KENYAAFRICANNATION": (37, 35), "MAENDELEOCHAPCHAPP": (22, 21),
+              "NATIONALRAINBOWCOA": (25, 24), "ORANGEDEMOCRATICMO": (339, 338), "PARTYOFNATIONALUNI": (27, 24),
+              "THELABOURPARTYOFKE": (4, 2), "THENATIONALVISIONP": (3, 2), "WIPERDEMOCRATICMOV": (84, 83)}
+    return sum(want.values()) == 1448 and diff == expect, f"Table 8 {sum(want.values())} seats, winners {len(w)}; (table, winners): {diff}"
+
+
+@check("MCAs 2017", "No winner where the source prints a tie (Abothuguchi Central) or some votes could not be read (7 wards)")
+def _():
+    u = g("result_units")
+    u = u[(u.election_id == "2017-08-08-general") & (u.office == "mca")]
+    w = g("winners")
+    w = w[(w.election_id == "2017-08-08-general") & (w.office == "mca")]
+    none = sorted(set(u.unit_code.astype(int)) - set(w.unit_code.astype(int)))
+    partial = int((u.status == "votes not read for some candidates").sum())
+    return len(none) == 8 and partial == 7, f"{len(none)} wards without a winner ({partial} with unread votes): {none}"
+
+
+@check("MCAs 2013", "Gazette schedule: 1,438 of 1,450 wards; winners per party against section 12.6, differences as listed")
+def _():
+    s126 = b("iebc_2013_mca_seats_section126.csv")
+    want = dict(zip(s126.party_as_printed, s126.seats))
+    w = g("winners")
+    w = w[(w.election_id == "2013-03-04-general") & (w.office == "mca")]
+    got = w.party_as_printed.fillna("(not read)").value_counts().to_dict()
+    diff = {k: (want.get(k, 0), got.get(k, 0)) for k in sorted(set(want) | set(got)) if want.get(k, 0) != got.get(k, 0)}
+    expect = {"(not read)": (0, 5), "Forum For Restoration of Democracy-Kenya": (41, 39), "Orange Democratic Movement": (382, 377),
+              "The National Alliance": (353, 351), "United Republican Party": (248, 243)}
+    return len(w) == 1438 and sum(want.values()) == 1447 and diff == expect, f"{len(w)} winners; section 12.6 {sum(want.values())}; {diff}"
+
+
+# ----------------------------------------------------------------------------- 2026 registration
+
+
+REG26 = ["age18_35_male", "age18_35_female", "age18_35_others", "age18_35_total",
+         "age36plus_male", "age36plus_female", "age36plus_others", "age36plus_total", "total"]
+
+
+@check("Register 2026", "47 counties and 290 constituencies; every row adds up across sex and age")
+def _():
+    bad, n = 0, {}
+    for lvl in ("county", "constituency"):
+        t = b(f"iebc_2026_register_{lvl}.csv")
+        n[lvl] = len(t)
+        bad += int(((t.age18_35_male + t.age18_35_female + t.age18_35_others != t.age18_35_total)
+                    | (t.age36plus_male + t.age36plus_female + t.age36plus_others != t.age36plus_total)
+                    | (t.age18_35_total + t.age36plus_total != t.total)).sum())
+    return n == {"county": 47, "constituency": 290} and bad == 0, f"{n}; {bad} rows do not add up"
+
+
+@check("Register 2026", "Constituencies add up to every county in every column; names match the 2022 register")
+def _():
+    c, k = b("iebc_2026_register_constituency.csv"), b("iebc_2026_register_county.csv")
+    diff = (c.groupby("county_code")[REG26].sum() - k.set_index("county_code")[REG26]).abs().sum().sum()
+    key = lambda x: re.sub(r"[^A-Z]", "", str(x).upper())
+    names = c.merge(g("constituencies"), on="constituency_code")
+    off = int((names.constituency_name_as_printed.map(key) != names.constituency_name.map(key)).sum())
+    off += int((names.county_code_x != names.county_code_y).sum())
+    return diff == 0 and off == 0, f"total difference {diff}; {off} names or counties differ"
+
+
+@check("Register 2026", "Counties are 16,774 short of the printed GRAND TOTAL (25,442,749), the same gap under both annexes")
+def _():
+    k, t = b("iebc_2026_register_county.csv"), b("iebc_2026_register_printed_totals.csv")
+    same = (t[REG26].nunique() == 1).all()
+    gap = {c: int(t[c].iloc[0] - k[c].sum()) for c in REG26}
+    expect = {"age18_35_male": 2257, "age18_35_female": 786, "age18_35_others": 0, "age18_35_total": 3043,
+              "age36plus_male": 10490, "age36plus_female": 3241, "age36plus_others": 0, "age36plus_total": 13731, "total": 16774}
+    return same and gap == expect, f"printed minus counties: {gap}"
+
+
+@check("Register 2026", "The release's own arithmetic: 2022 register plus new voters equals the total; the new voters add up by period")
+def _():
+    p = printed("register-2026-12-08")
+    reg22 = b("iebc_2022_register_printed_totals.csv").set_index("schedule").total
+    ok = (p["registered_2022"] + p["new_since_2025_09_29"] == p["registered"]
+          and p["cvr_2025_09_29_to_2026_03_30"] + p["ecvr_phase1"] + p["cvr_2026_05_to_12_08"] == p["new_since_2025_09_29"]
+          and int(reg22[3] + reg22[4] + reg22[5]) == p["registered_2022"]
+          and int(b("iebc_2026_register_printed_totals.csv").total.iloc[0]) == p["registered"])
+    return ok, f"{p['registered_2022']:,} + {p['new_since_2025_09_29']:,} = {p['registered']:,}"
+
+
+@check("Registration drive 2026", "47 county rows add up to the printed Total; enrolments equal the release's own figure")
+def _():
+    c, t = b("iebc_2026_ecvr_phase1_county.csv"), b("iebc_2026_ecvr_phase1_printed_totals.csv").iloc[0]
+    cols = ["enrolments", "transfers", "changes_of_particulars"]
+    diff = {x: int(c[x].sum() - t[x]) for x in cols}
+    p, q = printed("ecvr-2026-phase1"), printed("register-2026-12-08")
+    ok = (len(c) == 47 and all(v == 0 for v in diff.values()) and int(t.enrolments) == p["ecvr_phase1"] == q["ecvr_phase1"]
+          and p["cvr_at_iebc_offices"] + p["ecvr_phase1"] == p["new_voters_2025_09_29_to_2026_04_28"])
+    return ok, f"{len(c)} counties; differences {diff}; enrolments {int(t.enrolments):,}"
+
+
+# ----------------------------------------------------------------------------- 1997 to 2007 constituencies in today's counties
+
+
+@check("Counties for 1997 to 2007", "All 210 old constituencies placed in a county of the same former province; every county gets one")
+def _():
+    c = g("constituencies_1997_2007")
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    from build import county_province
+    wrong = int((c.county_code.map(county_province) != c.province).sum())
+    how = c.county_match.value_counts().to_dict()
+    return len(c) == 210 and wrong == 0 and c.county_code.nunique() == 47, f"{how}; {wrong} in the wrong province"
+
+
 # ----------------------------------------------------------------------------- gold integrity
 
 
-@check("Gold tables", "No duplicate candidate rows; votes are whole and not negative")
+@check("Gold tables", "No duplicate candidate rows; votes are whole and not negative; empty only for the 19 unread 2017 MCA figures")
 def _():
     r = g("results")
     named = r[r.candidate.notna()]
     dup = int(named.duplicated(["election_id", "office", "unit_level", "unit_code", "candidate", "party_as_printed"]).sum())
     neg = int((r.votes < 0).sum())
-    return dup == 0 and neg == 0 and r.votes.notna().all(), f"{dup} duplicates, {neg} negative"
+    empty = r[r.votes.isna()]
+    ok_empty = len(empty) == 19 and set(empty.office) == {"mca"} and empty.quality_flags.str.contains("fallback pattern").all()
+    return dup == 0 and neg == 0 and ok_empty, f"{dup} duplicates, {neg} negative, {len(empty)} empty"
 
 
-@check("Gold tables", "Every county and constituency code in the results exists in the unit tables")
+@check("Gold tables", "Every county, constituency and ward code in the results exists in the unit tables")
 def _():
     r = g("results")
     counties = set(g("counties").county_code)
@@ -292,7 +425,8 @@ def _():
     bad_c = set(r.county_code.dropna()) - counties
     k = r[r.unit_level == "constituency"].unit_code.astype(int)
     bad_k = set(k) - cons
-    return not bad_c and not bad_k, f"unknown counties {sorted(bad_c)}; unknown constituencies {sorted(bad_k)}"
+    bad_w = set(r[r.unit_level == "ward"].unit_code.astype(int)) - set(g("wards").ward_code)
+    return not bad_c and not bad_k and not bad_w, f"unknown counties {sorted(bad_c)}; constituencies {sorted(bad_k)}; wards {sorted(bad_w)}"
 
 
 @check("Gold tables", "Each unit's candidate rows add up to its valid_sum_of_candidates")

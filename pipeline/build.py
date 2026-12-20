@@ -434,6 +434,164 @@ def national_president(cands, units, pc):
     return df.drop(columns=["_d", "_v"]).reset_index(drop=True)
 
 
+
+# ------------------------------------------------------------------------------------------------
+# County assembly (MCA): 2017 results for every candidate, 2013 winners
+# ------------------------------------------------------------------------------------------------
+
+def _letters(x: str) -> list[str]:
+    return re.sub(r"[^A-Z ]", " ", str(x).upper()).split()
+
+
+def results_mca_2017(cands, units, winners, wards, F):
+    """IEBC Data Report 2017, section 5.7. Ward names come from the 2022 register (codes unchanged since 2012)."""
+    eid, src, page = "2017-08-08-general", "iebc-2017-data-report", "section 5.7"
+    wname = dict(zip(wards.ward_code, wards.ward_name))
+    by_ward: dict[int, list[dict]] = {}
+    for r in rcsv(BRONZE / "iebc_2017_mca_results.csv"):
+        by_ward.setdefault(int(r["ward_code"]), []).append(r)
+    for code in sorted(by_ward):
+        rs = sorted(by_ward[code], key=lambda r: int(r["no"]))
+        name, cc = wname[code], int(rs[0]["county_code"])
+        full, printed_ward = _letters(name), _letters(rs[0]["ward"])
+        tail = full[len(printed_ward):] if len(full) > len(printed_ward) and full[:len(printed_ward)] == printed_ward else []
+        rows = []
+        for r in rs:
+            flags, raw = [], r["name"]
+            words = raw.split()
+            if tail and len(words) > len(tail) and _letters(" ".join(words[-len(tail):])) == tail:
+                raw = " ".join(words[:-len(tail)])
+                flags.append("name: end of a wrapped ward name removed")
+            person, fl = clean.clean_person(raw)
+            flags += fl
+            party, rule = clean.clean_party(r["party_abbr"], 2017)
+            if rule not in ("as printed", "not printed"):
+                flags.append(f"party: {rule}")
+            if r["flag"]:
+                flags.append(r["flag"])
+            rows.append(cand_row(eid, "mca", "ward", code, name, cc, person, r["party"], num(r["votes"]), src, page, flags,
+                                 person_printed=r["name"], party=party, party_rule="abbreviation printed in the source"
+                                 if rule == "as printed" else rule))
+        cands.extend(rows)
+        complete = all(x["votes"] is not None for x in rows)
+        s = sum(x["votes"] for x in rows) if complete else None
+        units.append(unit_row(eid, "mca", "ward", code, name, cc, None, None, None, None, s,
+                              "votes only" if complete else "votes not read for some candidates", src, page,
+                              note="The source prints candidate votes only." if complete else
+                              "Some vote figures sit in a broken row layout and could not be read; no winner is derived."))
+        if not complete:
+            F.add("results_units", eid, f"mca, {name}", "Vote figures for some candidates could not be read from the report's row layout.",
+                  "Candidates kept with empty votes; no winner derived.", src)
+            continue
+        top = max(x["votes"] for x in rows)
+        tops = [x for x in rows if x["votes"] == top]
+        if len(tops) > 1:
+            F.add("winners", eid, f"mca, {name}", f"Two candidates are printed with {top:,} votes each.",
+                  "No winner derived from the results table.", src)
+            continue
+        t = tops[0]
+        winners.append({"election_id": eid, "office": "mca", "unit_level": "ward", "unit_code": code, "unit_name": name,
+                        "county_code": cc, "winner": t["candidate"], "party": t["party"], "party_as_printed": t["party_as_printed"],
+                        "votes": t["votes"], "declared": "", "elected_unopposed": len(rows) == 1,
+                        "method": "most votes in the results table", "source_id": src, "line_as_printed": "",
+                        "quality_flags": t["quality_flags"]})
+
+
+def _hyphen(x: str) -> str:
+    return re.sub(r"\s*-\s*", "-", re.sub(r"\s+", " ", x.strip().upper()))
+
+
+def winners_mca_2013(winners, wards, F):
+    """Gazette schedule of County Assembly Ward Representatives, as reproduced in IEBC 2013 Election Data."""
+    eid, src = "2013-03-04-general", "iebc-2013-election-data"
+    wname = dict(zip(wards.ward_code, wards.ward_name))
+    abbr = {_hyphen(k): v for k, v in clean.GAZETTE_2013_ABBR.items()}
+    seen = set()
+    for r in rcsv(BRONZE / "iebc_2013_mca_winners.csv"):
+        code = int(r["ward_code"])
+        seen.add(code)
+        full = r["party"].strip()
+        party = abbr.get(_hyphen(full), _hyphen(full)) if full else None
+        flags = ["party: could not be read from the schedule"] if not full else []
+        if not full:
+            F.add("winners", eid, f"mca, {wname[code]}", "The party in this schedule row could not be read (wrapped over several lines).",
+                  "Party left empty.", src)
+        winners.append({"election_id": eid, "office": "mca", "unit_level": "ward", "unit_code": code, "unit_name": wname[code],
+                        "county_code": int(r["county_code"]), "winner": r["winner"], "party": party, "party_as_printed": full or None,
+                        "votes": None, "declared": "", "elected_unopposed": None,
+                        "method": "gazette schedule of elected County Assembly Ward Representatives", "source_id": src,
+                        "line_as_printed": "", "quality_flags": "; ".join(flags)})
+    for code in sorted(set(wname) - seen):
+        F.add("winners", eid, f"mca, {wname[code]}", "The ward is not in the gazette schedule.", "No winner.", src)
+
+
+# ------------------------------------------------------------------------------------------------
+# 2026 voter registration (IEBC status figures, not a certified register)
+# ------------------------------------------------------------------------------------------------
+
+REG26_COLS = ["age18_35_male", "age18_35_female", "age18_35_others", "age18_35_total",
+              "age36plus_male", "age36plus_female", "age36plus_others", "age36plus_total", "total"]
+
+
+def register_2026(counties, constituencies):
+    cname = dict(zip(counties.county_code, counties.county_name))
+    kname = dict(zip(constituencies.constituency_code, constituencies.constituency_name))
+    rows = []
+    for lvl in ("county", "constituency"):
+        for r in rcsv(BRONZE / f"iebc_2026_register_{lvl}.csv"):
+            code = int(r[f"{lvl}_code"])
+            rows.append({"as_at": "2026-12-08", "unit_level": lvl, "unit_code": code,
+                         "unit_name": cname[code] if lvl == "county" else kname[code], "county_code": int(r["county_code"]),
+                         **{c: int(r[c]) for c in REG26_COLS}, "source_id": r["source_id"], "source_page": int(r["page"])})
+    return pd.DataFrame(rows)
+
+
+def registration_drive_2026(counties):
+    cname = dict(zip(counties.county_code, counties.county_name))
+    return pd.DataFrame([{"period_start": "2026-03-30", "period_end": "2026-04-28", "county_code": int(r["county_code"]),
+                          "county_name": cname[int(r["county_code"])], "enrolments": int(r["enrolments"]),
+                          "transfers": int(r["transfers"]), "changes_of_particulars": int(r["changes_of_particulars"]),
+                          "source_id": r["source_id"], "source_page": int(r["page"])}
+                         for r in rcsv(BRONZE / "iebc_2026_ecvr_phase1_county.csv")])
+
+
+# ------------------------------------------------------------------------------------------------
+# 1997 to 2007 constituencies placed in today's counties
+# ------------------------------------------------------------------------------------------------
+
+# Counties by IEBC code, grouped as the eight former provinces
+COUNTY_PROVINCE = [("Coast", 1, 6), ("North Eastern", 7, 9), ("Eastern", 10, 17), ("Central", 18, 22), ("Rift Valley", 23, 36),
+                   ("Western", 37, 40), ("Nyanza", 41, 46), ("Nairobi", 47, 47)]
+# Old constituencies whose name did not survive the 2012 boundaries: ECK code -> county code
+COUNTY_BY_HAND = {5: 47, 8: 47, 16: 3, 30: 7, 39: 9, 54: 13, 58: 14, 59: 14, 61: 15, 64: 15, 76: 17, 117: 27, 118: 27, 119: 27,
+                  128: 30, 136: 32, 137: 32, 147: 36, 154: 35, 157: 37, 170: 39, 174: 40, 180: 41, 184: 42, 185: 42, 186: 42,
+                  190: 43, 195: 44, 198: 43, 199: 43, 200: 44, 203: 45, 207: 45}
+
+
+def county_province(code: int) -> str:
+    return next(p for p, a, b in COUNTY_PROVINCE if a <= code <= b)
+
+
+def place_in_counties(c97, constituencies):
+    """Each 1997 to 2007 constituency lies inside one of today's counties (the counties are the 1992 districts).
+    Matched by name to a 2012 constituency, otherwise set by hand; the county must lie in the same former province."""
+    key = lambda x: re.sub(r"[^a-z]", "", str(x).lower())
+    by_name = {key(n): c for n, c in zip(constituencies.constituency_name, constituencies.county_code)}
+    codes, how = [], []
+    for r in c97.itertuples():
+        if r.constituency_code in COUNTY_BY_HAND:
+            cc, h = COUNTY_BY_HAND[r.constituency_code], "set by hand"
+        else:
+            cc = next((by_name[key(n)] for n in (r.name_1997, r.name_2007) if isinstance(n, str) and key(n) in by_name), None)
+            h = "same name as a 2012 constituency"
+        if cc is None or county_province(cc) != r.province:
+            raise ValueError(f"constituency {r.constituency_code} {r.name_1997}: county {cc}")
+        codes.append(cc)
+        how.append(h)
+    c97["county_code"], c97["county_match"] = codes, how
+    return c97
+
+
 def seats_by_party(winners):
     rows = []
     t97 = rcsv(TRANSCRIBED / "eck1997_mps_by_province_party.csv")
@@ -504,6 +662,8 @@ def build() -> dict:
     results_feed(cands, units, winners, "feed-2013-president.json", "2013-03-04-general", "president", "constituency",
                  counties, constituencies, pc, F, 2013)
     mp_names_2013(winners, F)
+    results_mca_2017(cands, units, winners, wards, F)
+    winners_mca_2013(winners, wards, F)
     results_2007(cands, units, pc, F)
     results_2002(cands, units, pc)
     results_1997(cands, units, pc, F)
@@ -521,6 +681,7 @@ def build() -> dict:
                         for u in units if u["election_id"] == "1997-12-29-general"])
     n07 = {u["unit_code"]: u["unit_name"] for u in units if u["election_id"] == "2007-12-27-general"}
     c97["name_2007"] = c97.constituency_code.map(n07)
+    c97 = place_in_counties(c97, constituencies)
     aliases = pd.DataFrame([{"party_as_printed": k, "party": v[0], "rule": v[1]} for k, v in clean.PARTY_ALIASES.items()] +
                            [{"party_as_printed": k, "party": None, "rule": "unresolved (2013)"} for k in sorted(clean.PARTY_UNRESOLVED_2013)])
     sort = lambda df, cols: df.sort_values(cols, kind="stable").reset_index(drop=True)
@@ -531,6 +692,8 @@ def build() -> dict:
         "wards": wards,
         "constituencies_1997_2007": c97,
         "register_2022": register,
+        "register_2026": register_2026(counties, constituencies),
+        "registration_drive_2026": registration_drive_2026(counties),
         "results": sort(results, ["election_id", "office", "unit_level", "unit_code"]),
         "result_units": sort(pd.DataFrame(units), ["election_id", "office", "unit_level", "unit_code"]),
         "winners": sort(pd.DataFrame(winners), ["election_id", "office", "unit_code"]),

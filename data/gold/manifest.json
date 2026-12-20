@@ -11,7 +11,7 @@
     "status",
     "note"
    ],
-   "csv_sha256": "9d3d6d32fbbd9fc88c135855061f2ad336060a1d4c88f1e9222d239f9c8a3203"
+   "csv_sha256": "e4d35d5eec122bfb08dbe1935b66881e45843c4593aa2de9dc9d7e53713f0f2b"
   },
   "counties": {
    "description": "The 47 counties, from the 2022 certified register (Gazette Notice 7290).",
@@ -45,15 +45,17 @@
    "csv_sha256": "5aaebb27ef89e20ac357768e7aca288415b9e31308ec0f239c0ba68f5dd6066c"
   },
   "constituencies_1997_2007": {
-   "description": "The 210 constituencies used from 1997 to 2007. Their codes and boundaries do not match today's.",
+   "description": "The 210 constituencies used from 1997 to 2007, each placed in one of today's 47 counties. Their codes and boundaries do not match today's constituencies.",
    "rows": 210,
    "columns": [
     "constituency_code",
     "name_1997",
     "province",
-    "name_2007"
+    "name_2007",
+    "county_code",
+    "county_match"
    ],
-   "csv_sha256": "bf286296826391158e4c945bdf459381ffc04cc1818dc61ba1db2e30c0190ab9"
+   "csv_sha256": "71ca0a3292092fd1561df6372af7021da71639200fde794afc3f46e78dd13a33"
   },
   "register_2022": {
    "description": "Registered voters for the 2022 election at every level printed in Gazette Notice 7290.",
@@ -70,9 +72,48 @@
    ],
    "csv_sha256": "6ae6815eb0489391fc7bd3e844a012310f9f762cbf303dd6ba234f4163b0e279"
   },
+  "register_2026": {
+   "description": "Registered voters at 8 December 2026 by county and constituency, by age band and sex. IEBC status figures (press release PR050/151226), not a certified register.",
+   "rows": 337,
+   "columns": [
+    "as_at",
+    "unit_level",
+    "unit_code",
+    "unit_name",
+    "county_code",
+    "age18_35_male",
+    "age18_35_female",
+    "age18_35_others",
+    "age18_35_total",
+    "age36plus_male",
+    "age36plus_female",
+    "age36plus_others",
+    "age36plus_total",
+    "total",
+    "source_id",
+    "source_page"
+   ],
+   "csv_sha256": "932104bd0414b1b312669519f9badae11f6f7cadb72b14a274eb2c166fa77ad6"
+  },
+  "registration_drive_2026": {
+   "description": "New voters, transfers and changes of particulars by county in the Enhanced Continuous Voter Registration Phase 1, 30 March to 28 April 2026 (press release PR028/300426).",
+   "rows": 47,
+   "columns": [
+    "period_start",
+    "period_end",
+    "county_code",
+    "county_name",
+    "enrolments",
+    "transfers",
+    "changes_of_particulars",
+    "source_id",
+    "source_page"
+   ],
+   "csv_sha256": "64d75c0747e0cea2324e23aff72324886a763b36ad28981100b6bb364a1520d7"
+  },
   "results": {
    "description": "Votes for every candidate in every unit: one row per candidate per unit per office per election.",
-   "rows": 15794,
+   "rows": 27640,
    "columns": [
     "election_id",
     "office",
@@ -90,11 +131,11 @@
     "source_page",
     "quality_flags"
    ],
-   "csv_sha256": "8eca4ebf6c9aed2384d58e8af236bbda4a6872777a5738f7bf9dfb75dddf588a"
+   "csv_sha256": "25a0bab721f6a38e55f0febe09ee478fbba1fedfad3b1767341a082ed825d8fb"
   },
   "result_units": {
    "description": "One row per unit per office per election: totals and whether the source adds up.",
-   "rows": 1966,
+   "rows": 3413,
    "columns": [
     "election_id",
     "office",
@@ -112,11 +153,11 @@
     "source_page",
     "note"
    ],
-   "csv_sha256": "fdd5f998cc3ec66e070ea288ca0e754f4bc59cfa15f8a91aa3b42597a0c6ca3c"
+   "csv_sha256": "7581c735f93105c9167ff908aff99eb9630b791d9cd8286fbad9376c57e143a5"
   },
   "winners": {
-   "description": "Who was elected in each county and constituency: governors, senators, woman reps and MPs in 2013, 2017 and 2022.",
-   "rows": 1292,
+   "description": "Who was elected: governors, senators, woman reps and MPs in 2013, 2017 and 2022; MCAs (ward representatives) in 2013 and 2017.",
+   "rows": 4169,
    "columns": [
     "election_id",
     "office",
@@ -136,7 +177,7 @@
     "quality_flags",
     "winner_in_results_table"
    ],
-   "csv_sha256": "31f10090f17fb65698e039ed19e4a166d590b9f0600605f72e0563508fdd232b"
+   "csv_sha256": "6eed1bebf89bba301bf4f89b537af3b6c67880fe4e17c32dc1f891bf754693c8"
   },
   "national_president": {
    "description": "National presidential results, 1992 to 2022, each with the basis of the figure.",
@@ -160,7 +201,7 @@
   },
   "seats_by_party": {
    "description": "Seats won by each party.",
-   "rows": 183,
+   "rows": 271,
    "columns": [
     "election_id",
     "office",
@@ -171,7 +212,7 @@
     "source_id",
     "source_page"
    ],
-   "csv_sha256": "df2e1a7222ad1da921fc8eca3c9d3a589101024422b179cf7f19ef3288c2f4fb"
+   "csv_sha256": "c191204efd45e9408e96c2b77d8c82ae306fd783aec016eaa6facd6c03bd5326"
   },
   "party_aliases": {
    "description": "The party-label cleaning rules: every printed label that was changed, and what it became.",
@@ -185,7 +226,7 @@
   },
   "quality_flags": {
    "description": "Every known defect in the sources and every cleaning step, one row each.",
-   "rows": 335,
+   "rows": 655,
    "columns": [
     "table",
     "election_id",
@@ -194,7 +235,7 @@
     "handling",
     "source_id"
    ],
-   "csv_sha256": "c3ea67dc5ef62a935b0458085374a73de8fb51200af8db8f824611dcc7499545"
+   "csv_sha256": "3308f7d648225288ed14d61d826b039c68ca672d8dff8dc19437c65280fac437"
   }
  }
 }

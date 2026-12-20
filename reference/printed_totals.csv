@@ -52,3 +52,12 @@ iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-gene
 iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,MUDAVADI,20
 iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,MUITE,1
 iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,ODINGA,1224
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,registered_2022,22120458
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,cvr_2025_09_29_to_2026_03_30,267249
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,ecvr_phase1,2345476
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,cvr_2026_05_to_12_08,709566
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,new_since_2025_09_29,3322291
+iebc-2026-register-status-dec,"page 3, Table 1",register-2026-12-08,national,registered,25442749
+iebc-2026-ecvr-phase1-report,"page 2, paragraph 5",ecvr-2026-phase1,national,new_voters_2025_09_29_to_2026_04_28,2612725
+iebc-2026-ecvr-phase1-report,"page 2, paragraph 5",ecvr-2026-phase1,national,cvr_at_iebc_offices,267249
+iebc-2026-ecvr-phase1-report,"page 2, paragraph 5",ecvr-2026-phase1,national,ecvr_phase1,2345476

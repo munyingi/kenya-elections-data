@@ -3,6 +3,31 @@ results_units,2022-08-09-general,"president, Kilifi","Form 34C prints 285,496 va
 results_units,2022-08-09-general,"president, West Pokot","Form 34C prints 173,705 valid votes; the candidates add up to 173,605.",Kept as printed. Shares should use the candidates' sum.,iebc-2022-form34c
 results_units,2017-10-26-fresh-presidential,"president, Siaya",No poll took place; the source prints the register and no votes.,Kept with zero votes and status 'no poll held'; never read as a result.,iebc-2017-data-report
 results_units,2017-10-26-fresh-presidential,"president, Homa Bay",No poll took place; the source prints the register and no votes.,Kept with zero votes and status 'no poll held'; never read as a result.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Gurar",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Godoma",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Guticha",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+winners,2017-08-08-general,"mca, Abothuguchi Central","Two candidates are printed with 7,750 votes each.",No winner derived from the results table.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Bunyala Central",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Bunyala North",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Bunyala West",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+results_units,2017-08-08-general,"mca, Lindi",Vote figures for some candidates could not be read from the report's row layout.,Candidates kept with empty votes; no winner derived.,iebc-2017-data-report
+winners,2013-03-04-general,"mca, Kaaleng/Kaikor",The party in this schedule row could not be read (wrapped over several lines).,Party left empty.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Kakuma",The party in this schedule row could not be read (wrapped over several lines).,Party left empty.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Angata Nanyokie",The party in this schedule row could not be read (wrapped over several lines).,Party left empty.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Gokeharaka/Getambwega",The party in this schedule row could not be read (wrapped over several lines).,Party left empty.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Nyabasi West",The party in this schedule row could not be read (wrapped over several lines).,Party left empty.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Banissa",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Guba",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Kiliwehiri",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Wargadud",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Shimbir Fatuma",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Karai",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Kipsomba",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Usonga",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Chemelil",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Rusinga Island",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Wasimbete",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
+winners,2013-03-04-general,"mca, Central Kanyamkago",The ward is not in the gazette schedule.,No winner.,iebc-2013-election-data
 results_units,2007-12-27-general,"president, Kamukunji",The ECK page is blank.,No figures.,eck-2007-presidential-results
 results_units,2007-12-27-general,"president, Changamwe",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
 results_units,2007-12-27-general,"president, Mvita",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
@@ -334,3 +359,298 @@ results,2013-03-04-general,"mp, Ruaraka, JUMA MASIKA",party: variant of the same
 results,2013-03-04-general,"mp, Embakasi South, BARRACK",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
 results,2013-03-04-general,"mp, Embakasi South, WAMBUA MUSAU","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
 results,2013-03-04-general,"mp, Mathare, MWANGANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2017-08-08-general,"mca, Junda, YAA JOHN SAMINI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mji Wa Kale/Makadara, MOHAMED MUMTAKINA ABDALLA MAKADARA",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Tudor, SHEIKH ABDALLAH SALIM ALI","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ramisi, KIMONDIU JAMES MAINGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Dzombo, MUSYOKA WILFRED MUTISO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ndavaya, CHAKA MDIMULA MWANDOGO KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwavumbo, CHIDZIDZING ANTONY LUKUNI O KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Matsangoni, MWARABU JOHNSTONE JUBA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Magarini, MWAGANDI MICHAELINE KAHINDI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Sala, BARROW MOHAMUD ALI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Faza, MOHAMED ISMAIL SHEBWANA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mkunumbi, MUCHEMI WILSON MUCHIRI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mkunumbi, MWAURA JOHN GATERU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Hongwe, KINYANJUI FRANCIS NJOROGE",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Hongwe, NGOIMA DUNCAN NJUGUNA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Witu, GURACHO ABDULLA BOCHA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bahari, KIRAGU SAMUEL MWANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bahari, MWANGI DOMINIC KIMANI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wundanyi/Mbale, MWALWALA NELSON MWAKIO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwanda/Mgange, MWALE WALTER TERI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rong'e, MWAWUGAN PURITY MALEMBA GA KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bura, KIVUNGA ALLAN MWAKULOMBA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chawia, MWASARU RICHARD MGHOSI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wusi/Kishamba, NJULU LYDIAH WAKESHO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Waberi, ABDULLAHI ABDIRASHID SHEIKH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Township, OMAR ABDIRIZAQ ABDULLAHI TOWNSHIP KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nanighi, KUNO HASSAN OMAR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gurar, ROBA SIYAD MOHAMED","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gurar, SALAH ADAN ABDOW","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Malkagufu, ABDULLAHI UWES SHEIKH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Godoma, MOHAMED MOHAMUD AHMED","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wagberi, AHMED MOHAMUD BISHAR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Township, AHMED FATUMA OSMAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Barwago, NUR MOHAMED HUSSEIN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Khorof/Harar, DUGOW AHMED ISMAIL",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Elben, SHEIKH MOHAMED AHMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Sarman, MUHUMED MOHAMED KASAY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Della, ISSACK ADAN ALI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Habasswein, MOHAMED ADAN MOHAMUD",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Dandu, ADAN BISHAR MOHAMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ashabito, ALI IBRAHIM BASHIR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Guticha, ADAN ABDIWAHID ISSACK","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Guticha, MOHAMED ABDIKADIR GURAD",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Morothile, HUSSEIN ADAN ALI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rhamu, MAALIM ABDI MOHAMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kutulo, HAJI MOHAMED RASHID ALI KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Elwak North, HARO ABDILATIF ADAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Shimbir Fatuma, OSMAN IBRAHIM EDIN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Township, ALI FEISAL DAHIR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Khalalio, GULLIED ABDIHANAN AHMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Alango Gof, DAKANE YUSSUF MAALIM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Golbo, IBRAHIM ABDIKARIM GUYO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Moyale Township, KASSIM BILLOW MAALIM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Laisamis, KOCHALE MOHAMUD ILTARAKWA KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wabera, KIAMBI SALESIO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bulla Pesa, MURIUKI LENNA NKATHA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Burat, HALKANO ABDULLAHI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Burat, LOPETET BENJAMIN JOHN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Igembe East, MULINDU MIRITI JOSEPH",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Njia, STANLEY JULIUS GITONGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Naathu, NTOTENE BAINYINGI CYPRIAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Thangatha, MIKIBA JOSEPH MUGAMBI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mikinduri, KUBAI GITONGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Karama, KAMENCU SHADRACK M",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ntima East, KINGE IGNATIUS GITONGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ntima West, Munene Patrick",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyaki East, DOUGLAS NANCY MWARI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiirua/Naari, IKABU KINYUA KIAUGIA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Abothuguchi Central, MURIUNGI RICHARD KATHURIMA CENTRAL",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Abothuguchi Central, MURIUNGI TONNY MUTUMA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiagu, NGARUNI SIMON KIAMBI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mitheru, NTWIGA NEVERT",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Muthambi, NYAGAH DEREBIA WILSON",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwimbi, MUGAMBI BRIAN MWENDA","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwimbi, MWAMBIA BEDFORD LABAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwimbi, MWIANDI KIRUGARA KANYAMA PATRICK MEAT","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ganga, M'ITI NICHOLAS KIMATHI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ganga, MBAE LYSBETH GATIRIA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ganga, MUTEGI KENNETH MAWIRA","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, GAKII TEDDY MURIMI","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, GITONGA KELVIN KIMATHI","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, JEDIEL PETERSON NJERU","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, KIAMBI JOYCE GATIRIA","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, M'RAGWA KAMUNDI JULIUS","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, M'RITHAA PURITY WANJA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chogoria, MURITHI TIMOTHY KIBAKI","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mariani, KINYUA ERASTUS",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Karingani, BORE PATRICK MIRITI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Igambang'ombe, KIANIA ALBANO MUGAMBI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mukothima, MWENDA JULIUS GATAYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nkondi, GAICU AGOSTINO NGAKU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chiakariga, MPANDA ZACHARY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ruguru/Ngandori, KINYUA BERNARD",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kithimu, NJERU PASCAL MURIITHI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mbeti North, MIRITI DAVID MURIMI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kirimari, NYAGA KENNETH MUTURI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gaturi South, KAGWITHI GABRIEL GITONGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gaturi South, NJERU EMILIO MUCHANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gaturi North, NJIRU PAUL MUCHANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kagaari South, WILSON ABEL NYAGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Central Ward, MBOGO VERONICA RWAMBA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kyeni North, MUGO KANJOGU NJIRU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kyeni South, KAWE TARATISIO I",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwea, REBIRO TERESIA NJERI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mavuria, NYAGA JOHN MUCHIRI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiambere, NJUKI JOSEPH KARIUKI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nthawa, NDUMA CHARLES MWANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Muminji, WAITHAVU IRERI NYAGA MWATHI KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Migwani, KITHIIA LEONARD MUTIA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Township, MUSYOKA ROBINSON KATANA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kyangwithya West, MULI GUSTAVUS MWAMBUI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mulango, MUTUNGA NGOVI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Zombe/Mwitika, KATHENGE JAMES KULLA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Endau/Malalani, MUNYALLO MARSHALL MOKI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Endau/Malalani, MUTUA WATSON NZINI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mutito/Kaliku, KASELE ARON KILONZI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kithimani, NZOMO AMBROSE SAMUEL KIILU KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kangundo North, MUTUNGA MATHEW NDETO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Matungulu East, KITHUKA JOHNSON MUIA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Muthwani, MUIRURI CYRUS KINUTHIA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Syokimau/Mulolongo, MALONZA DOMINIC MWANTHI MULOLONGO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiima Kiu/Kalanzoni, KINYILI SAMSON MUTUNGWA KALANZONI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiima Kiu/Kalanzoni, LINGE JOSEPH MUTUA KAVOO KALANZONI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiima Kiu/Kalanzoni, MAUNDU FRANCIS KYENZE MUVAA KALANZONI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiima Kiu/Kalanzoni, NTHULI CAROLINE MUNANIE MUSEE KALANZONI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mavindini, MUNYAO DAVID MUTISYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Magumu, KANGAU JOSEPH NDICHU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wanjohi, CHEGE MOSES MBURU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gatimu, MATHEA JOHN WANGUIRUBI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Dedan Kimanthi, KIBOI ANN WANJIRU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wamagana, MICHAEL ELIZABETH WAMBUI ONISHA NJURU KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Naromoru Kiamathaga, NDIRANGU GAKURU MOSES",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Thegu River, NDIRANGU IRUNGU SIDAI PAUL",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gakawa, NDIRITU CHARLES NGATIA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Iriaini, MWAI PATRICK MUKUNGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Konyu, MAINA PATRICK KABANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Karatina Town, MAINA FREDRICK MIANO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gikondi, Kaburi Alice Wanjira",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rugi, KARUGU RICHARD NGUNJIRI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mukurwe-Ini West, WAMBUGU IGNATIOUS WAHOME KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mukurwe-Ini Central, GICHOHO JOHN MACHARIA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ruring'u, MUNYIRI CYRUS GITONGA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mutithi, GAKURU ALBERT MUCHIRI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mutithi, KARUIRU JOSEPH MUTAHI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kangai, NDERI GEOFFREY RUKENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Thiba, WANYIRI ISAAC MWANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Wamumu, KANGERI CYPRIAN KARANI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyangati, MWANIKI IKURI ZABLON",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Murinduko, KIAMA KENNETH CYRUS WACHIRA KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gathigiriri, GATIMU JAMES MUTHEE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Tebere, NJENGA KELVIN WACHIRA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kabare, GACHOKI PETER MBUTII",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kabare, NJUU BENSON MUNENE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Baragwi, KAARA ROWLAND NDAMBIRI KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Njukiini, RIUNGA ANNA NJERI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mukure, MUGO JOHN WARUI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiine, WAIRIMU PETER NDIRITU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kariti, MWANIKI TERESIA WARUGURU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kanyekini, KAMICHA GEOFFREY GITHINJI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kerugoya, GITHAE DANIEL KIBANYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Inoi, KARURI MORRIS KARIMI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kimorori/Wempa, KARUMA LIVINGTONE MAGANJO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ithanga, KIMANI JAMES WAMBUGU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Gituamba, NGARARI MICHAEL KARIUKI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mang'u, NJUGUNA PERIS NJERI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Theta, WANJAU MARTIN MWANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kamenu, MWANGI STEPHEN MARUBU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kamenu, NGUGI LINCOLN MUIRURI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kahawa Sukari, KANYAGIA GODFREY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiuu, NDEGWA JOHN MBURU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwiki, WAMBUA ALICE WANGUI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mwiki, WANYORO GEORGE NJOROGE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ngewa, NGANGA ALLAN KAMAU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ndenderu, NDUNGU SAMUEL KAMAU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Muguga, MWAURA JOSHUA NGANGA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bibirioni, NJAU JOHN MWANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Limuru East, NDUNGU SCHOLA WAMBUI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Lodwar Township, Lokwayen Agnes Ayanae",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Lokiriama/Lorengippi, EMORU MICHAEL BOSCO ELIM LORENGIPPI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Lokiriama/Lorengippi, LOPAYO LOMURIA LAWRENCE LORENGIPPI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kalapata, AKURI SAMSON EKUAM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Cherangany/Suwerwa, ORANG' O MATHEW NYACHIEO SUWERWA",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Cheptiret/Kipchamo, BOR GILBERT TENAI KIPYEGO KIPCHAMO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mumberes/Maji Mazuri, KIRUI CORNELIUS CHERUIYOT MAZURI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Segera, EGAL AMOS AMODHING",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiptororo, SIELE ALFRED KIPKEMOI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyota, KARIUKI JOHN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Barut, TUWEI SAMWEL KIBET",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kilgoris Central, RUMPE OLMUTENTEI OLE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ilkerin, TONUI KIPKOECH","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kapsasian, PETER CHERUIYOT KIPLANGAT",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Sogoo, BENARD YEGON KIPKIRUI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ilmotiok, NG'ERECHI MICHAEL KIPKEMOI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ilmotiok, SEKENGEI JULIUS KORIR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Oloosirkon/Sholinke, KISEMEI STEPHEN RAIS MARUSH SHOLINKE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Magadi, MEPUKORI DIANA SENGENOI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Entonet/Lenkisim, KOOL BENJAMIN LEMAIYAN KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rombo, Nkanoni JOSEPH Lempira",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kimana, NINA JAMES KUYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Cheptororiet/Seretut, SIMION KIPLANGAT MARITIM SERETUT",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chaik, NDUBI DAUGLAS MORARA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Manda-Shivanga, ALUMASI ENOCK MAKANGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Shinoyi-Shikomari-Esumeyia, OTIENO MOSES MUNYENDO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Shinoyi-Shikomari-Esumeyia, WAFULA FELENCE DESTERIO WANYAMA ESUMEYIA",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, North East Bunyore, AMWAYI CHRISTOPHER KWACHE BUNYORE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, North East Bunyore, ANGATIAH OKWONEKHI ALFRED BUNYORE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, North East Bunyore, ISAYA EBICHONDO J ASIENWA BUNYORE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Cheptais, CHEMINING'W AMOS KIMITIOS A","irregular row layout, read with the fallback pattern; ward code missing in the report, taken from the other rows of this ward",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Chepyuk, FRANKLIN SIMOTWO KORIR",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Malakisi/South Kulisiru, BARASA BENJAMIN NAMUSOLE KULISIRU",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Malakisi/South Kulisiru, WALUKE KENNEDY MANYONGE KULISIRU",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bumula, MARUTI EVANASKAS BENARD MAKOKHA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kabula, NANDWOLI FERDINAND W NYONGESA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Siboti, ANTONY MAFURA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bukembe West, KHISA ALLAN WANJALA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bukembe East, WANJALA BENSON NASONG'O",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Musikoma, SIMIYU PROTUS WANJALA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Marakaru/Tuuti, WATILA ERASTUS MAKARI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ndivisi, WANYAMA JOSEPH KIZITO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Misikhu, MASINDE ARON SIMIYU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bokoli, SILALI BOAZ SIMIYU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bukhayo North/Waltsi, MASAKHALIA FRANCIS JEREMIAH ARWASSI WALTSI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bukhayo North/Waltsi, MUYODI DICKSON MUNYEKENYE WALTSI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bukhayo North/Waltsi, NYONGESA AGAPETUS WILLIAM EKASIBA WALTSI",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Marachi Central, WAKULWA ODONGO ERNEST",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Elugulu, ODUORI MICHAEL OGUTU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Namboboto Nambuku, OBISA VINCENT WANYAMA NAMBUKU",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, ADIWA CHRISTINE","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, MWOLO VINCENT ODHIAMBO DEMOCRACY-KENYA","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, OGOLLA MICHAEL NOBERTEL","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, OKOBA JOHANES BOY","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, OMANYI FELIX OPONDO","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala Central, OPONDO WILSON TABU","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, JUMA SILVANUS","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, MALINGU CAROLYNE","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, MUCKOYA MBAGA TUZINDE","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, MULIRO MUKUDI TADEYI","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, MUSIRIMBA FRED","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, OBAYI GODFREY","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala North, ODIPO HONESTUS ABUNGU","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bunyala West, OKOTCH JOANES OWINO","irregular row layout, read with the fallback pattern; codes taken from the neighbouring row of the same ward",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, South West Nyakach, ASEWE SAMSON NYAMBOGO NYAKACH",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, South West Nyakach, MUGA SIMON ODHIAMBO JOHN NYAKACH",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kabuoch South/Pala, OUMA OSCAR OLUOCH ABOHOTEE PALA",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rusinga Island, ONYANGO MOURICE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Central Kamagambo, NYALELE NICODEMUS ABUNGU KAMAGAMBO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyamosense/Komosoko, BOKE BEATRICE NYAMANYI KOMOSOKO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyamosense/Komosoko, MRIAGA WILLIAM MWITA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyamosense/Komosoko, NYAMOHANG SINDA WILLIAM A KOMOSOKO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyamosense/Komosoko, TABUYA STEPHEN NYAMOHANGA KOMOSOKO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyabasi West, MWIKWABE DAVID BWIRI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Borabu / Chitago, ONDARI PAMINUS ROSANA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Getenga, KEUNDE DAVID OINO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bokimonge, OBARA JOHN MAOBE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Masige West, BURO TOM ONDIEKI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyacheki, ONSERIO LENAH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Sameta/Mokwerero, MOSINGI JOSHUA NYAMWEYA MOKWERERO",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ichuni, KOROSO NICODEMUS ASIAGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyamasibi, OMANGA THOMAS MAKORI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Masimba, MOSES NYAMWANGE NYANDUSI MASABA KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Masimba, NYAMBUKA STEPHEN WILLIAMSON MASABA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiamokama, NYAKUNDI DANIEL ONDABU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bobaracho, NYANDUSI GISEMBA ERIC",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Birongo, OYUGI HELLEN KERUBO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ibeno, NYABERI ALBERT KERONGO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Monyerero, NYAMONGO EDWARD NYAKUNDI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kegogi, NYAKUNDI JAMES THOMSON",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bogusero, NGARE FORNTINA ROSELINE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nyakoe, NYANGAU EDWIN VINCENT",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kitutu Central, MIYABA GEOFFREY NYANGOTO SOUTH",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Rigoma, NYAMBATI AGREY MAKWORO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kemera, ONSONGO EUNICE KWAMBOKA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Bonyamatuta, ONGERI MARGARET JOYCE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Itibo, NYANCHAMA SAMUEL NYANGAU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Ekerenyo, SOGOTA DAVID MOGIRE",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Esise, NYAANGA THERESA NYABOKE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Parklands/Highridge, KASSAM JEFFER ABDULWAHAB HIGHRIDGE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Parklands/Highridge, LALANI SHAMSHERALI MOHAMED HIGHRIDGE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Parklands/Highridge, MALDE JAYENDRA VIRCHAND HIGHRIDGE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mountain View, LUGABA PAULINE WAKONYO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mutu-Ini, MUKIRI JOHN NG'ANG'A",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Uthiru/Ruthimitu, MWANGI PETER MAINA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Waithaka, MOCHAMA JONATHAN MATANCHI KENYA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Lindi, MAUSO PAUL AMUHAYA","irregular row layout, read with the fallback pattern",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Woodley/Kenyatta Golf Course, OKELLO CALVINCE ONYANGO GOLF COURSE",name: end of a wrapped ward name removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Dandora Area Iv, WANGECHI JOSEPH MWANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kayole North, MWANGI JAMES KAMAU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Komarock, MWANGI JOY MUTHONI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mowlem, MARABURI GABRIEL MAISIBA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Maringo/Hamza, MBURU STANLEY MWANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Nairobi Central, STEPHEN MWITHALII MUTHOMI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Landimawe, NZULA ANNE MWONGELI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Huruma, GATHIONGO RONALD MAINA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Mlango Kubwa, WARUGURU JACKSON KARIUKI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mca, Kiamaiko, MUGO DAVID KUIYARA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report

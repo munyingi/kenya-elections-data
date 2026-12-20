@@ -25,6 +25,10 @@ extract:
 	$(PY) pipeline/extract/iebc_2013_mp.py --write
 	$(PY) pipeline/extract/iebc_2013_elected_mps.py
 	$(PY) pipeline/extract/eck_1997_president.py
+	$(PY) pipeline/extract/iebc_2017_mca.py
+	$(PY) pipeline/extract/iebc_2013_mca_winners.py
+	$(PY) pipeline/extract/iebc_2026_register_status.py
+	$(PY) pipeline/extract/iebc_2026_ecvr_phase1.py
 
 gold:
 	$(PY) pipeline/build.py

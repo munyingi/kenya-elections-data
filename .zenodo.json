@@ -1,0 +1,19 @@
+{
+  "title": "Kenya elections data",
+  "upload_type": "dataset",
+  "description": "Kenyan election results (1992 to 2022), including county assembly results for 2013 and 2017, and registers of voters (2022 certified; 2026 IEBC status figures), extracted from official IEBC, ECK, Kenya Gazette and IREC documents, cleaned, and reconciled against the totals those documents print.",
+  "creators": [
+    {
+      "name": "Munyingi, Samwel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Kenya",
+    "elections",
+    "IEBC",
+    "open data",
+    "data engineering"
+  ],
+  "access_right": "open"
+}

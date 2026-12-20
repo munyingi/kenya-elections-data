@@ -1,7 +1,7 @@
 # Kenya elections data
 
-Kenyan election results and the 2022 register of voters, extracted from the official documents, cleaned, and checked against
-the totals those documents print. Every figure traces back to a page of an IEBC, ECK, Kenya Gazette or IREC document,
+Kenyan election results, 1992 to 2022, and registers of voters (2022 certified; 2026 IEBC status figures), extracted from the
+official documents, cleaned, and checked against the totals those documents print. Every figure traces back to a page of an IEBC, ECK, Kenya Gazette or IREC document,
 with its SHA-256 recorded.
 
 This repository holds data and the pipeline that builds it, nothing else.
@@ -13,11 +13,15 @@ This repository holds data and the pipeline that builds it, nothing else.
 | 2022 | President | County, diaspora, national | IEBC Form 34C, 15 August 2022; candidates from Gazette Notice 7995 |
 | 2022 | Governor, senator, woman rep, MP | Winners with party and votes | Gazette Notices 9949, 9950, 9951, 9955, 10535 |
 | 2022 | Register of voters | Ward, constituency, county, prison and diaspora polling stations | Gazette Notice 7290, 21 June 2022 |
+| 2026 | Registered voters at 8 December (status figures) | County, constituency, by age band and sex | IEBC press release PR050/151226 |
+| 2026 | Registration drive, 30 March to 28 April | County: new voters, transfers, changes | IEBC press release PR028/300426 |
 | 2017 (26 Oct) | President | County, diaspora, national | IEBC Data Report of 2017 Elections |
 | 2017 (8 Aug, nullified) | President | Constituency, national | IEBC Form 34C, 11 August 2017 |
 | 2017 | Governor, senator, woman rep, MP | County, constituency, all candidates | IEBC Data Report of 2017 Elections |
+| 2017 | MCA (ward representative) | Ward, all candidates | IEBC Data Report of 2017 Elections, section 5.7 |
 | 2013 | President | Constituency, national | IEBC 2013 Election Data |
 | 2013 | Governor, senator, woman rep, MP | County, constituency, all candidates | IEBC 2013 Election Data, Gazette Notice 3159 |
+| 2013 | MCA (ward representative) | Ward, winners with party | Gazette schedule in IEBC 2013 Election Data |
 | 2007 | President | 205 of 210 constituencies, national | ECK results sheets; IREC (Kriegler) report |
 | 2002 | President, MPs by party | Province, national | ECK 2002 General Elections Report |
 | 1997 | President, MPs by province | 210 constituencies, national | ECK 1997 General Election Report |
@@ -28,15 +32,17 @@ every column, and [`data/gold/manifest.json`](data/gold/manifest.json) gives row
 
 | Table | Rows | What |
 |---|---:|---|
-| `results` | 15,794 | Votes for every candidate in every unit |
-| `result_units` | 1,966 | Unit totals, and whether the source adds up |
-| `winners` | 1,292 | Who was elected: governors, senators, woman reps and MPs, 2013 to 2022 |
+| `results` | 27,640 | Votes for every candidate in every unit |
+| `result_units` | 3,413 | Unit totals, and whether the source adds up |
+| `winners` | 4,169 | Who was elected: governors, senators, woman reps and MPs, 2013 to 2022; MCAs, 2013 and 2017 |
 | `national_president` | 61 | National presidential results, 1992 to 2022, each with the basis of the figure |
 | `register_2022` | 1,920 | Registered voters, 2022 |
-| `seats_by_party` | 183 | Seats won by party |
+| `register_2026` | 337 | Registered voters at 8 December 2026, by county and constituency, age band and sex |
+| `registration_drive_2026` | 47 | New voters, transfers and changes by county, 30 March to 28 April 2026 |
+| `seats_by_party` | 271 | Seats won by party |
 | `counties`, `constituencies`, `wards`, `constituencies_1997_2007`, `elections` | | Reference tables |
 | `party_aliases` | 48 | Every party-label cleaning rule |
-| `quality_flags` | 335 | Every known defect in the sources and every cleaning step |
+| `quality_flags` | 655 | Every known defect in the sources and every cleaning step |
 
 ## How it is built
 
@@ -79,6 +85,10 @@ committed, then runs every check.
 - 1997: in all 210 constituencies the candidates equal votes cast minus rejected, and the summed rows reproduce the
   winner's total quoted by the IREC report (Moi 2,500,320, 40.45%).
 - 2007: the declared figures match the IREC report's table (Kibaki 4,584,721, 46.42%).
+- MCAs: 2017 winners per party against the report's Table 8, and 2013 winners against section 12.6; every difference is
+  listed in the check.
+- 2026 register: every row adds up across age and sex, the 290 constituencies add up to every county, and the 2022
+  register plus the new voters equals IEBC's total (25,442,749).
 
 Where a source does not add up, the figure is kept as printed and the defect is asserted exactly, so any change is caught.
 Examples: Form 34C 2022 prints 10 more valid votes than its candidates in Kilifi and 100 more in West Pokot; the 8 August
@@ -103,10 +113,15 @@ Every cleaned value is published beside the value as printed, and every row a ru
   Kamukunji page is blank.
 - The 8 August 2017 presidential result was nullified by the Supreme Court. The 26 October re-run was boycotted by the
   main opposition candidate and no poll took place in four counties.
-- Constituencies from 1997 to 2007 (210) do not match today's (290); they cannot be joined.
+- Constituencies from 1997 to 2007 (210) do not match today's (290), so they cannot be joined one to one. Each old
+  constituency lies inside one of today's 47 counties, given in `constituencies_1997_2007.county_code`.
+- The 2026 figures are IEBC status updates, not a certified register. The county rows add up to 16,774 fewer voters
+  than IEBC's printed total; the release does not place them in a county.
 - 2013 and 2017 results for governor, senator, woman rep and MP print candidate votes only, so turnout for those races is
   unknown and is not filled in from the presidential register.
 - No official 1992 vote figures have been found; only the winner is included.
+
+What is not covered yet is listed in [docs/KNOWN_GAPS.md](docs/KNOWN_GAPS.md).
 
 ## Planned
 

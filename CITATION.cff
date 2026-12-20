@@ -3,8 +3,9 @@ message: "If you use this data, please cite it as below."
 type: dataset
 title: "Kenya elections data"
 abstract: >-
-  Kenyan election results (1992 to 2022) and the 2022 register of voters, extracted from official IEBC, ECK,
-  Kenya Gazette and IREC documents, cleaned, and reconciled against the totals those documents print.
+  Kenyan election results (1992 to 2022), including county assembly results for 2013 and 2017, and registers of
+  voters (2022 certified; 2026 IEBC status figures), extracted from official IEBC, ECK, Kenya Gazette and IREC
+  documents, cleaned, and reconciled against the totals those documents print.
 authors:
   - family-names: Munyingi
     given-names: Samwel

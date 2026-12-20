@@ -211,6 +211,36 @@
    "pages": 206,
    "sha256": "de240da3c697077fd879b408c3ba2f0f28ce2911408c9c606d5adee53a57edbe",
    "used_for": "2007 presidential results for 205 of 210 constituencies"
+  },
+  {
+   "id": "iebc-2026-register-status-dec",
+   "year": 2026,
+   "title": "Status update on the statistics of voter registration and register of voters as at 8th December 2026 (PR050/151226)",
+   "publisher": "IEBC",
+   "document_type": "Press release with annexes",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/5b068272ae82138e.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/5b068272ae82138e.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2026-register-status-2026-12-08.pdf",
+   "bytes": 5392413,
+   "pages": 22,
+   "sha256": "9b848587789a0204cf182e06e2cd280344cf0e5d52881171b2f19b82f3f1bb9f",
+   "used_for": "Registered voters at 8 December 2026 by county and constituency, by age band and sex (status figures, not a certified register)"
+  },
+  {
+   "id": "iebc-2026-ecvr-phase1-report",
+   "year": 2026,
+   "title": "Final status report on the Enhanced Continuous Voter Registration (ECVR) Phase 1 (PR028/300426)",
+   "publisher": "IEBC",
+   "document_type": "Press release with annex",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/axHuo7uUCM.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/axHuo7uUCM.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2026-ecvr-phase1-final.pdf",
+   "bytes": 802988,
+   "pages": 11,
+   "sha256": "2652925a959e7b898548c8bee3de6cb00619446821292d67dce9df144d91a7a7",
+   "used_for": "New voters, transfers and changes of particulars by county, 30 March to 28 April 2026"
   }
  ]
 }

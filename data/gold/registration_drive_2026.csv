@@ -1,0 +1,48 @@
+period_start,period_end,county_code,county_name,enrolments,transfers,changes_of_particulars,source_id,source_page
+2026-03-30,2026-04-28,1,Mombasa,51286,10593,143,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,2,Kwale,29375,1995,17,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,3,Kilifi,65572,4443,20,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,4,Tana River,19479,2651,61,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,5,Lamu,9481,405,5,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,6,Taita-Taveta,23121,2976,26,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,7,Garissa,24575,3428,23,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,8,Wajir,21171,2710,17,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,9,Mandera,18214,6299,25,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,10,Marsabit,23267,895,7,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,11,Isiolo,10632,1004,15,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,12,Meru,67651,5317,76,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,13,Tharaka-Nithi,26284,1090,14,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,14,Embu,22999,1891,107,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,15,Kitui,61839,3022,47,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,16,Machakos,84198,7703,146,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,17,Makueni,45849,3061,64,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,18,Nyandarua,20467,2665,75,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,19,Nyeri,46552,5627,135,iebc-2026-ecvr-phase1-report,9
+2026-03-30,2026-04-28,20,Kirinyaga,36617,4715,80,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,21,Murang'a,49791,9075,121,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,22,Kiambu,128859,19670,424,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,23,Turkana,58428,4082,12,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,24,West Pokot,39605,1939,10,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,25,Samburu,19418,659,2,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,26,Trans Nzoia,42254,7507,63,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,27,Uasin Gishu,64774,4419,74,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,28,Elgeyo-Marakwet,29740,1025,13,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,29,Nandi,52630,2256,80,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,30,Baringo,38388,1521,23,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,31,Laikipia,25780,2624,66,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,32,Nakuru,102207,10873,144,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,33,Narok,46794,1960,103,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,34,Kajiado,55013,4535,87,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,35,Kericho,52290,1842,38,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,36,Bomet,44637,998,40,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,37,Kakamega,93858,8239,65,iebc-2026-ecvr-phase1-report,10
+2026-03-30,2026-04-28,38,Vihiga,24400,4409,61,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,39,Bungoma,73599,7287,52,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,40,Busia,39311,4742,26,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,41,Siaya,44078,2210,30,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,42,Kisumu,45280,2671,39,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,43,Homa Bay,53553,2224,134,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,44,Migori,46620,2869,46,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,45,Kisii,65152,13809,146,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,46,Nyamira,23502,6462,32,iebc-2026-ecvr-phase1-report,11
+2026-03-30,2026-04-28,47,Nairobi,276886,41233,718,iebc-2026-ecvr-phase1-report,11
