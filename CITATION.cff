@@ -7,7 +7,7 @@ abstract: >-
   Kenya Gazette and IREC documents, cleaned, and reconciled against the totals those documents print.
 authors:
   - family-names: Munyingi
-    given-names: Samwel Kamau
+    given-names: Samwel
 license: CC-BY-4.0
 repository-code: "https://github.com/munyingi/kenya-elections-data"
 keywords:

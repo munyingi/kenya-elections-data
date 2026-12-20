@@ -118,5 +118,5 @@ Code: MIT ([LICENSE](LICENSE)). Data in `data/`, `transcribed/` and `reference/`
 ([LICENSE-DATA.md](LICENSE-DATA.md)). The underlying figures are public records of the IEBC, the former ECK, the Kenya
 Gazette and the IREC.
 
-Cite as: Munyingi, S. K. (2026). *Kenya elections data* [Data set]. https://github.com/munyingi/kenya-elections-data
+Cite as: Munyingi, S. (2026). *Kenya elections data* [Data set]. https://github.com/munyingi/kenya-elections-data
 ([CITATION.cff](CITATION.cff)).

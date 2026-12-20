@@ -5,7 +5,7 @@ Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://crea
 
 You may share and adapt them for any purpose, including commercially, if you give credit:
 
-> Munyingi, S. K. (2026). Kenya elections data. https://github.com/munyingi/kenya-elections-data
+> Munyingi, S. (2026). Kenya elections data. https://github.com/munyingi/kenya-elections-data
 
 The election figures themselves are public records published by the Independent Electoral and Boundaries Commission,
 the former Electoral Commission of Kenya, the Kenya Gazette and the Independent Review Commission. Cite those documents
