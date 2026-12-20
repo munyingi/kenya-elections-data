@@ -1,0 +1,1894 @@
+{
+ "election": {
+  "year": 2017,
+  "type": "general",
+  "round": 1
+ },
+ "seat": "Woman Representative",
+ "status": "final",
+ "registered_not_published": true,
+ "source_document": {
+  "id": "iebc-2017-data-report",
+  "title": "IEBC Data Report of 2017 Elections",
+  "source_org": "IEBC",
+  "doc_type": "Official results compendium",
+  "page_reference": "Section for Woman Representative",
+  "url": "https://www.iebc.or.ke/uploads/resources/siEABKREDq.pdf",
+  "checksum": "sha256:6469ab334994c87932807ab463b638cce7e63ae8204da3f22d696fb65d3c5cb7",
+  "extraction_method": "pdfplumber column bands, pipeline/extract/iebc_2017_seats.py",
+  "known_limitation": "Votes only, no registered-voter or rejected-ballot column exists for this race, so turnout is unknown."
+ },
+ "contests": [
+  {
+   "unit_code": 1,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AMINA ABDALLA",
+     "party": "JP",
+     "votes": 87384
+    },
+    {
+     "person": "ELIZABETH LYDIA LUBALO",
+     "party": "IND",
+     "votes": 5281
+    },
+    {
+     "person": "SERAH MWIKALI MAKAU",
+     "party": "VDP",
+     "votes": 7541
+    },
+    {
+     "person": "MERCY MBITHE MAWEU",
+     "party": "FORD-K",
+     "votes": 5084
+    },
+    {
+     "person": "ASHA HUSSEIN MOHAMED",
+     "party": "ODM",
+     "votes": 186144
+    },
+    {
+     "person": "ZAMZAM CHIMBA MOHAMED",
+     "party": "WDM",
+     "votes": 25763
+    },
+    {
+     "person": "HALIMA ANWAR MOHAMMED",
+     "party": "MCCP",
+     "votes": 4121
+    },
+    {
+     "person": "KHADIJA ABDALLA MUHS1N",
+     "party": "IND",
+     "votes": 9491
+    },
+    {
+     "person": "ZIPPORAH TABU OBURA",
+     "party": "ANC",
+     "votes": 7114
+    },
+    {
+     "person": "AFIYA MKUWEWA RAMA",
+     "party": "IND",
+     "votes": 1891
+    }
+   ]
+  },
+  {
+   "unit_code": 2,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ZAINAB KALEKYE CHIDZUGA",
+     "party": "JP",
+     "votes": 52956
+    },
+    {
+     "person": "ZULEIKHA JU MA HASSAN",
+     "party": "ODM",
+     "votes": 86658
+    },
+    {
+     "person": "ANN WANJIKO MBURU",
+     "party": "MCCP",
+     "votes": 1938
+    },
+    {
+     "person": "MWANALIMA MWAPHEKU",
+     "party": "KANU",
+     "votes": 3773
+    },
+    {
+     "person": "FATUMA SULEIMAN TABWARA",
+     "party": "PDR",
+     "votes": 38737
+    }
+   ]
+  },
+  {
+   "unit_code": 3,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "UMMI KULTHUM ATHMAN",
+     "party": "IND",
+     "votes": 8884
+    },
+    {
+     "person": "AMIN JULIET RIZIKI BAYA",
+     "party": "IND",
+     "votes": 24830
+    },
+    {
+     "person": "JOSEPHINE CHIZI BEBORA",
+     "party": "KANU",
+     "votes": 10128
+    },
+    {
+     "person": "GERTRUDE BAHATI CHARO",
+     "party": "FPK",
+     "votes": 5354
+    },
+    {
+     "person": "WITNESS NYEVU KAMB1",
+     "party": "KADU-ASILI",
+     "votes": 16458
+    },
+    {
+     "person": "BETTY MEDZA K1TSAO",
+     "party": "IND",
+     "votes": 3977
+    },
+    {
+     "person": "MUNGA AMINA LAURA MNYAZI",
+     "party": "JP",
+     "votes": 69369
+    },
+    {
+     "person": "PRISCILLAR NZIKWA MUNGAH",
+     "party": "WDM",
+     "votes": 15307
+    },
+    {
+     "person": "GERTRUDE MBEYU MWANYANJE",
+     "party": "ODM",
+     "votes": 170868
+    }
+   ]
+  },
+  {
+   "unit_code": 4,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AMINA NURIA ABDULLAHI",
+     "party": "KANU",
+     "votes": 10976
+    },
+    {
+     "person": "ALFELT MUMBO ABIO",
+     "party": "ODM",
+     "votes": 4825
+    },
+    {
+     "person": "HALIMA WARE DURI",
+     "party": "JP",
+     "votes": 11272
+    },
+    {
+     "person": "MELISA NKONDO HADIDA",
+     "party": "ANC",
+     "votes": 3798
+    },
+    {
+     "person": "REHEMA HASSAN",
+     "party": "MCCP",
+     "votes": 22380
+    },
+    {
+     "person": "SADIA SANGO HUSSEIN",
+     "party": "WDM",
+     "votes": 16261
+    },
+    {
+     "person": "MARYANROON JELLE",
+     "party": "FORD-K",
+     "votes": 2820
+    },
+    {
+     "person": "MOHAMED SADDIA HALIMA KORO",
+     "party": "NARC-KENYA",
+     "votes": 5206
+    },
+    {
+     "person": "RUK1A ABD1 MOHAMED",
+     "party": "KPP",
+     "votes": 6885
+    },
+    {
+     "person": "ZAMZAM ZA1NAB SOBA",
+     "party": "MGPK",
+     "votes": 2605
+    }
+   ]
+  },
+  {
+   "unit_code": 5,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ESHA N1ZAR ABDALLA",
+     "party": "ODM",
+     "votes": 2295
+    },
+    {
+     "person": "MAR1YAM ABDALLA",
+     "party": "MCCP",
+     "votes": 554
+    },
+    {
+     "person": "ABUBAKAR MON1CAH MUTHON1 MARUBU",
+     "party": "1ND",
+     "votes": 9931
+    },
+    {
+     "person": "SHAK1LA ABDALLA MOHAMED",
+     "party": "WDM",
+     "votes": 13387
+    },
+    {
+     "person": "RUWE1DA OBO",
+     "party": "JP",
+     "votes": 23146
+    }
+   ]
+  },
+  {
+   "unit_code": 6,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MOHAMED ROS1NA MGHO1 K1SOCH1",
+     "party": "SDP",
+     "votes": 17708
+    },
+    {
+     "person": "LYD1A HA1KA M1Z1GH1",
+     "party": "JP",
+     "votes": 45528
+    },
+    {
+     "person": "MNENE PR1C1LAR MWAD1ME",
+     "party": "WDM",
+     "votes": 29508
+    },
+    {
+     "person": "HOPE AN1SA MWAK1O",
+     "party": "ODM",
+     "votes": 19546
+    }
+   ]
+  },
+  {
+   "unit_code": 7,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "SANGUL1 FATUMA K1NS1 ABASS",
+     "party": "ODM",
+     "votes": 23234
+    },
+    {
+     "person": "MARYAN SHE1KH ABD1KAD1R",
+     "party": "TAK",
+     "votes": 4035
+    },
+    {
+     "person": "ANAB MOHAMED GURE",
+     "party": "JP",
+     "votes": 38193
+    },
+    {
+     "person": "SHUKRA HUSSEIN GURE",
+     "party": "WDM",
+     "votes": 33679
+    },
+    {
+     "person": "AM1NA MOHAMED KE1NAN",
+     "party": "KANU",
+     "votes": 9388
+    },
+    {
+     "person": "EBLA EUROPE SAHAL",
+     "party": "FORD-K",
+     "votes": 5459
+    }
+   ]
+  },
+  {
+   "unit_code": 8,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "FATUMA GEDI AL1",
+     "party": "PDR",
+     "votes": 33353
+    },
+    {
+     "person": "BAREY DIIS BULLE",
+     "party": "ODM",
+     "votes": 11806
+    },
+    {
+     "person": "KATRA MOWLID HAJI",
+     "party": "KPP",
+     "votes": 2134
+    },
+    {
+     "person": "ORAY ADAN HUSSEIN",
+     "party": "KANU",
+     "votes": 13269
+    },
+    {
+     "person": "UBAH ABDI KAHIYE",
+     "party": "TAK",
+     "votes": 5096
+    },
+    {
+     "person": "FARHIYA ABDILLE MAALIM",
+     "party": "FPK",
+     "votes": 3121
+    },
+    {
+     "person": "HALIMA ABDILLE MOHAMUD",
+     "party": "JP",
+     "votes": 32550
+    },
+    {
+     "person": "HALIMA ALI OMAR",
+     "party": "FORD-K",
+     "votes": 17960
+    }
+   ]
+  },
+  {
+   "unit_code": 9,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AMINA HASSAN AHMED",
+     "party": "PDR",
+     "votes": 39406
+    },
+    {
+     "person": "AMINA GEDOW HASSAN",
+     "party": "EFP",
+     "votes": 65698
+    },
+    {
+     "person": "ETHILA MOHAMUD ISSAK",
+     "party": "JP",
+     "votes": 30862
+    }
+   ]
+  },
+  {
+   "unit_code": 10,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "FARHIYA YAROW ABDI",
+     "party": "DP",
+     "votes": 691
+    },
+    {
+     "person": "SAFIA SHEIKH ADAN",
+     "party": "JP",
+     "votes": 41012
+    },
+    {
+     "person": "AMINA GUYO HALAKE",
+     "party": "ODM",
+     "votes": 3711
+    },
+    {
+     "person": "NASRA IBRAHIM IBREN",
+     "party": "FAP",
+     "votes": 35336
+    },
+    {
+     "person": "ELIZABETH PIUS PANTOREN",
+     "party": "KANU",
+     "votes": 19804
+    },
+    {
+     "person": "CHRISTINE KOREYA SEYERE",
+     "party": "MCCP",
+     "votes": 8936
+    },
+    {
+     "person": "BERNADETTA SHAMA",
+     "party": "PNU",
+     "votes": 1138
+    }
+   ]
+  },
+  {
+   "unit_code": 11,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "OKOTU NASIBO HAWA ABD1RAHMAN",
+     "party": "WDM",
+     "votes": 2015
+    },
+    {
+     "person": "TIYAH GALGALO AL1",
+     "party": "IND",
+     "votes": 19226
+    },
+    {
+     "person": "REHEMA DIDA JALDESA",
+     "party": "JP",
+     "votes": 26544
+    },
+    {
+     "person": "BETSY KAARI THAMBU",
+     "party": "PNU",
+     "votes": 6305
+    }
+   ]
+  },
+  {
+   "unit_code": 12,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "CATHERINE ISAIAH",
+     "party": "MCCP",
+     "votes": 5200
+    },
+    {
+     "person": "KAGWIRIA ELIZABETH KAILEMIA",
+     "party": "PNU",
+     "votes": 16592
+    },
+    {
+     "person": "KARAMBU FLORENCE KAJUJU",
+     "party": "JP",
+     "votes": 231636
+    },
+    {
+     "person": "BETSY KINYA",
+     "party": "ODM",
+     "votes": 3801
+    },
+    {
+     "person": "SUSAN K M KINYUA",
+     "party": "KANU",
+     "votes": 2173
+    },
+    {
+     "person": "KAWIRA MWANGAZA",
+     "party": "IND",
+     "votes": 280044
+    }
+   ]
+  },
+  {
+   "unit_code": 13,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "PENINA NKAMBA KAMBANJA",
+     "party": "IND",
+     "votes": 56457
+    },
+    {
+     "person": "MURUNGI FLORIC KAGENI KAUNE",
+     "party": "NVP",
+     "votes": 1635
+    },
+    {
+     "person": "SARAH KARIMI KITHINJI",
+     "party": "ODM",
+     "votes": 2019
+    },
+    {
+     "person": "TABITHA MAUGI MBUNGU",
+     "party": "MCCP",
+     "votes": 21229
+    },
+    {
+     "person": "BEATRICE NKATHA NYAGA",
+     "party": "JP",
+     "votes": 93205
+    }
+   ]
+  },
+  {
+   "unit_code": 14,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MONICA CYOMBUA G1TAR1",
+     "party": "IND",
+     "votes": 21272
+    },
+    {
+     "person": "VIOLET MUKAMI GRACE",
+     "party": "AGANO",
+     "votes": 5617
+    },
+    {
+     "person": "RISPER KILUU KALELI",
+     "party": "IND",
+     "votes": 3249
+    },
+    {
+     "person": "ROSE RWAMBA MITARU",
+     "party": "IND",
+     "votes": 31016
+    },
+    {
+     "person": "DOROTHY NDITI MUCHUNGU",
+     "party": "MCCP",
+     "votes": 30957
+    },
+    {
+     "person": "NICERA NJOKI MUGO",
+     "party": "IND",
+     "votes": 3498
+    },
+    {
+     "person": "MARY NDUNGE MUTUA",
+     "party": "ODM",
+     "votes": 7369
+    },
+    {
+     "person": "SOPHIA MUTHONI NJERU",
+     "party": "PNU",
+     "votes": 6465
+    },
+    {
+     "person": "JANE WANJUKI NJIRU",
+     "party": "JP",
+     "votes": 96793
+    },
+    {
+     "person": "ROSEMARY WANJA NTHIGA",
+     "party": "IND",
+     "votes": 4735
+    },
+    {
+     "person": "SUSAN MBUYA NYAGA",
+     "party": "KANU",
+     "votes": 30482
+    },
+    {
+     "person": "JOSEPHINE WAMBURA",
+     "party": "DP",
+     "votes": 2366
+    }
+   ]
+  },
+  {
+   "unit_code": 15,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "IRENE MUTHONI KASALU",
+     "party": "WDM",
+     "votes": 232676
+    },
+    {
+     "person": "SOFIA KHAMISI",
+     "party": "JP",
+     "votes": 9156
+    },
+    {
+     "person": "JANE MWENDE K1BAT1",
+     "party": "IND",
+     "votes": 107813
+    },
+    {
+     "person": "KIMUYU HALIMA MBATHI MUTHENG1",
+     "party": "ALPK",
+     "votes": 3699
+    },
+    {
+     "person": "NELLIE ITHAE MWANZIA",
+     "party": "MCCP",
+     "votes": 5742
+    }
+   ]
+  },
+  {
+   "unit_code": 16,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AGNES KAVINDU MUTHAMA",
+     "party": "JP",
+     "votes": 95315
+    },
+    {
+     "person": "MBUKU JOYCE KAMENE",
+     "party": "WDM",
+     "votes": 219671
+    },
+    {
+     "person": "BENTA ANYANGO MAURA",
+     "party": "AGANO",
+     "votes": 4209
+    },
+    {
+     "person": "SUSAN MBINYA MUSYOKA",
+     "party": "IND",
+     "votes": 81566
+    },
+    {
+     "person": "VICTORIA NDUNGE MUSYOKI",
+     "party": "KANU",
+     "votes": 4595
+    },
+    {
+     "person": "FRANCISCA MUTINDA",
+     "party": "MCCP",
+     "votes": 10975
+    },
+    {
+     "person": "JANE MUTILE NDETI",
+     "party": "CCU",
+     "votes": 38047
+    },
+    {
+     "person": "COSMAS RITAH NDUNGE NDUNDA",
+     "party": "IND",
+     "votes": 12966
+    }
+   ]
+  },
+  {
+   "unit_code": 17,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JACINTA WANZA KIHUMBA",
+     "party": "ND",
+     "votes": 22129
+    },
+    {
+     "person": "JANE WAVINYA KITUNDU",
+     "party": "LPK",
+     "votes": 10664
+    },
+    {
+     "person": "MAINGI EUNICE MUNANIE KYALO",
+     "party": "JP",
+     "votes": 9489
+    },
+    {
+     "person": "MARGARET MULEI",
+     "party": "PICK",
+     "votes": 17234
+    },
+    {
+     "person": "MUMBUA ROSE MUSEO MUMO",
+     "party": "WDM",
+     "votes": 226875
+    },
+    {
+     "person": "GRACE MUENI MWEWA",
+     "party": "NARC",
+     "votes": 21612
+    },
+    {
+     "person": "FRANCIS MAUREEN WAVINYA NZIOKA",
+     "party": "KANU",
+     "votes": 22360
+    }
+   ]
+  },
+  {
+   "unit_code": 18,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "FAITH WAIRIMU GITAU",
+     "party": "JP",
+     "votes": 276386
+    },
+    {
+     "person": "ESTHER WAMBUI MAINA",
+     "party": "IND",
+     "votes": 1887
+    },
+    {
+     "person": "MONICAH MUCHEKE",
+     "party": "MCCP",
+     "votes": 9295
+    }
+   ]
+  },
+  {
+   "unit_code": 19,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "NYAMBURA JOYCE NJOKI GACHIMU",
+     "party": "DDA",
+     "votes": 9841
+    },
+    {
+     "person": "PRISCILLA NYOKABI KANYUA",
+     "party": "IND",
+     "votes": 107683
+    },
+    {
+     "person": "ALICE WANGARI MWANGI",
+     "party": "MCCP",
+     "votes": 4360
+    },
+    {
+     "person": "JANE SUSAN GATHII MWATHE",
+     "party": "NARC-KENYA",
+     "votes": 2094
+    },
+    {
+     "person": "CECILIA WANGECHI NDUNGU",
+     "party": "PNU",
+     "votes": 6646
+    },
+    {
+     "person": "RAHAB MUKAMI WACHIRA",
+     "party": "JP",
+     "votes": 260958
+    }
+   ]
+  },
+  {
+   "unit_code": 20,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "PURITY WANGUI NGIRICI",
+     "party": "JP",
+     "votes": 218551
+    },
+    {
+     "person": "BETH WAMBURA NGUNYI",
+     "party": "IND",
+     "votes": 11756
+    },
+    {
+     "person": "WINNIE KARIMI NJUGUNA",
+     "party": "IND",
+     "votes": 68956
+    }
+   ]
+  },
+  {
+   "unit_code": 21,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MAITU SABINA CHEGE",
+     "party": "JP",
+     "votes": 391825
+    },
+    {
+     "person": "WANJIRU EVELYN WAITHIRA NYOIKE",
+     "party": "IND",
+     "votes": 114684
+    }
+   ]
+  },
+  {
+   "unit_code": 22,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JANE WANJIRU CHEGE",
+     "party": "IND",
+     "votes": 26179
+    },
+    {
+     "person": "LYDIA NJERI NDUNG'U",
+     "party": "AGANO",
+     "votes": 17984
+    },
+    {
+     "person": "GATHONI WAMUCHOMBA",
+     "party": "JP",
+     "votes": 922829
+    },
+    {
+     "person": "JOYCE WANJIRU WANDIA",
+     "party": "PNU",
+     "votes": 14140
+    }
+   ]
+  },
+  {
+   "unit_code": 23,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JECINTA NGASIKE ABENYO",
+     "party": "IND",
+     "votes": 12731
+    },
+    {
+     "person": "JOYCE AKAI EMANIKOR",
+     "party": "JP",
+     "votes": 53731
+    },
+    {
+     "person": "PAULINE AKAI LOKURUKA",
+     "party": "ODM",
+     "votes": 49433
+    },
+    {
+     "person": "RHODA ARUPE LOYOR",
+     "party": "IND",
+     "votes": 2016
+    },
+    {
+     "person": "BEATRICE ASUKUL NAKUSA",
+     "party": "CCM",
+     "votes": 12106
+    },
+    {
+     "person": "CICILIA NANGETEI NAMULEN",
+     "party": "MCCP",
+     "votes": 1319
+    }
+   ]
+  },
+  {
+   "unit_code": 24,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "REGINA CHANG'OROK",
+     "party": "CCM",
+     "votes": 2535
+    },
+    {
+     "person": "NIGHT CHEROP CHONGORIO",
+     "party": "IND",
+     "votes": 716
+    },
+    {
+     "person": "BRIDGID FLORENCE CLEMENT",
+     "party": "ANC",
+     "votes": 839
+    },
+    {
+     "person": "TERESA PETER LOKICHU",
+     "party": "PNU",
+     "votes": 2568
+    },
+    {
+     "person": "CATHERINE MUKENYANG",
+     "party": "KANU",
+     "votes": 52988
+    },
+    {
+     "person": "CHEPKEMOI EMILY CHESANG PARTANY",
+     "party": "NVP",
+     "votes": 2849
+    },
+    {
+     "person": "LILIAN JANICE PLAPAN",
+     "party": "ODM",
+     "votes": 1411
+    },
+    {
+     "person": "MARY R1K1R1KO",
+     "party": "MCCP",
+     "votes": 613
+    },
+    {
+     "person": "RODAH CHEPKOPUS ROT1NO",
+     "party": "IND",
+     "votes": 23703
+    },
+    {
+     "person": "LILIAN CHEPTOO TOMITOM",
+     "party": "JP",
+     "votes": 62785
+    }
+   ]
+  },
+  {
+   "unit_code": 25,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "REBECCA MOIRA LENGUPAE",
+     "party": "JP",
+     "votes": 8293
+    },
+    {
+     "person": "PAULINE LENGURIS",
+     "party": "ODM",
+     "votes": 21449
+    },
+    {
+     "person": "JESPA LESEETO",
+     "party": "MCCP",
+     "votes": 368
+    },
+    {
+     "person": "MAISON LESHOOMO",
+     "party": "KANU",
+     "votes": 31496
+    },
+    {
+     "person": "AKIRU E SELINA",
+     "party": "PNU",
+     "votes": 2176
+    }
+   ]
+  },
+  {
+   "unit_code": 26,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JANET NANGABO WANYAMA",
+     "party": "JP",
+     "votes": 98778
+    },
+    {
+     "person": "EDITH CHEPKOECH BOR",
+     "party": "KANU",
+     "votes": 8684
+    },
+    {
+     "person": "ESTHER OLENJA KOLI",
+     "party": "ODM",
+     "votes": 15686
+    },
+    {
+     "person": "DOROTHY CHEROP MIKIS",
+     "party": "IND",
+     "votes": 24403
+    },
+    {
+     "person": "GLADYS NEKESA MULATI",
+     "party": "NVP",
+     "votes": 3246
+    },
+    {
+     "person": "IMMACULATE SHAMALA",
+     "party": "ANC",
+     "votes": 9799
+    },
+    {
+     "person": "KHAMUSA CHRISTINE SOITA",
+     "party": "FORD-K",
+     "votes": 85628
+    }
+   ]
+  },
+  {
+   "unit_code": 27,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MOIRA JEPKORIR CHEPKOK",
+     "party": "ANC",
+     "votes": 15033
+    },
+    {
+     "person": "JOSEPHINE CHERUTO",
+     "party": "KANU",
+     "votes": 5446
+    },
+    {
+     "person": "GRACE KENDAGOR K1PKEMO1",
+     "party": "MCCP",
+     "votes": 7313
+    },
+    {
+     "person": "RAEL CHEBICHII LELE1",
+     "party": "IND",
+     "votes": 85677
+    },
+    {
+     "person": "GLADYS JEPKOSGEI- SHOLLEI",
+     "party": "JP",
+     "votes": 224922
+    }
+   ]
+  },
+  {
+   "unit_code": 28,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BOSS JANE JEPKORIR CHEBAIBAI",
+     "party": "JP",
+     "votes": 91182
+    },
+    {
+     "person": "KIPTOO SUSAN KIPKETER CHEBET",
+     "party": "IND",
+     "votes": 10820
+    },
+    {
+     "person": "KOBILO JEPKOSGEI CHERUIYOT",
+     "party": "PDR",
+     "votes": 2935
+    },
+    {
+     "person": "FLORENCE KORAT",
+     "party": "IND",
+     "votes": 39384
+    },
+    {
+     "person": "JEPKOGEI BOINETT ELIZABETH LINGATOM",
+     "party": "ODM",
+     "votes": 798
+    },
+    {
+     "person": "KIPKIROR TRUPHENA YANO",
+     "party": "KANU",
+     "votes": 1077
+    }
+   ]
+  },
+  {
+   "unit_code": 29,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JEPKEMOI JANE CHEBET",
+     "party": "KANU",
+     "votes": 8055
+    },
+    {
+     "person": "NOLEGA VALTINE NANDOYA",
+     "party": "PPOK",
+     "votes": 13051
+    },
+    {
+     "person": "TECLA CHEBET TUM",
+     "party": "JP",
+     "votes": 247696
+    }
+   ]
+  },
+  {
+   "unit_code": 30,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KAPTUIYA CHEBOIWO",
+     "party": "IND",
+     "votes": 25635
+    },
+    {
+     "person": "CHEBOWO GLADWELL JESIRE CHERUIYOT",
+     "party": "KANU",
+     "votes": 64319
+    },
+    {
+     "person": "SUSAN CHEPKURUI K1MOSOP",
+     "party": "JP",
+     "votes": 48168
+    },
+    {
+     "person": "CHESIYNA GRACE JEMUTAI K1PTU1",
+     "party": "IND",
+     "votes": 46144
+    },
+    {
+     "person": "NAOMI TORONO",
+     "party": "CCM",
+     "votes": 5728
+    }
+   ]
+  },
+  {
+   "unit_code": 31,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JANE AGNES APOLLOS",
+     "party": "IND",
+     "votes": 48162
+    },
+    {
+     "person": "WANJIRA ESTHER WANJIRU KUIYUKIA",
+     "party": "MCCP",
+     "votes": 5522
+    },
+    {
+     "person": "MARY NGIMA WANJAU",
+     "party": "IND",
+     "votes": 6441
+    },
+    {
+     "person": "CATHERINE WARUGURU",
+     "party": "JP",
+     "votes": 138491
+    }
+   ]
+  },
+  {
+   "unit_code": 32,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "WANJIKU AGNES NJAMBI GITHINJI",
+     "party": "IND",
+     "votes": 109810
+    },
+    {
+     "person": "JANET WANGUI KAMAU",
+     "party": "NVP",
+     "votes": 9033
+    },
+    {
+     "person": "GRACE WANGUI KARUGA",
+     "party": "KANU",
+     "votes": 10196
+    },
+    {
+     "person": "ZIPPORAH MUTHONI KIMANI",
+     "party": "IND",
+     "votes": 40467
+    },
+    {
+     "person": "CHELULE LIZA",
+     "party": "JP",
+     "votes": 507999
+    },
+    {
+     "person": "CHEPKORIR GLADYS JEMUGE MUDAVE",
+     "party": "CCM",
+     "votes": 12318
+    },
+    {
+     "person": "KAMUREN ASSUMPTA WANGUI MUIRURI",
+     "party": "MCCP",
+     "votes": 5208
+    },
+    {
+     "person": "ASHA KURWA RASHID",
+     "party": "ODM",
+     "votes": 51882
+    },
+    {
+     "person": "SAIDI SAKINA",
+     "party": "SAFINA",
+     "votes": 2583
+    }
+   ]
+  },
+  {
+   "unit_code": 33,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AGNES CHEPKEMOI BUS1ENE1",
+     "party": "IND",
+     "votes": 23491
+    },
+    {
+     "person": "CHEPKORIR EDNAH",
+     "party": "IND",
+     "votes": 3325
+    },
+    {
+     "person": "JOSEPHINE ISELE",
+     "party": "MCCP",
+     "votes": 5662
+    },
+    {
+     "person": "LYDIA NANEU MASIKONTE",
+     "party": "CCM",
+     "votes": 44252
+    },
+    {
+     "person": "NYAMALO NKUMUM",
+     "party": "KANU",
+     "votes": 3270
+    },
+    {
+     "person": "SILANTOI MOSONI SIRERE",
+     "party": "ANC",
+     "votes": 1900
+    },
+    {
+     "person": "REBECCA TONKEI",
+     "party": "ODM",
+     "votes": 77776
+    },
+    {
+     "person": "NOONAISHI ROSELINDA SOIPAN TUYA",
+     "party": "JP",
+     "votes": 120417
+    }
+   ]
+  },
+  {
+   "unit_code": 34,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MARTHA KERUBO MARWA",
+     "party": "ANC",
+     "votes": 4576
+    },
+    {
+     "person": "JANE MUTHONI MUCHEKE",
+     "party": "PNU",
+     "votes": 4579
+    },
+    {
+     "person": "FLORENCE WAMBUI MWANGI",
+     "party": "KANU",
+     "votes": 2960
+    },
+    {
+     "person": "JUSTINE SIMAYIAI RAKITA",
+     "party": "WDM",
+     "votes": 19184
+    },
+    {
+     "person": "LUCY NANEU SHURAKE",
+     "party": "IND",
+     "votes": 3421
+    },
+    {
+     "person": "ESTHER KARAPIO SOMOIRE",
+     "party": "ODM",
+     "votes": 104486
+    },
+    {
+     "person": "JANET MARANIA TEYIAA",
+     "party": "JP",
+     "votes": 186085
+    }
+   ]
+  },
+  {
+   "unit_code": 35,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BEATRICE KEMEI",
+     "party": "PDR",
+     "votes": 111126
+    },
+    {
+     "person": "CHEPNGENO EMILY CHEROTICH K1RU1",
+     "party": "CCM",
+     "votes": 14961
+    },
+    {
+     "person": "FLORENCE KOSKEY",
+     "party": "JP",
+     "votes": 166706
+    },
+    {
+     "person": "CHEPNGETICH CHEPKORIR BATI VICKY",
+     "party": "KANU",
+     "votes": 8985
+    }
+   ]
+  },
+  {
+   "unit_code": 36,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BEATRICE CHEPKEMOI",
+     "party": "CCM",
+     "votes": 51091
+    },
+    {
+     "person": "JOYCE KORIR CHEPKOECH",
+     "party": "JP",
+     "votes": 205964
+    },
+    {
+     "person": "LILA CHEPKEMOI SIELEY",
+     "party": "KANU",
+     "votes": 5198
+    }
+   ]
+  },
+  {
+   "unit_code": 37,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MERCY SHITSUGANE LUSENO",
+     "party": "JP",
+     "votes": 35213
+    },
+    {
+     "person": "NANCY LUNGAHI MUDEHELI",
+     "party": "FPK",
+     "votes": 43626
+    },
+    {
+     "person": "ELSIE BUSIHILE MUHANDA",
+     "party": "ODM",
+     "votes": 290128
+    },
+    {
+     "person": "LYDIA PAMELLA NYANGALA",
+     "party": "ANC",
+     "votes": 136324
+    },
+    {
+     "person": "FATUMA OSUNDWA SHABAN",
+     "party": "FORD-K",
+     "votes": 47014
+    },
+    {
+     "person": "IRENE MUYOKA WANYONYI",
+     "party": "NARC-KENYA",
+     "votes": 8038
+    }
+   ]
+  },
+  {
+   "unit_code": 38,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BEATRICE KAHAI ADAGALA",
+     "party": "ANC",
+     "votes": 63641
+    },
+    {
+     "person": "MERCY WAMBUI AMBANI",
+     "party": "CCP",
+     "votes": 3569
+    },
+    {
+     "person": "Lucy Kamira Ambuchi",
+     "party": "KANU",
+     "votes": 6996
+    },
+    {
+     "person": "RHODAH MBANDU AMIMO",
+     "party": "ODM",
+     "votes": 39163
+    },
+    {
+     "person": "ALICE MUHONJA K1RAMB1",
+     "party": "JP",
+     "votes": 4880
+    },
+    {
+     "person": "MERCY ADEMA LUGAR1K1",
+     "party": "IND",
+     "votes": 4738
+    },
+    {
+     "person": "MARGARET MBUNI'",
+     "party": "NVP",
+     "votes": 10117
+    },
+    {
+     "person": "MUNALITSI EVERLYNE MINAYO",
+     "party": "UDP",
+     "votes": 2357
+    },
+    {
+     "person": "SYLVIA LEAH MING'ALA",
+     "party": "LPK",
+     "votes": 2008
+    },
+    {
+     "person": "MARY AMALEMBA NELIMA",
+     "party": "IND",
+     "votes": 20875
+    },
+    {
+     "person": "LORNAH OBIRI",
+     "party": "PPOK",
+     "votes": 18826
+    },
+    {
+     "person": "MARY ADHIAMBO OJUANG",
+     "party": "RLP",
+     "votes": 1222
+    },
+    {
+     "person": "MILLICENT CLEARE OLISA",
+     "party": "CMD",
+     "votes": 3968
+    }
+   ]
+  },
+  {
+   "unit_code": 39,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "HELLEN NANGEKHE MAINDI",
+     "party": "MCCP",
+     "votes": 5542
+    },
+    {
+     "person": "ANNAH NANDAKO MASIBO",
+     "party": "IND",
+     "votes": 6261
+    },
+    {
+     "person": "JACKLYNE NEKESA NYONGESA",
+     "party": "LPK",
+     "votes": 12028
+    },
+    {
+     "person": "SWEEN KHAYANGA NYONGESA",
+     "party": "ODM",
+     "votes": 16531
+    },
+    {
+     "person": "NANJALA ANTONINA MUYOKA SANGURA",
+     "party": "UDP",
+     "votes": 18627
+    },
+    {
+     "person": "MARGARET TOILI",
+     "party": "NARC-KENYA",
+     "votes": 5668
+    },
+    {
+     "person": "NABWALA CONSALATA WAKWABUBI",
+     "party": "IND",
+     "votes": 6919
+    },
+    {
+     "person": "NABWIRE CATHERINE WAMB1L1ANGA",
+     "party": "FORD-K",
+     "votes": 257063
+    },
+    {
+     "person": "NANJALA REGINALDA WANYONYI",
+     "party": "JP",
+     "votes": 83773
+    },
+    {
+     "person": "NAKHUMICHA KELLAN KHAOMA WAVOMBA",
+     "party": "ANC",
+     "votes": 7265
+    }
+   ]
+  },
+  {
+   "unit_code": 40,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ZILPAH CHEPKEMOI BETT",
+     "party": "NVP",
+     "votes": 5988
+    },
+    {
+     "person": "GRACE LYDIA CHELANGAT",
+     "party": "CCM",
+     "votes": 3934
+    },
+    {
+     "person": "ELIZABETH DEMTILA JUMA",
+     "party": "UDP",
+     "votes": 3326
+    },
+    {
+     "person": "SUSAN AUMA MANG'ENI",
+     "party": "ANC",
+     "votes": 65528
+    },
+    {
+     "person": "ISABELLA ANYONA MASINDE",
+     "party": "JP",
+     "votes": 15218
+    },
+    {
+     "person": "TAYLOR AQUINATA MULAMA",
+     "party": "LPK",
+     "votes": 8035
+    },
+    {
+     "person": "FLORENCE MWIKALI MUTUA",
+     "party": "ODM",
+     "votes": 145623
+    },
+    {
+     "person": "PAULINE MORINE NAGILA",
+     "party": "FORD-K",
+     "votes": 10448
+    },
+    {
+     "person": "ROSEMARY HANDA ODIMA",
+     "party": "IND",
+     "votes": 7128
+    },
+    {
+     "person": "WINNIE AWUOR OYUG1",
+     "party": "IND",
+     "votes": 7506
+    }
+   ]
+  },
+  {
+   "unit_code": 41,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "FLORENCE AKINYI ALUODO",
+     "party": "IND",
+     "votes": 180503
+    },
+    {
+     "person": "OMBAKA CHRISTINE ODUOR",
+     "party": "ODM",
+     "votes": 194367
+    },
+    {
+     "person": "VIOLET OMWAMBA",
+     "party": "JP",
+     "votes": 3255
+    }
+   ]
+  },
+  {
+   "unit_code": 42,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "GRACE ADHIAMBO AKUMU",
+     "party": "CCP",
+     "votes": 42199
+    },
+    {
+     "person": "BEATRICE OKALO ANYANGO",
+     "party": "JP",
+     "votes": 4202
+    },
+    {
+     "person": "ROZAAH AKINYI BUYU",
+     "party": "ODM",
+     "votes": 385952
+    },
+    {
+     "person": "HULDA ATIENO ODH1AMBO",
+     "party": "IND",
+     "votes": 2982
+    }
+   ]
+  },
+  {
+   "unit_code": 43,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "FLORENCE JUMA",
+     "party": "IND",
+     "votes": 16158
+    },
+    {
+     "person": "REBECCA LILIAN ACHIENG OKUNA",
+     "party": "JP",
+     "votes": 2734
+    },
+    {
+     "person": "GLADYS ATIENO WANGA",
+     "party": "ODM",
+     "votes": 476875
+    }
+   ]
+  },
+  {
+   "unit_code": 44,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "NYASUNA AGNES ACHIENG APELA",
+     "party": "FORD-K",
+     "votes": 6415
+    },
+    {
+     "person": "ANGELLAH BEVIN BHOKE",
+     "party": "FPK",
+     "votes": 33314
+    },
+    {
+     "person": "FATUMA ZAINAB MOHAMMED",
+     "party": "IND",
+     "votes": 59640
+    },
+    {
+     "person": "BHOKE CHRISTINE NCHAMAH",
+     "party": "JP",
+     "votes": 24663
+    },
+    {
+     "person": "PAMELA AWUOR OCHIENG",
+     "party": "ODM",
+     "votes": 194536
+    },
+    {
+     "person": "ROSELINE AKINYI OHANYA",
+     "party": "ANC",
+     "votes": 1631
+    }
+   ]
+  },
+  {
+   "unit_code": 45,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "GLADYS KEMUNTO AUNGA",
+     "party": "SAFINA",
+     "votes": 7959
+    },
+    {
+     "person": "ABURI DORICE",
+     "party": "JP",
+     "votes": 144973
+    },
+    {
+     "person": "MARY SALLY KERAA",
+     "party": "IND",
+     "votes": 28345
+    },
+    {
+     "person": "REBECCAH KEMUMA KEROS1",
+     "party": "MCCP",
+     "votes": 14561
+    },
+    {
+     "person": "LILIAN KEMUNTO MARWA",
+     "party": "ANC",
+     "votes": 6608
+    },
+    {
+     "person": "ANNE KERUBO MASENGE",
+     "party": "WDM",
+     "votes": 4215
+    },
+    {
+     "person": "LINET NYAETI MONGARE",
+     "party": "KSC",
+     "votes": 3091
+    },
+    {
+     "person": "ISABELLA MOSE",
+     "party": "FORD-K",
+     "votes": 4024
+    },
+    {
+     "person": "BOCHABERI NORAH MORAA OMBUI",
+     "party": "KNC",
+     "votes": 8516
+    },
+    {
+     "person": "PAMELLA MORAA ONCHABO",
+     "party": "PPOK",
+     "votes": 2233
+    },
+    {
+     "person": "VICKY NYABOKE ONDERI",
+     "party": "KANU",
+     "votes": 7913
+    },
+    {
+     "person": "JANET ONGERA",
+     "party": "ODM",
+     "votes": 171492
+    }
+   ]
+  },
+  {
+   "unit_code": 46,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ALICE NYANCHOKA CHAE",
+     "party": "ODM",
+     "votes": 24521
+    },
+    {
+     "person": "JANET BOCHABERI KOMENDA",
+     "party": "FORD-K",
+     "votes": 16855
+    },
+    {
+     "person": "MARY BUYAKI SAITI MATINI",
+     "party": "MCCP",
+     "votes": 4657
+    },
+    {
+     "person": "JERUSHA MONGINA MOMANYI",
+     "party": "JP",
+     "votes": 89577
+    },
+    {
+     "person": "CATHERINE MORAA NYAMATO",
+     "party": "IND",
+     "votes": 22231
+    },
+    {
+     "person": "GRACE BOSIBORI NYAMONGO",
+     "party": "WDM",
+     "votes": 23168
+    },
+    {
+     "person": "ANNED NYAKERARIO OBAIGWA",
+     "party": "KANU",
+     "votes": 12615
+    },
+    {
+     "person": "EUNIAH NYANDUKO OCHOK1",
+     "party": "CCM",
+     "votes": 4137
+    },
+    {
+     "person": "ANNAH NYAERA OMWEGA",
+     "party": "IND",
+     "votes": 1314
+    },
+    {
+     "person": "NANCY NYABOKE ONSONGO",
+     "party": "RBK",
+     "votes": 4539
+    }
+   ]
+  },
+  {
+   "unit_code": 47,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "NADYA KHAN",
+     "party": "MCCP",
+     "votes": 14893
+    },
+    {
+     "person": "ROSEMARY WAIRIMU MACHARIA",
+     "party": "IND",
+     "votes": 5448
+    },
+    {
+     "person": "RAHAB WANGUI NDAMBUKI",
+     "party": "WDM",
+     "votes": 20465
+    },
+    {
+     "person": "TERESIA ANTONY OMOLO",
+     "party": "PDU",
+     "votes": 7760
+    },
+    {
+     "person": "ESTHER MUTHONI PASSARIS",
+     "party": "ODM",
+     "votes": 865124
+    },
+    {
+     "person": "ROSANNA RACHEL WAMBUI SHEBESH",
+     "party": "JP",
+     "votes": 703293
+    },
+    {
+     "person": "KHADIJA RUGURU THEURI",
+     "party": "MSS",
+     "votes": 3835
+    },
+    {
+     "person": "WINNIE WANJA WAINAINA",
+     "party": "PNU",
+     "votes": 6930
+    }
+   ]
+  }
+ ]
+}

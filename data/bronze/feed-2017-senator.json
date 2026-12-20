@@ -1,0 +1,1684 @@
+{
+ "election": {
+  "year": 2017,
+  "type": "general",
+  "round": 1
+ },
+ "seat": "Senator",
+ "status": "final",
+ "registered_not_published": true,
+ "source_document": {
+  "id": "iebc-2017-data-report",
+  "title": "IEBC Data Report of 2017 Elections",
+  "source_org": "IEBC",
+  "doc_type": "Official results compendium",
+  "page_reference": "Section for Senator",
+  "url": "https://www.iebc.or.ke/uploads/resources/siEABKREDq.pdf",
+  "checksum": "sha256:6469ab334994c87932807ab463b638cce7e63ae8204da3f22d696fb65d3c5cb7",
+  "extraction_method": "pdfplumber column bands, pipeline/extract/iebc_2017_seats.py",
+  "known_limitation": "Votes only, no registered-voter or rejected-ballot column exists for this race, so turnout is unknown."
+ },
+ "contests": [
+  {
+   "unit_code": 1,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "YASSER ALI BAJABER",
+     "party": "FORD-K",
+     "votes": 14713
+    },
+    {
+     "person": "SHEIKH ONESMAS HABEL CHOME",
+     "party": "SPK",
+     "votes": 2879
+    },
+    {
+     "person": "FLORENCE FONDO",
+     "party": "VDP",
+     "votes": 7631
+    },
+    {
+     "person": "WAWUDA HAZEL NYAMOKI KATANA",
+     "party": "JP",
+     "votes": 76144
+    },
+    {
+     "person": "LAWRENCE KIMEU KISILU",
+     "party": "WDM",
+     "votes": 20045
+    },
+    {
+     "person": "MOHAMED ABBAS MOHAMMED",
+     "party": "IND",
+     "votes": 6705
+    },
+    {
+     "person": "HAMISI MASHOBO MWAGUYA",
+     "party": "IND",
+     "votes": 24784
+    },
+    {
+     "person": "MOHAMED FAKI MWINYIHAJI",
+     "party": "ODM",
+     "votes": 171745
+    },
+    {
+     "person": "JABESS MDHAI ODUOR",
+     "party": "IND",
+     "votes": 10978
+    },
+    {
+     "person": "STEPHEN MURE YAA",
+     "party": "MCCP",
+     "votes": 4268
+    }
+   ]
+  },
+  {
+   "unit_code": 2,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ISSA JUMA BOY",
+     "party": "ODM",
+     "votes": 75274
+    },
+    {
+     "person": "IBRAHIM BULUSHI",
+     "party": "FORD-K",
+     "votes": 18451
+    },
+    {
+     "person": "MOHAMED HAJI NURU LULA HASSAN",
+     "party": "ALPK",
+     "votes": 5708
+    },
+    {
+     "person": "STANLEY MATANO",
+     "party": "WDM",
+     "votes": 3367
+    },
+    {
+     "person": "MWENDAR ANTONY MULINGE MUIA",
+     "party": "ELP",
+     "votes": 3106
+    },
+    {
+     "person": "JAPHETH NZESYA MUTHOKA",
+     "party": "MCCP",
+     "votes": 7821
+    },
+    {
+     "person": "KOMBO MWERO",
+     "party": "KADU-ASILI",
+     "votes": 14015
+    },
+    {
+     "person": "HASSAN RASHID MZINGA",
+     "party": "KANU",
+     "votes": 6538
+    },
+    {
+     "person": "ABDALLAH JUMAA NGOZI",
+     "party": "DP",
+     "votes": 16507
+    },
+    {
+     "person": "MSHENGA VUYAA RUGA",
+     "party": "JP",
+     "votes": 36082
+    },
+    {
+     "person": "OMARI MWAWAKA WAZIRI",
+     "party": "CMD",
+     "votes": 3556
+    }
+   ]
+  },
+  {
+   "unit_code": 3,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "CHARLES DUNGA CHIGIRI",
+     "party": "WDM",
+     "votes": 8244
+    },
+    {
+     "person": "STEWART MADZAYO",
+     "party": "ODM",
+     "votes": 209004
+    },
+    {
+     "person": "LUCAS BAYA MWENI",
+     "party": "KADU-ASILI",
+     "votes": 34858
+    },
+    {
+     "person": "MAITHA EMMANUEL NDURYAH",
+     "party": "UDP",
+     "votes": 5549
+    },
+    {
+     "person": "KADENGE KENNEDY JAMES NYALE",
+     "party": "JP",
+     "votes": 61986
+    }
+   ]
+  },
+  {
+   "unit_code": 4,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "HANTIRO ABDUL BARAKO",
+     "party": "NARC-KENYA",
+     "votes": 2680
+    },
+    {
+     "person": "RAHMAN ALI ABDI BULE",
+     "party": "KANU",
+     "votes": 4873
+    },
+    {
+     "person": "JOHN MWANGI KARANJA",
+     "party": "NVP",
+     "votes": 1324
+    },
+    {
+     "person": "OMAR KOFA KOMORA",
+     "party": "FORD-K",
+     "votes": 1425
+    },
+    {
+     "person": "DUBOW BILE MADHOBE",
+     "party": "PDR",
+     "votes": 521
+    },
+    {
+     "person": "MOHAMED ODHA MARO",
+     "party": "KPP",
+     "votes": 1711
+    },
+    {
+     "person": "MICHAEL JUSTIN NKADUDA",
+     "party": "ODM",
+     "votes": 20799
+    },
+    {
+     "person": "BAKARI GARISE OMARA",
+     "party": "CCM",
+     "votes": 2106
+    },
+    {
+     "person": "MOLU GALGALO SHAMBARO",
+     "party": "WDM",
+     "votes": 19365
+    },
+    {
+     "person": "OSMAN ABDI WAKO",
+     "party": "DP",
+     "votes": 537
+    },
+    {
+     "person": "GOLICH JUMA WARIO",
+     "party": "JP",
+     "votes": 21573
+    }
+   ]
+  },
+  {
+   "unit_code": 5,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MAUR ABDALLA BWANAMAKA",
+     "party": "CCU",
+     "votes": 9672
+    },
+    {
+     "person": "HASSAN ABDALLA ALBEITY",
+     "party": "WDM",
+     "votes": 14374
+    },
+    {
+     "person": "ABDULRAHMAN LALI",
+     "party": "IND",
+     "votes": 2123
+    },
+    {
+     "person": "ABOUD ANUAR LOITIPTIP",
+     "party": "JP",
+     "votes": 14432
+    },
+    {
+     "person": "MOHDHAR ALI MOHAMED",
+     "party": "SAFINA",
+     "votes": 3360
+    },
+    {
+     "person": "MOHAMED HASHIM SALIM",
+     "party": "ANC",
+     "votes": 6950
+    },
+    {
+     "person": "ABDALLAH SHEELALI",
+     "party": "ODM",
+     "votes": 2965
+    },
+    {
+     "person": "ATHMAN DAVID MWAURE WAIHIGA",
+     "party": "AGANO",
+     "votes": 4889
+    }
+   ]
+  },
+  {
+   "unit_code": 6,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JEREMIAH KIWOI",
+     "party": "SDP",
+     "votes": 3634
+    },
+    {
+     "person": "JOYCE WANJALAH LAY",
+     "party": "JP",
+     "votes": 35590
+    },
+    {
+     "person": "HARUN MWADALI MWAENI",
+     "party": "TAK",
+     "votes": 3656
+    },
+    {
+     "person": "ELIJAH MWAMIDI MWANDOE",
+     "party": "WDM",
+     "votes": 4056
+    },
+    {
+     "person": "JOHNES MWARUMA",
+     "party": "ODM",
+     "votes": 43803
+    },
+    {
+     "person": "MWASHUSHE DONALD KISAKA MWAWASI",
+     "party": "AGANO",
+     "votes": 2060
+    },
+    {
+     "person": "CLEOPHAS NGETI",
+     "party": "FORD-K",
+     "votes": 4630
+    },
+    {
+     "person": "MAGHANGA ANNA KINA NYAMBU",
+     "party": "KANU",
+     "votes": 14775
+    }
+   ]
+  },
+  {
+   "unit_code": 7,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "YUSSUF ISSA ABDI",
+     "party": "WDM",
+     "votes": 41170
+    },
+    {
+     "person": "ADEN SUGOW AHAMED",
+     "party": "ODM",
+     "votes": 19366
+    },
+    {
+     "person": "MOHAMED YUSSUF GONI",
+     "party": "IND",
+     "votes": 694
+    },
+    {
+     "person": "MOHAMED YUSUF HAJI",
+     "party": "JP",
+     "votes": 44712
+    },
+    {
+     "person": "IDRISS IBRAHIM",
+     "party": "NARC-KENYA",
+     "votes": 1881
+    },
+    {
+     "person": "ABDILQADIR Mohamed Dakane KARUR",
+     "party": "KANU",
+     "votes": 686
+    },
+    {
+     "person": "AHMEDNOOR MOHAMUD",
+     "party": "TAK",
+     "votes": 5062
+    }
+   ]
+  },
+  {
+   "unit_code": 8,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "SALEH ABDIRAHMAN ABDIKADIR",
+     "party": "ODM",
+     "votes": 19066
+    },
+    {
+     "person": "ADAN ADOW MOHAMMED ABIKAR",
+     "party": "KANU",
+     "votes": 26771
+    },
+    {
+     "person": "ABDULLAHI ALI",
+     "party": "JP",
+     "votes": 35236
+    },
+    {
+     "person": "IBRAHIM MAHAT SALAT ALI",
+     "party": "SAFINA",
+     "votes": 18460
+    },
+    {
+     "person": "ABDIA HASSAN BARAKA",
+     "party": "JFP",
+     "votes": 883
+    },
+    {
+     "person": "HUSSEIN ABDI BARRE",
+     "party": "ANC",
+     "votes": 16571
+    },
+    {
+     "person": "ADAN NOOR HUSSEIN",
+     "party": "WDM",
+     "votes": 421
+    },
+    {
+     "person": "ABDI KHALIF MOHAMED",
+     "party": "LPK",
+     "votes": 590
+    }
+   ]
+  },
+  {
+   "unit_code": 9,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ABDINASIR KHALIF",
+     "party": "ODM",
+     "votes": 1563
+    },
+    {
+     "person": "MOHAMED MOHAMED MAALIM MAHAMUD",
+     "party": "JP",
+     "votes": 70316
+    },
+    {
+     "person": "HASSAN ADEN OSMAN",
+     "party": "EFP",
+     "votes": 63529
+    }
+   ]
+  },
+  {
+   "unit_code": 10,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "GALGALLO WAKO ABAGARO",
+     "party": "KANU",
+     "votes": 10632
+    },
+    {
+     "person": "GODANA HARGURA",
+     "party": "JP",
+     "votes": 55664
+    },
+    {
+     "person": "JOHN LOTO SEGELAN",
+     "party": "FAP",
+     "votes": 41722
+    },
+    {
+     "person": "MOHAMED ADAN WATO",
+     "party": "ODM",
+     "votes": 2351
+    }
+   ]
+  },
+  {
+   "unit_code": 11,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "DULLO FATUMA ADAN",
+     "party": "PDR",
+     "votes": 15026
+    },
+    {
+     "person": "MOHAMED LIBANI ANNA",
+     "party": "JP",
+     "votes": 12139
+    },
+    {
+     "person": "MOLU HUKA",
+     "party": "PNU",
+     "votes": 2457
+    },
+    {
+     "person": "ANDREW MOLA ILERE",
+     "party": "KANU",
+     "votes": 3955
+    },
+    {
+     "person": "KEN MUTUMA KAARIA",
+     "party": "ELP",
+     "votes": 4736
+    },
+    {
+     "person": "HUSSEIN HALAKE ROBA",
+     "party": "IND",
+     "votes": 14395
+    },
+    {
+     "person": "OBAROBA GODANA WAKO",
+     "party": "ODM",
+     "votes": 1342
+    }
+   ]
+  },
+  {
+   "unit_code": 12,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MILTON MUGAMBI IMANYARA",
+     "party": "PNU",
+     "votes": 183263
+    },
+    {
+     "person": "ZABLON ITEWA",
+     "party": "MGPK",
+     "votes": 8793
+    },
+    {
+     "person": "MATHENGE FRANKLIN MITHIKA LINTURI",
+     "party": "JP",
+     "votes": 308690
+    },
+    {
+     "person": "JAPHETH KOBIAH MARANYA",
+     "party": "IND",
+     "votes": 17582
+    },
+    {
+     "person": "GIDEON MEENYE",
+     "party": "DP",
+     "votes": 4508
+    },
+    {
+     "person": "KAUMBUTHU KATHENDU MWITI",
+     "party": "IND",
+     "votes": 4754
+    },
+    {
+     "person": "ANDERSON GIDEON GITONGA THURANIRA",
+     "party": "MCCP",
+     "votes": 13546
+    }
+   ]
+  },
+  {
+   "unit_code": 13,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KITHURE KINDIKI A K",
+     "party": "JP",
+     "votes": 120076
+    },
+    {
+     "person": "FRANCIS KIAMBI KIRIIRO",
+     "party": "MCCP",
+     "votes": 54337
+    }
+   ]
+  },
+  {
+   "unit_code": 14,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MATANKA JOSHUA M KANAKE",
+     "party": "MCCP",
+     "votes": 13818
+    },
+    {
+     "person": "AUGUSTINE NJERU KATHANGU",
+     "party": "FORD",
+     "votes": 16133
+    },
+    {
+     "person": "ALEXANDER MUNYI MUNDIGI",
+     "party": "IND",
+     "votes": 37125
+    },
+    {
+     "person": "PETER NJERU NDWIGA",
+     "party": "JP",
+     "votes": 163208
+    },
+    {
+     "person": "PITHON MUGAMBI NGURU",
+     "party": "PNU",
+     "votes": 8911
+    },
+    {
+     "person": "KENNEDY NDEGWA NJERU",
+     "party": "ODM",
+     "votes": 8105
+    }
+   ]
+  },
+  {
+   "unit_code": 15,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "DORCAS MWENDE KAMETA",
+     "party": "JP",
+     "votes": 30415
+    },
+    {
+     "person": "ELIJAH MUIMI KILONZI",
+     "party": "CCU",
+     "votes": 26829
+    },
+    {
+     "person": "STEPHEN MUTUA KILONZO",
+     "party": "MCCP",
+     "votes": 31405
+    },
+    {
+     "person": "RAVASPAUL KYALO MUTIISYA",
+     "party": "IND",
+     "votes": 18332
+    },
+    {
+     "person": "ENOCH KIIO WAMBUA",
+     "party": "WDM",
+     "votes": 250370
+    }
+   ]
+  },
+  {
+   "unit_code": 16,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KIOKO MWALILI HENRY",
+     "party": "MCCP",
+     "votes": 22210
+    },
+    {
+     "person": "CARLOS BONIFACE KABAKA",
+     "party": "CCU",
+     "votes": 162530
+    },
+    {
+     "person": "MUTINDA JACKSON KALLA",
+     "party": "WDM",
+     "votes": 152940
+    },
+    {
+     "person": "MUSYOKA JOHN MUTUA KATUKU",
+     "party": "PTP",
+     "votes": 84856
+    },
+    {
+     "person": "WINFRED NUNUVA MUTUA",
+     "party": "JP",
+     "votes": 45484
+    }
+   ]
+  },
+  {
+   "unit_code": 17,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MUTULA KILONZO JUNIOR",
+     "party": "WDM",
+     "votes": 320230
+    },
+    {
+     "person": "URBANUS KATUMO",
+     "party": "IND",
+     "votes": 1993
+    },
+    {
+     "person": "MUTHOKA PETER ELIUD MAUNDU",
+     "party": "JP",
+     "votes": 7750
+    },
+    {
+     "person": "MUTUA DANIEL MUTHENYA NZEKI",
+     "party": "MCCP",
+     "votes": 2043
+    }
+   ]
+  },
+  {
+   "unit_code": 18,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BEATRICE KAMAU",
+     "party": "IND",
+     "votes": 15092
+    },
+    {
+     "person": "GATHONI JOHN MUHIA METHU",
+     "party": "MCCP",
+     "votes": 12342
+    },
+    {
+     "person": "PAUL GITHIOMI MWANGI",
+     "party": "JP",
+     "votes": 259955
+    }
+   ]
+  },
+  {
+   "unit_code": 19,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "DANIEL WAMAHIU KIONGO",
+     "party": "IND",
+     "votes": 99192
+    },
+    {
+     "person": "ENG EPHRAIM KIRINYAGA",
+     "party": "JP",
+     "votes": 268990
+    },
+    {
+     "person": "MWANGI MAINA PATRICK GUKURA MURAYA",
+     "party": "MCCP",
+     "votes": 5683
+    },
+    {
+     "person": "PAUL KANJA MWARIRI",
+     "party": "IND",
+     "votes": 2335
+    },
+    {
+     "person": "STEVE MAINA NDERI",
+     "party": "ND",
+     "votes": 2956
+    },
+    {
+     "person": "WAMBUGU NYAMU",
+     "party": "IND",
+     "votes": 14095
+    }
+   ]
+  },
+  {
+   "unit_code": 20,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "DANIEL KARABA DICKSON",
+     "party": "JP",
+     "votes": 130925
+    },
+    {
+     "person": "DISHON KIRIMA KARIMI",
+     "party": "NARC-KENYA",
+     "votes": 9089
+    },
+    {
+     "person": "",
+     "party": "IND",
+     "votes": 11987
+    },
+    {
+     "person": "JAMES KARIMI CHARLES KARUBIU KIBIRU",
+     "party": "IND",
+     "votes": 147921
+    }
+   ]
+  },
+  {
+   "unit_code": 21,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "REUBENSON JAMES KEMBI GITURA",
+     "party": "IND",
+     "votes": 227383
+    },
+    {
+     "person": "IRUNGU KANG'ATA",
+     "party": "JP",
+     "votes": 279351
+    }
+   ]
+  },
+  {
+   "unit_code": 22,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KEVIN CHEGE GITHUKU",
+     "party": "NARC-KENYA",
+     "votes": 8381
+    },
+    {
+     "person": "WAMATANGI PAUL KIMANI",
+     "party": "JP",
+     "votes": 732625
+    },
+    {
+     "person": "JULIET GATHONI KIMEMIAH",
+     "party": "KANU",
+     "votes": 15227
+    },
+    {
+     "person": "PAUL KARUNGO THANGWA",
+     "party": "IND",
+     "votes": 223988
+    }
+   ]
+  },
+  {
+   "unit_code": 23,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "WILLIAM LOSENGEI EROT",
+     "party": "CCM",
+     "votes": 1723
+    },
+    {
+     "person": "DAMIEN ARYONG FREDRICK",
+     "party": "FORD-K",
+     "votes": 1177
+    },
+    {
+     "person": "NAWOT MALACHY IMANA",
+     "party": "ODM",
+     "votes": 71813
+    },
+    {
+     "person": "CHARLES EKAL GEOFFREY EYANAE KAITUKO",
+     "party": "JP",
+     "votes": 56972
+    }
+   ]
+  },
+  {
+   "unit_code": 24,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JULIUS RECHA MURGOR",
+     "party": "JP",
+     "votes": 59206
+    },
+    {
+     "person": "SAMUEL LOSURON POGHISIO",
+     "party": "KANU",
+     "votes": 90957
+    }
+   ]
+  },
+  {
+   "unit_code": 25,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "STEVE LTUMBESI LELEGWE",
+     "party": "JP",
+     "votes": 32256
+    },
+    {
+     "person": "PARTAMEI LEPARIYO",
+     "party": "ODM",
+     "votes": 12486
+    },
+    {
+     "person": "SAMMY PRISA LESHORE",
+     "party": "KANU",
+     "votes": 19022
+    }
+   ]
+  },
+  {
+   "unit_code": 26,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "PETER KIPTANUI CHEMUIGUT",
+     "party": "IND",
+     "votes": 3442
+    },
+    {
+     "person": "KIPRUTO RONO KIRWA",
+     "party": "ANC",
+     "votes": 40777
+    },
+    {
+     "person": "BEATRICE KHAKALI KITIAVI",
+     "party": "ODM",
+     "votes": 13725
+    },
+    {
+     "person": "STANLEY KILIMO KORE",
+     "party": "KANU",
+     "votes": 4582
+    },
+    {
+     "person": "MICHAEL MALING'A MBITO",
+     "party": "JP",
+     "votes": 71471
+    },
+    {
+     "person": "HENRY TIOLE NDIEMA",
+     "party": "FORD-K",
+     "votes": 70846
+    },
+    {
+     "person": "JOHN LEWIS NDOMBI",
+     "party": "IND",
+     "votes": 2798
+    },
+    {
+     "person": "CATHERINE OKUMU",
+     "party": "IND",
+     "votes": 22231
+    },
+    {
+     "person": "NABWALA MUKIITE DAVID KINISU SIFUNA",
+     "party": "IND",
+     "votes": 9725
+    },
+    {
+     "person": "JOHN KENNEDY WAFULA",
+     "party": "IND",
+     "votes": 6146
+    }
+   ]
+  },
+  {
+   "unit_code": 27,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "WANJALA MARGARET KAMAR",
+     "party": "JP",
+     "votes": 229796
+    },
+    {
+     "person": "JEPKOECH PHILIP KIPSOI KIYENG",
+     "party": "LPK",
+     "votes": 5840
+    },
+    {
+     "person": "THOMAS KIPKURUI MURGOR",
+     "party": "ODM",
+     "votes": 16369
+    },
+    {
+     "person": "ROBERT KEMEI ROTICH",
+     "party": "IND",
+     "votes": 87290
+    },
+    {
+     "person": "EMILIANO TONUI",
+     "party": "KANU",
+     "votes": 2352
+    }
+   ]
+  },
+  {
+   "unit_code": 28,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KIPKORIR CORNELIUS CHEPSOI",
+     "party": "IND",
+     "votes": 2284
+    },
+    {
+     "person": "KIPCHIRCHIR JOEL KIPKEMBOI DAVID MWOLE KIBOSS KIMAIYO",
+     "party": "KANU",
+     "votes": 21884
+    },
+    {
+     "person": "ONESIMUS MURKOMEN",
+     "party": "JP",
+     "votes": 117398
+    }
+   ]
+  },
+  {
+   "unit_code": 29,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KIPCHUMBA THOMAS KIPRONO KORIR",
+     "party": "MCCP",
+     "votes": 20956
+    },
+    {
+     "person": "CHERARKEY K SAMSON",
+     "party": "JP",
+     "votes": 246515
+    }
+   ]
+  },
+  {
+   "unit_code": 30,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "KENNEDY AYABEI",
+     "party": "ODM",
+     "votes": 3439
+    },
+    {
+     "person": "KIPCHUMBA AYABEI SIMON KIPRONO CHELUGUI",
+     "party": "JP",
+     "votes": 70182
+    },
+    {
+     "person": "CHELUGUI GIDEON KIPSIELEI MOI",
+     "party": "KANU",
+     "votes": 116290
+    }
+   ]
+  },
+  {
+   "unit_code": 31,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "TOWETT JOHN MAINA KAMUNYA",
+     "party": "KANU",
+     "votes": 54211
+    },
+    {
+     "person": "NJENGA JOHN KINYUA NDERITU",
+     "party": "JP",
+     "votes": 144371
+    }
+   ]
+  },
+  {
+   "unit_code": 32,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "SUSAN WAKARURA KIHIKA",
+     "party": "JP",
+     "votes": 672343
+    },
+    {
+     "person": "MARGARET KIIRU",
+     "party": "IND",
+     "votes": 8416
+    },
+    {
+     "person": "WANJIKU WILLY MUKOMA MUNYUTHE",
+     "party": "IND",
+     "votes": 4858
+    },
+    {
+     "person": "SAMWEL OMONDI OGADA",
+     "party": "ODM",
+     "votes": 57524
+    },
+    {
+     "person": "DANIEL RONO",
+     "party": "TAK",
+     "votes": 6876
+    }
+   ]
+  },
+  {
+   "unit_code": 33,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ALBERT KIPLANGAT",
+     "party": "NVP",
+     "votes": 72632
+    },
+    {
+     "person": "NKOIDILA OLE LANKAS",
+     "party": "JP",
+     "votes": 81550
+    },
+    {
+     "person": "THOMAS MAITAI",
+     "party": "IND",
+     "votes": 3634
+    },
+    {
+     "person": "LEDAMA OLE KINA",
+     "party": "ODM",
+     "votes": 122565
+    }
+   ]
+  },
+  {
+   "unit_code": 34,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "PHILLIP SALAU MPAAYEI",
+     "party": "JP",
+     "votes": 169273
+    },
+    {
+     "person": "OLIVER LEMACHON OLESEKI",
+     "party": "LPK",
+     "votes": 4415
+    },
+    {
+     "person": "PAUL SAINEPO PAITAH",
+     "party": "PNU",
+     "votes": 4646
+    },
+    {
+     "person": "JASON KAREISI PARANTAI",
+     "party": "WDM",
+     "votes": 9584
+    },
+    {
+     "person": "DANIEL KOILEL TINAAYAI",
+     "party": "ODM",
+     "votes": 137049
+    }
+   ]
+  },
+  {
+   "unit_code": 35,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "OLE ISAAC KIPKURUI BIEGON",
+     "party": "ODM",
+     "votes": 9444
+    },
+    {
+     "person": "AARON KIPKIRUI CHERUIYOT",
+     "party": "JP",
+     "votes": 278059
+    },
+    {
+     "person": "TONY KIPKORIR KOECH",
+     "party": "MCCP",
+     "votes": 4840
+    },
+    {
+     "person": "DAVID KIPKOECH A MUTAI",
+     "party": "KANU",
+     "votes": 8826
+    }
+   ]
+  },
+  {
+   "unit_code": 36,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ANDREW KIBET TOWEET",
+     "party": "IND",
+     "votes": 2506
+    },
+    {
+     "person": "SAMUEL KIPKEMOI KIRUI",
+     "party": "NVP",
+     "votes": 1087
+    },
+    {
+     "person": "STEPHEN KOSKEY",
+     "party": "CCM",
+     "votes": 13696
+    },
+    {
+     "person": "KIPLANGAT ANDREW KIMUTAI LANGAT",
+     "party": "ODM",
+     "votes": 5061
+    },
+    {
+     "person": "CHRISTOPHER LANGAT",
+     "party": "JP",
+     "votes": 140396
+    },
+    {
+     "person": "ANDREW NICHOLAS KIPTOO SALAT",
+     "party": "KANU",
+     "votes": 100506
+    }
+   ]
+  },
+  {
+   "unit_code": 37,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ARAP KORIR MARTIN LUTHER ANDATI",
+     "party": "MDP",
+     "votes": 29300
+    },
+    {
+     "person": "KINGS A STANLEY LIVONDO",
+     "party": "JP",
+     "votes": 50487
+    },
+    {
+     "person": "CLEOPHAS MALALAH",
+     "party": "ANC",
+     "votes": 258178
+    },
+    {
+     "person": "WAKHUNGU CAROLYNE INDASI MWONYONYO",
+     "party": "NLP",
+     "votes": 25739
+    },
+    {
+     "person": "SETH AMBUSINI PANYAKO",
+     "party": "ODM",
+     "votes": 198602
+    },
+    {
+     "person": "SAMMY OLIVER WASHIKO",
+     "party": "FORD-K",
+     "votes": 19112
+    }
+   ]
+  },
+  {
+   "unit_code": 38,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "AINA JAIRUS BOSTON AMAYI",
+     "party": "FPK",
+     "votes": 13250
+    },
+    {
+     "person": "HENRY EMBEYWA ETENDE",
+     "party": "FORD-K",
+     "votes": 5059
+    },
+    {
+     "person": "KHANIRI GEORGE",
+     "party": "ANC",
+     "votes": 133155
+    },
+    {
+     "person": "HUMPHREY IMBWAGA",
+     "party": "ODM",
+     "votes": 14172
+    },
+    {
+     "person": "LIHANDA PATRICK RALPH KENYA",
+     "party": "JP",
+     "votes": 5686
+    },
+    {
+     "person": "MAURICE KANGAYA MAKOMERE",
+     "party": "PPOK",
+     "votes": 21025
+    },
+    {
+     "person": "JULIUS AMIRA SAISI",
+     "party": "UDP",
+     "votes": 7880
+    }
+   ]
+  },
+  {
+   "unit_code": 39,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "DAVID BARASA MAKALI",
+     "party": "ANC",
+     "votes": 31064
+    },
+    {
+     "person": "EUSEBIUS JUMA MUKHWANA",
+     "party": "JP",
+     "votes": 58461
+    },
+    {
+     "person": "BONFACE WAYNE NYONGESA",
+     "party": "ODM",
+     "votes": 29394
+    },
+    {
+     "person": "CHRISPUS WAMUKOTA",
+     "party": "IND",
+     "votes": 4947
+    },
+    {
+     "person": "WAMOYO MOSES MASIKA WETANGULA",
+     "party": "FORD-K",
+     "votes": 294384
+    }
+   ]
+  },
+  {
+   "unit_code": 40,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ALI NOOR ABDI",
+     "party": "JP",
+     "votes": 6908
+    },
+    {
+     "person": "FELIX REUBEN EGESSA",
+     "party": "IND",
+     "votes": 1636
+    },
+    {
+     "person": "LONE OKUMU FELIX",
+     "party": "IND",
+     "votes": 1987
+    },
+    {
+     "person": "KAREN ADUOL KASSAM",
+     "party": "LPK",
+     "votes": 9669
+    },
+    {
+     "person": "PETER HILLARY MAINGA",
+     "party": "MDG",
+     "votes": 1825
+    },
+    {
+     "person": "ANDREW OMTATAH OKOITIQOKIYA",
+     "party": "FORD-K",
+     "votes": 110510
+    },
+    {
+     "person": "FRANCIS MUGENI OMALA",
+     "party": "RBK",
+     "votes": 1588
+    },
+    {
+     "person": "JOEL OMULEPU",
+     "party": "UDM",
+     "votes": 1508
+    },
+    {
+     "person": "SITSWILA AMOS WAKO",
+     "party": "ODM",
+     "votes": 141178
+    }
+   ]
+  },
+  {
+   "unit_code": 41,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "JACOB OCHIENG OLUOCH",
+     "party": "JP",
+     "votes": 6265
+    },
+    {
+     "person": "JAMES AGGREY ORENGO",
+     "party": "ODM",
+     "votes": 372075
+    }
+   ]
+  },
+  {
+   "unit_code": 42,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "BOB MILLICENT ABUDHO",
+     "party": "FORD-K",
+     "votes": 12005
+    },
+    {
+     "person": "ANYANGO WINSTON OCHORO AYOKI",
+     "party": "JP",
+     "votes": 5059
+    },
+    {
+     "person": "JAMES OGODA MUGA",
+     "party": "IND",
+     "votes": 58893
+    },
+    {
+     "person": "FREDRICK OTIENO OUTA",
+     "party": "ODM",
+     "votes": 358465
+    }
+   ]
+  },
+  {
+   "unit_code": 43,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "MOSES OTIENO KAJWANG",
+     "party": "ODM",
+     "votes": 329447
+    },
+    {
+     "person": "JOHN OWUOR OGOLLA",
+     "party": "JP",
+     "votes": 1816
+    },
+    {
+     "person": "FRED RABONGO",
+     "party": "IND",
+     "votes": 72117
+    }
+   ]
+  },
+  {
+   "unit_code": 44,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "TIMOTHY ASIAGO",
+     "party": "IND",
+     "votes": 14043
+    },
+    {
+     "person": "GHOROBAH FRANCIS DAWO KAWA",
+     "party": "IND",
+     "votes": 2207
+    },
+    {
+     "person": "BILLY GRAHAM MIJUNGU",
+     "party": "IND",
+     "votes": 5168
+    },
+    {
+     "person": "OKUMU DICKSON OGOLA OGOLA",
+     "party": "IND",
+     "votes": 15231
+    },
+    {
+     "person": "BEN OLUOCH OKELLO",
+     "party": "ODM",
+     "votes": 187558
+    },
+    {
+     "person": "EDDY GICHERU OKETCH",
+     "party": "IND",
+     "votes": 50227
+    },
+    {
+     "person": "CHARLES OYUGI OWINO",
+     "party": "ANC",
+     "votes": 4021
+    },
+    {
+     "person": "SOLOMON HODO RUGARIA",
+     "party": "IND",
+     "votes": 42676
+    }
+   ]
+  },
+  {
+   "unit_code": 45,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "RICHARD MINYEGA ATEMBA",
+     "party": "KNC",
+     "votes": 9669
+    },
+    {
+     "person": "VINCENT MOSE GEKONE",
+     "party": "PEP",
+     "votes": 2498
+    },
+    {
+     "person": "JAMES OMINGO MAGARA",
+     "party": "PDP",
+     "votes": 118688
+    },
+    {
+     "person": "SAMWEL OKEMWA MISHAEL",
+     "party": "FORD-K",
+     "votes": 4326
+    },
+    {
+     "person": "RICHARD LAUREL MOKUA",
+     "party": "KSC",
+     "votes": 4376
+    },
+    {
+     "person": "CHARLES AYAKO NYACHAE",
+     "party": "JP",
+     "votes": 71747
+    },
+    {
+     "person": "BENAYO M IHAJI NYAMWEGA",
+     "party": "ELP",
+     "votes": 1691
+    },
+    {
+     "person": "KENNEDY OMBATI",
+     "party": "LPK",
+     "votes": 2684
+    },
+    {
+     "person": "MOMANYI ISAAC MOKUA ONCHAGWA",
+     "party": "IND",
+     "votes": 3592
+    },
+    {
+     "person": "SAMSON KEGENGO ONGERI",
+     "party": "ODM",
+     "votes": 183375
+    },
+    {
+     "person": "OOGA JUSTUS RASUGU",
+     "party": "NLP",
+     "votes": 2749
+    }
+   ]
+  },
+  {
+   "unit_code": 46,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "ABUYA ABUYA",
+     "party": "KSC",
+     "votes": 2580
+    },
+    {
+     "person": "TOM NYAYIEMI MOGAKA",
+     "party": "RBK",
+     "votes": 11080
+    },
+    {
+     "person": "ERICK OKONGO MOGENI",
+     "party": "ODM",
+     "votes": 72629
+    },
+    {
+     "person": "NYAMBEGA MOSE",
+     "party": "WDM",
+     "votes": 54593
+    },
+    {
+     "person": "JOSEPH KIANGOI OMBASA",
+     "party": "JP",
+     "votes": 44711
+    },
+    {
+     "person": "TIMOTHY OBARE RIOBA",
+     "party": "IND",
+     "votes": 3746
+    },
+    {
+     "person": "MOUNDE WALTER SAMUEL",
+     "party": "ANC",
+     "votes": 2506
+    }
+   ]
+  },
+  {
+   "unit_code": 47,
+   "unit_level": "county",
+   "rejected": 0,
+   "unopposed": null,
+   "candidates": [
+    {
+     "person": "RAMESHCHANDRA GORASIA",
+     "party": "WDM",
+     "votes": 41459
+    },
+    {
+     "person": "GOVIND SUZANNE SILANTOI LENGEWA",
+     "party": "IND",
+     "votes": 31877
+    },
+    {
+     "person": "ZACHARIAH MATAYO",
+     "party": "RLP",
+     "votes": 10051
+    },
+    {
+     "person": "MOMANYI DENNIS NDWIGA NTHUMBI",
+     "party": "AGANO",
+     "votes": 12215
+    },
+    {
+     "person": "JOHNSON ARTHUR SAKAJA",
+     "party": "JP",
+     "votes": 832841
+    },
+    {
+     "person": "EDWINE WATENYA SIFUNA",
+     "party": "ODM",
+     "votes": 691414
+    },
+    {
+     "person": "JOHN WAMAGATA",
+     "party": "SAFINA",
+     "votes": 7300
+    }
+   ]
+  }
+ ]
+}

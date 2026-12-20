@@ -1,0 +1,1921 @@
+unit_level,unit_code,unit_name,county_code,constituency_code,registered,source_id,source_page
+county,001,Mombasa,001,,641913,iebc-2022-register-gazette,25
+county,002,Kwale,002,,328253,iebc-2022-register-gazette,25
+county,003,Kilifi,003,,588602,iebc-2022-register-gazette,25
+county,004,Tana River,004,,141096,iebc-2022-register-gazette,25
+county,005,Lamu,005,,81453,iebc-2022-register-gazette,25
+county,006,Taita Taveta,006,,181827,iebc-2022-register-gazette,25
+county,007,Garissa,007,,201473,iebc-2022-register-gazette,25
+county,008,Wajir,008,,207758,iebc-2022-register-gazette,25
+county,009,Mandera,009,,217030,iebc-2022-register-gazette,25
+county,010,Marsabit,010,,166912,iebc-2022-register-gazette,25
+county,011,Isiolo,011,,89504,iebc-2022-register-gazette,25
+county,012,Meru,012,,772139,iebc-2022-register-gazette,25
+county,013,Tharaka - Nithi,013,,231932,iebc-2022-register-gazette,25
+county,014,Embu,014,,334302,iebc-2022-register-gazette,25
+county,015,Kitui,015,,532758,iebc-2022-register-gazette,25
+county,016,Machakos,016,,687565,iebc-2022-register-gazette,25
+county,017,Makueni,017,,479401,iebc-2022-register-gazette,25
+county,018,Nyandarua,018,,361165,iebc-2022-register-gazette,25
+county,019,Nyeri,019,,481632,iebc-2022-register-gazette,25
+county,020,Kirinyaga,020,,376001,iebc-2022-register-gazette,25
+county,021,Murang'a,021,,620929,iebc-2022-register-gazette,25
+county,022,Kiambu,022,,1275008,iebc-2022-register-gazette,25
+county,023,Turkana,023,,238528,iebc-2022-register-gazette,26
+county,024,West Pokot,024,,220026,iebc-2022-register-gazette,26
+county,025,Samburu,025,,100014,iebc-2022-register-gazette,26
+county,026,Trans Nzoia,026,,398981,iebc-2022-register-gazette,26
+county,027,Uasin Gishu,027,,506138,iebc-2022-register-gazette,26
+county,028,Elgeyo/Marakwet,028,,213884,iebc-2022-register-gazette,26
+county,029,Nandi,029,,406288,iebc-2022-register-gazette,26
+county,030,Baringo,030,,281053,iebc-2022-register-gazette,26
+county,031,Laikipia,031,,263012,iebc-2022-register-gazette,26
+county,032,Nakuru,032,,1054856,iebc-2022-register-gazette,26
+county,033,Narok,033,,398784,iebc-2022-register-gazette,26
+county,034,Kajiado,034,,463273,iebc-2022-register-gazette,26
+county,035,Kericho,035,,428067,iebc-2022-register-gazette,26
+county,036,Bomet,036,,376985,iebc-2022-register-gazette,26
+county,037,Kakamega,037,,844551,iebc-2022-register-gazette,26
+county,038,Vihiga,038,,310043,iebc-2022-register-gazette,26
+county,039,Bungoma,039,,646598,iebc-2022-register-gazette,26
+county,040,Busia,040,,416756,iebc-2022-register-gazette,26
+county,041,Siaya,041,,533595,iebc-2022-register-gazette,26
+county,042,Kisumu,042,,606754,iebc-2022-register-gazette,26
+county,043,Homa Bay,043,,551071,iebc-2022-register-gazette,26
+county,044,Migori,044,,469019,iebc-2022-register-gazette,26
+county,045,Kisii,045,,637010,iebc-2022-register-gazette,26
+county,046,Nyamira,046,,323283,iebc-2022-register-gazette,26
+county,047,Nairobi City,047,,2415310,iebc-2022-register-gazette,26
+constituency,001,Changamwe,001,001,93561,iebc-2022-register-gazette,21
+constituency,002,Jomvu,001,002,75085,iebc-2022-register-gazette,21
+constituency,003,Kisauni,001,003,135276,iebc-2022-register-gazette,21
+constituency,004,Nyali,001,004,124253,iebc-2022-register-gazette,21
+constituency,005,Likoni,001,005,94764,iebc-2022-register-gazette,21
+constituency,006,Mvita,001,006,118974,iebc-2022-register-gazette,21
+constituency,007,Msambweni,002,007,82261,iebc-2022-register-gazette,21
+constituency,008,Lungalunga,002,008,64854,iebc-2022-register-gazette,21
+constituency,009,Matuga,002,009,83015,iebc-2022-register-gazette,21
+constituency,010,Kinango,002,010,98123,iebc-2022-register-gazette,21
+constituency,011,Kilifi North,003,011,116742,iebc-2022-register-gazette,21
+constituency,012,Kilifi South,003,012,97696,iebc-2022-register-gazette,21
+constituency,013,Kaloleni,003,013,73009,iebc-2022-register-gazette,21
+constituency,014,Rabai,003,014,59165,iebc-2022-register-gazette,21
+constituency,015,Ganze,003,015,67257,iebc-2022-register-gazette,21
+constituency,016,Malindi,003,016,94605,iebc-2022-register-gazette,21
+constituency,017,Magarini,003,017,80128,iebc-2022-register-gazette,21
+constituency,018,Garsen,004,018,55453,iebc-2022-register-gazette,21
+constituency,019,Galole,004,019,39965,iebc-2022-register-gazette,21
+constituency,020,Bura,004,020,45678,iebc-2022-register-gazette,21
+constituency,021,Lamu East,005,021,22047,iebc-2022-register-gazette,21
+constituency,022,Lamu West,005,022,59406,iebc-2022-register-gazette,21
+constituency,023,Taveta,006,023,41031,iebc-2022-register-gazette,21
+constituency,024,Wundanyi,006,024,35008,iebc-2022-register-gazette,22
+constituency,025,Mwatate,006,025,44411,iebc-2022-register-gazette,22
+constituency,026,Voi,006,026,61377,iebc-2022-register-gazette,22
+constituency,027,Garissa Township,007,027,53253,iebc-2022-register-gazette,22
+constituency,028,Balambala,007,028,26085,iebc-2022-register-gazette,22
+constituency,029,Lagdera,007,029,26949,iebc-2022-register-gazette,22
+constituency,030,Dadaab,007,030,38185,iebc-2022-register-gazette,22
+constituency,031,Fafi,007,031,27335,iebc-2022-register-gazette,22
+constituency,032,Ijara,007,032,29666,iebc-2022-register-gazette,22
+constituency,033,Wajir North,008,033,33927,iebc-2022-register-gazette,22
+constituency,034,Wajir East,008,034,35794,iebc-2022-register-gazette,22
+constituency,035,Tarbaj,008,035,25267,iebc-2022-register-gazette,22
+constituency,036,Wajir West,008,036,31334,iebc-2022-register-gazette,22
+constituency,037,Eldas,008,037,23359,iebc-2022-register-gazette,22
+constituency,038,Wajir South,008,038,58077,iebc-2022-register-gazette,22
+constituency,039,Mandera West,009,039,37637,iebc-2022-register-gazette,22
+constituency,040,Banissa,009,040,32703,iebc-2022-register-gazette,22
+constituency,041,Mandera North,009,041,45216,iebc-2022-register-gazette,22
+constituency,042,Mandera South,009,042,34691,iebc-2022-register-gazette,22
+constituency,043,Mandera East,009,043,48219,iebc-2022-register-gazette,22
+constituency,044,Lafey,009,044,18564,iebc-2022-register-gazette,22
+constituency,045,Moyale,010,045,66402,iebc-2022-register-gazette,22
+constituency,046,North Horr,010,046,36855,iebc-2022-register-gazette,22
+constituency,047,Saku,010,047,30209,iebc-2022-register-gazette,22
+constituency,048,Laisamis,010,048,33446,iebc-2022-register-gazette,22
+constituency,049,Isiolo North,011,049,67323,iebc-2022-register-gazette,22
+constituency,050,Isiolo South,011,050,22181,iebc-2022-register-gazette,22
+constituency,051,Igembe South,012,051,77126,iebc-2022-register-gazette,22
+constituency,052,Igembe Central,012,052,93434,iebc-2022-register-gazette,22
+constituency,053,Igembe North,012,053,77050,iebc-2022-register-gazette,22
+constituency,054,Tigania West,012,054,70283,iebc-2022-register-gazette,22
+constituency,055,Tigania East,012,055,83527,iebc-2022-register-gazette,22
+constituency,056,North Imenti,012,056,96241,iebc-2022-register-gazette,22
+constituency,057,Buuri,012,057,82341,iebc-2022-register-gazette,22
+constituency,058,Central Imenti,012,058,76495,iebc-2022-register-gazette,22
+constituency,059,South Imenti,012,059,115642,iebc-2022-register-gazette,22
+constituency,060,Maara,013,060,73248,iebc-2022-register-gazette,22
+constituency,061,Chuka/Igambang'ombe,013,061,84674,iebc-2022-register-gazette,22
+constituency,062,Tharaka,013,062,74010,iebc-2022-register-gazette,22
+constituency,063,Manyatta,014,063,106588,iebc-2022-register-gazette,22
+constituency,064,Runyenjes,014,064,95326,iebc-2022-register-gazette,22
+constituency,065,Mbeere South,014,065,77264,iebc-2022-register-gazette,22
+constituency,066,Mbeere North,014,066,55124,iebc-2022-register-gazette,22
+constituency,067,Mwingi North,015,067,68829,iebc-2022-register-gazette,22
+constituency,068,Mwingi West,015,068,57138,iebc-2022-register-gazette,22
+constituency,069,Mwingi Central,015,069,74231,iebc-2022-register-gazette,22
+constituency,070,Kitui West,015,070,59047,iebc-2022-register-gazette,22
+constituency,071,Kitui Rural,015,071,55000,iebc-2022-register-gazette,22
+constituency,072,Kitui Central,015,072,77764,iebc-2022-register-gazette,22
+constituency,073,Kitui East,015,073,65377,iebc-2022-register-gazette,22
+constituency,074,Kitui South,015,074,75372,iebc-2022-register-gazette,22
+constituency,075,Masinga,016,075,68879,iebc-2022-register-gazette,22
+constituency,076,Yatta,016,076,82397,iebc-2022-register-gazette,22
+constituency,077,Kangundo,016,077,60796,iebc-2022-register-gazette,22
+constituency,078,Matungulu,016,078,75841,iebc-2022-register-gazette,22
+constituency,079,Kathiani,016,079,60224,iebc-2022-register-gazette,22
+constituency,080,Mavoko,016,080,132163,iebc-2022-register-gazette,22
+constituency,081,Machakos Town,016,081,117367,iebc-2022-register-gazette,22
+constituency,082,Mwala,016,082,89898,iebc-2022-register-gazette,22
+constituency,083,Mbooni,017,083,96029,iebc-2022-register-gazette,22
+constituency,084,Kilome,017,084,59178,iebc-2022-register-gazette,22
+constituency,085,Kaiti,017,085,65188,iebc-2022-register-gazette,22
+constituency,086,Makueni,017,086,102712,iebc-2022-register-gazette,22
+constituency,087,Kibwezi West,017,087,91554,iebc-2022-register-gazette,22
+constituency,088,Kibwezi East,017,088,64740,iebc-2022-register-gazette,22
+constituency,089,Kinangop,018,089,115547,iebc-2022-register-gazette,22
+constituency,090,Kipipiri,018,090,54628,iebc-2022-register-gazette,22
+constituency,091,Ol Kalou,018,091,72997,iebc-2022-register-gazette,22
+constituency,092,Ol Jorok,018,092,60147,iebc-2022-register-gazette,22
+constituency,093,Ndaragwa,018,093,57846,iebc-2022-register-gazette,22
+constituency,094,Tetu,019,094,54986,iebc-2022-register-gazette,22
+constituency,095,Kieni,019,095,114573,iebc-2022-register-gazette,22
+constituency,096,Mathira,019,096,104492,iebc-2022-register-gazette,22
+constituency,097,Othaya,019,097,61879,iebc-2022-register-gazette,22
+constituency,098,Mukurweini,019,098,58534,iebc-2022-register-gazette,23
+constituency,099,Nyeri Town,019,099,87168,iebc-2022-register-gazette,23
+constituency,100,Mwea,020,100,131714,iebc-2022-register-gazette,23
+constituency,101,Gichugu,020,101,92495,iebc-2022-register-gazette,23
+constituency,102,Ndia,020,102,69743,iebc-2022-register-gazette,23
+constituency,103,Kirinyaga Central,020,103,82049,iebc-2022-register-gazette,23
+constituency,104,Kangema,021,104,52002,iebc-2022-register-gazette,23
+constituency,105,Mathioya,021,105,58102,iebc-2022-register-gazette,23
+constituency,106,Kiharu,021,106,119389,iebc-2022-register-gazette,23
+constituency,107,Kigumo,021,107,82609,iebc-2022-register-gazette,23
+constituency,108,Maragwa,021,108,102383,iebc-2022-register-gazette,23
+constituency,109,Kandara,021,109,105148,iebc-2022-register-gazette,23
+constituency,110,Gatanga,021,110,101296,iebc-2022-register-gazette,23
+constituency,111,Gatundu South,022,111,79860,iebc-2022-register-gazette,23
+constituency,112,Gatundu North,022,112,71810,iebc-2022-register-gazette,23
+constituency,113,Juja,022,113,134638,iebc-2022-register-gazette,23
+constituency,114,Thika Town,022,114,156018,iebc-2022-register-gazette,23
+constituency,115,Ruiru,022,115,172088,iebc-2022-register-gazette,23
+constituency,116,Githunguri,022,116,104592,iebc-2022-register-gazette,23
+constituency,117,Kiambu,022,117,86986,iebc-2022-register-gazette,23
+constituency,118,Kiambaa,022,118,104268,iebc-2022-register-gazette,23
+constituency,119,Kabete,022,119,91775,iebc-2022-register-gazette,23
+constituency,120,Kikuyu,022,120,98758,iebc-2022-register-gazette,23
+constituency,121,Limuru,022,121,93019,iebc-2022-register-gazette,23
+constituency,122,Lari,022,122,81196,iebc-2022-register-gazette,23
+constituency,123,Turkana North,023,123,42937,iebc-2022-register-gazette,23
+constituency,124,Turkana West,023,124,42673,iebc-2022-register-gazette,23
+constituency,125,Turkana Central,023,125,55971,iebc-2022-register-gazette,23
+constituency,126,Loima,023,126,36515,iebc-2022-register-gazette,23
+constituency,127,Turkana South,023,127,40432,iebc-2022-register-gazette,23
+constituency,128,Turkana East,023,128,20000,iebc-2022-register-gazette,23
+constituency,129,Kapenguria,024,129,66540,iebc-2022-register-gazette,23
+constituency,130,Sigor,024,130,43934,iebc-2022-register-gazette,23
+constituency,131,Kacheliba,024,131,51146,iebc-2022-register-gazette,23
+constituency,132,Pokot South,024,132,58406,iebc-2022-register-gazette,23
+constituency,133,Samburu West,025,133,43390,iebc-2022-register-gazette,23
+constituency,134,Samburu North,025,134,29830,iebc-2022-register-gazette,23
+constituency,135,Samburu East,025,135,26794,iebc-2022-register-gazette,23
+constituency,136,Kwanza,026,136,75839,iebc-2022-register-gazette,23
+constituency,137,Endebess,026,137,50688,iebc-2022-register-gazette,23
+constituency,138,Saboti,026,138,87384,iebc-2022-register-gazette,23
+constituency,139,Kiminini,026,139,93240,iebc-2022-register-gazette,23
+constituency,140,Cherangany,026,140,91830,iebc-2022-register-gazette,23
+constituency,141,Soy,027,141,92702,iebc-2022-register-gazette,23
+constituency,142,Turbo,027,142,120202,iebc-2022-register-gazette,23
+constituency,143,Moiben,027,143,77877,iebc-2022-register-gazette,23
+constituency,144,Ainabkoi,027,144,62606,iebc-2022-register-gazette,23
+constituency,145,Kapseret,027,145,74809,iebc-2022-register-gazette,23
+constituency,146,Kesses,027,146,77942,iebc-2022-register-gazette,23
+constituency,147,Marakwet East,028,147,43672,iebc-2022-register-gazette,23
+constituency,148,Marakwet West,028,148,58568,iebc-2022-register-gazette,23
+constituency,149,Keiyo North,028,149,49247,iebc-2022-register-gazette,23
+constituency,150,Keiyo South,028,150,62397,iebc-2022-register-gazette,23
+constituency,151,Tinderet,029,151,51446,iebc-2022-register-gazette,23
+constituency,152,Aldai,029,152,78005,iebc-2022-register-gazette,23
+constituency,153,Nandi Hills,029,153,57910,iebc-2022-register-gazette,23
+constituency,154,Chesumei,029,154,74201,iebc-2022-register-gazette,23
+constituency,155,Emgwen,029,155,66940,iebc-2022-register-gazette,23
+constituency,156,Mosop,029,156,77786,iebc-2022-register-gazette,23
+constituency,157,Tiaty,030,157,39059,iebc-2022-register-gazette,23
+constituency,158,Baringo North,030,158,50287,iebc-2022-register-gazette,23
+constituency,159,Baringo Central,030,159,45920,iebc-2022-register-gazette,23
+constituency,160,Baringo South,030,160,42791,iebc-2022-register-gazette,23
+constituency,161,Mogotio,030,161,38922,iebc-2022-register-gazette,23
+constituency,162,Eldama Ravine,030,162,64074,iebc-2022-register-gazette,23
+constituency,163,Laikipia West,031,163,118865,iebc-2022-register-gazette,23
+constituency,164,Laikipia East,031,164,96395,iebc-2022-register-gazette,23
+constituency,165,Laikipia North,031,165,47752,iebc-2022-register-gazette,23
+constituency,166,Molo,032,166,77027,iebc-2022-register-gazette,23
+constituency,167,Njoro,032,167,113274,iebc-2022-register-gazette,23
+constituency,168,Naivasha,032,168,157128,iebc-2022-register-gazette,23
+constituency,169,Gilgil,032,169,95654,iebc-2022-register-gazette,23
+constituency,170,Kuresoi South,032,170,66168,iebc-2022-register-gazette,23
+constituency,171,Kuresoi North,032,171,70663,iebc-2022-register-gazette,23
+constituency,172,Subukia,032,172,55599,iebc-2022-register-gazette,24
+constituency,173,Rongai,032,173,84625,iebc-2022-register-gazette,24
+constituency,174,Bahati,032,174,97040,iebc-2022-register-gazette,24
+constituency,175,Nakuru Town West,032,175,112127,iebc-2022-register-gazette,24
+constituency,176,Nakuru Town East,032,176,125551,iebc-2022-register-gazette,24
+constituency,177,Kilgoris,033,177,76883,iebc-2022-register-gazette,24
+constituency,178,Emurua Dikirr,033,178,44040,iebc-2022-register-gazette,24
+constituency,179,Narok North,033,179,88665,iebc-2022-register-gazette,24
+constituency,180,Narok East,033,180,46535,iebc-2022-register-gazette,24
+constituency,181,Narok South,033,181,76065,iebc-2022-register-gazette,24
+constituency,182,Narok West,033,182,66596,iebc-2022-register-gazette,24
+constituency,183,Kajiado North,034,183,134880,iebc-2022-register-gazette,24
+constituency,184,Kajiado Central,034,184,65823,iebc-2022-register-gazette,24
+constituency,185,Kajiado East,034,185,116336,iebc-2022-register-gazette,24
+constituency,186,Kajiado West,034,186,75173,iebc-2022-register-gazette,24
+constituency,187,Kajiado South,034,187,71061,iebc-2022-register-gazette,24
+constituency,188,Kipkelion East,035,188,63679,iebc-2022-register-gazette,24
+constituency,189,Kipkelion West,035,189,52960,iebc-2022-register-gazette,24
+constituency,190,Ainamoi,035,190,85024,iebc-2022-register-gazette,24
+constituency,191,Bureti,035,191,95320,iebc-2022-register-gazette,24
+constituency,192,Belgut,035,192,75175,iebc-2022-register-gazette,24
+constituency,193,Sigowet/Soin,035,193,55909,iebc-2022-register-gazette,24
+constituency,194,Sotik,036,194,86681,iebc-2022-register-gazette,24
+constituency,195,Chepalungu,036,195,80140,iebc-2022-register-gazette,24
+constituency,196,Bomet East,036,196,63640,iebc-2022-register-gazette,24
+constituency,197,Bomet Central,036,197,71409,iebc-2022-register-gazette,24
+constituency,198,Konoin,036,198,75115,iebc-2022-register-gazette,24
+constituency,199,Lugari,037,199,86908,iebc-2022-register-gazette,24
+constituency,200,Likuyani,037,200,72449,iebc-2022-register-gazette,24
+constituency,201,Malava,037,201,94417,iebc-2022-register-gazette,24
+constituency,202,Lurambi,037,202,89627,iebc-2022-register-gazette,24
+constituency,203,Navakholo,037,203,64743,iebc-2022-register-gazette,24
+constituency,204,Mumias West,037,204,53317,iebc-2022-register-gazette,24
+constituency,205,Mumias East,037,205,50568,iebc-2022-register-gazette,24
+constituency,206,Matungu,037,206,73930,iebc-2022-register-gazette,24
+constituency,207,Butere,037,207,70224,iebc-2022-register-gazette,24
+constituency,208,Khwisero,037,208,55091,iebc-2022-register-gazette,24
+constituency,209,Shinyalu,037,209,76978,iebc-2022-register-gazette,24
+constituency,210,Ikolomani,037,210,56299,iebc-2022-register-gazette,24
+constituency,211,Vihiga,038,211,52289,iebc-2022-register-gazette,24
+constituency,212,Sabatia,038,212,70875,iebc-2022-register-gazette,24
+constituency,213,Hamisi,038,213,80384,iebc-2022-register-gazette,24
+constituency,214,Luanda,038,214,56310,iebc-2022-register-gazette,24
+constituency,215,Emuhaya,038,215,50185,iebc-2022-register-gazette,24
+constituency,216,Mt. Elgon,039,216,76159,iebc-2022-register-gazette,24
+constituency,217,Sirisia,039,217,48717,iebc-2022-register-gazette,24
+constituency,218,Kabuchai,039,218,67221,iebc-2022-register-gazette,24
+constituency,219,Bumula,039,219,82047,iebc-2022-register-gazette,24
+constituency,220,Kanduyi,039,220,118333,iebc-2022-register-gazette,24
+constituency,221,Webuye East,039,221,48950,iebc-2022-register-gazette,24
+constituency,222,Webuye West,039,222,58632,iebc-2022-register-gazette,24
+constituency,223,Kimilili,039,223,61587,iebc-2022-register-gazette,24
+constituency,224,Tongaren,039,224,84952,iebc-2022-register-gazette,24
+constituency,225,Teso North,040,225,59795,iebc-2022-register-gazette,24
+constituency,226,Teso South,040,226,71268,iebc-2022-register-gazette,24
+constituency,227,Nambale,040,227,50545,iebc-2022-register-gazette,24
+constituency,228,Matayos,040,228,67708,iebc-2022-register-gazette,24
+constituency,229,Butula,040,229,67377,iebc-2022-register-gazette,24
+constituency,230,Funyula,040,230,54031,iebc-2022-register-gazette,24
+constituency,231,Budalangi,040,231,46032,iebc-2022-register-gazette,24
+constituency,232,Ugenya,041,232,69027,iebc-2022-register-gazette,24
+constituency,233,Ugunja,041,233,60114,iebc-2022-register-gazette,24
+constituency,234,Alego Usonga,041,234,122002,iebc-2022-register-gazette,24
+constituency,235,Gem,041,235,93568,iebc-2022-register-gazette,24
+constituency,236,Bondo,041,236,104035,iebc-2022-register-gazette,24
+constituency,237,Rarieda,041,237,84849,iebc-2022-register-gazette,24
+constituency,238,Kisumu East,042,238,93177,iebc-2022-register-gazette,24
+constituency,239,Kisumu West,042,239,82927,iebc-2022-register-gazette,24
+constituency,240,Kisumu Central,042,240,130149,iebc-2022-register-gazette,24
+constituency,241,Seme,042,241,62045,iebc-2022-register-gazette,24
+constituency,242,Nyando,042,242,80757,iebc-2022-register-gazette,24
+constituency,243,Muhoroni,042,243,79765,iebc-2022-register-gazette,24
+constituency,244,Nyakach,042,244,77934,iebc-2022-register-gazette,24
+constituency,245,Kasipul,043,245,67513,iebc-2022-register-gazette,24
+constituency,246,Kabondo Kasipul,043,246,59910,iebc-2022-register-gazette,25
+constituency,247,Karachuonyo,043,247,94181,iebc-2022-register-gazette,25
+constituency,248,Rangwe,043,248,58886,iebc-2022-register-gazette,25
+constituency,249,Homa Bay Town,043,249,58335,iebc-2022-register-gazette,25
+constituency,250,Ndhiwa,043,250,96734,iebc-2022-register-gazette,25
+constituency,251,Suba North,043,251,60674,iebc-2022-register-gazette,25
+constituency,252,Suba South,043,252,54838,iebc-2022-register-gazette,25
+constituency,253,Rongo,044,253,59181,iebc-2022-register-gazette,25
+constituency,254,Awendo,044,254,55972,iebc-2022-register-gazette,25
+constituency,255,Suna East,044,255,54465,iebc-2022-register-gazette,25
+constituency,256,Suna West,044,256,56686,iebc-2022-register-gazette,25
+constituency,257,Uriri,044,257,65063,iebc-2022-register-gazette,25
+constituency,258,Nyatike,044,258,73432,iebc-2022-register-gazette,25
+constituency,259,Kuria West,044,259,62244,iebc-2022-register-gazette,25
+constituency,260,Kuria East,044,260,41976,iebc-2022-register-gazette,25
+constituency,261,Bonchari,045,261,64630,iebc-2022-register-gazette,25
+constituency,262,South Mugirango,045,262,79004,iebc-2022-register-gazette,25
+constituency,263,Bomachoge Borabu,045,263,56991,iebc-2022-register-gazette,25
+constituency,264,Bobasi,045,264,106060,iebc-2022-register-gazette,25
+constituency,265,Bomachoge Chache,045,265,49301,iebc-2022-register-gazette,25
+constituency,266,Nyaribari Masaba,045,266,68593,iebc-2022-register-gazette,25
+constituency,267,Nyaribari Chache,045,267,88553,iebc-2022-register-gazette,25
+constituency,268,Kitutu Chache North,045,268,56970,iebc-2022-register-gazette,25
+constituency,269,Kitutu Chache South,045,269,66908,iebc-2022-register-gazette,25
+constituency,270,Kitutu Masaba,046,270,106269,iebc-2022-register-gazette,25
+constituency,271,West Mugirango,046,271,88199,iebc-2022-register-gazette,25
+constituency,272,North Mugirango,046,272,64750,iebc-2022-register-gazette,25
+constituency,273,Borabu,046,273,64065,iebc-2022-register-gazette,25
+constituency,274,Westlands,047,274,160739,iebc-2022-register-gazette,25
+constituency,275,Dagoretti North,047,275,157659,iebc-2022-register-gazette,25
+constituency,276,Dagoretti South,047,276,114930,iebc-2022-register-gazette,25
+constituency,277,Langata,047,277,145649,iebc-2022-register-gazette,25
+constituency,278,Kibra,047,278,128282,iebc-2022-register-gazette,25
+constituency,279,Roysambu,047,279,153772,iebc-2022-register-gazette,25
+constituency,280,Kasarani,047,280,155250,iebc-2022-register-gazette,25
+constituency,281,Ruaraka,047,281,124482,iebc-2022-register-gazette,25
+constituency,282,Embakasi South,047,282,167953,iebc-2022-register-gazette,25
+constituency,283,Embakasi North,047,283,113344,iebc-2022-register-gazette,25
+constituency,284,Embakasi Central,047,284,145892,iebc-2022-register-gazette,25
+constituency,285,Embakasi East,047,285,154599,iebc-2022-register-gazette,25
+constituency,286,Embakasi West,047,286,141878,iebc-2022-register-gazette,25
+constituency,287,Makadara,047,287,129627,iebc-2022-register-gazette,25
+constituency,288,Kamukunji,047,288,128516,iebc-2022-register-gazette,25
+constituency,289,Starehe,047,289,169575,iebc-2022-register-gazette,25
+constituency,290,Mathare,047,290,123163,iebc-2022-register-gazette,25
+ward,0001,Port Reitz,001,001,17817,iebc-2022-register-gazette,1
+ward,0002,Kipevu,001,001,16132,iebc-2022-register-gazette,1
+ward,0003,Airport,001,001,18557,iebc-2022-register-gazette,1
+ward,0004,Changamwe,001,001,18182,iebc-2022-register-gazette,1
+ward,0005,Chaani,001,001,22873,iebc-2022-register-gazette,1
+ward,0006,Jomvu Kuu,001,002,24243,iebc-2022-register-gazette,1
+ward,0007,Miritini,001,002,18048,iebc-2022-register-gazette,1
+ward,0008,Mikindani,001,002,32794,iebc-2022-register-gazette,1
+ward,0009,Mjambere,001,003,22692,iebc-2022-register-gazette,1
+ward,0010,Junda,001,003,25602,iebc-2022-register-gazette,1
+ward,0011,Bamburi,001,003,20470,iebc-2022-register-gazette,1
+ward,0012,Mwakirunge,001,003,6423,iebc-2022-register-gazette,1
+ward,0013,Mtopanga,001,003,19474,iebc-2022-register-gazette,1
+ward,0014,Magogoni,001,003,15105,iebc-2022-register-gazette,1
+ward,0015,Shanzu,001,003,25510,iebc-2022-register-gazette,1
+ward,0016,Frere Town,001,004,24849,iebc-2022-register-gazette,1
+ward,0017,Ziwa la Ng’ombe,001,004,23296,iebc-2022-register-gazette,1
+ward,0018,Mkomani,001,004,24154,iebc-2022-register-gazette,1
+ward,0019,Kongowea,001,004,28846,iebc-2022-register-gazette,1
+ward,0020,Kadzandani,001,004,23108,iebc-2022-register-gazette,1
+ward,0021,Mtongwe,001,005,13937,iebc-2022-register-gazette,2
+ward,0022,Shika Adabu,001,005,15437,iebc-2022-register-gazette,2
+ward,0023,Bofu,001,005,18188,iebc-2022-register-gazette,2
+ward,0024,Likoni,001,005,13273,iebc-2022-register-gazette,2
+ward,0025,Timbwani,001,005,33929,iebc-2022-register-gazette,2
+ward,0026,Mji Wa Kale/Makadara,001,006,22341,iebc-2022-register-gazette,2
+ward,0027,Tudor,001,006,22926,iebc-2022-register-gazette,2
+ward,0028,Tononoka,001,006,23379,iebc-2022-register-gazette,2
+ward,0029,Shimanzi/Ganjoni,001,006,18556,iebc-2022-register-gazette,2
+ward,0030,Majengo,001,006,31772,iebc-2022-register-gazette,2
+ward,0031,Gombato Bongwe,002,007,20551,iebc-2022-register-gazette,2
+ward,0032,Ukunda,002,007,24331,iebc-2022-register-gazette,2
+ward,0033,Kinondo,002,007,13463,iebc-2022-register-gazette,2
+ward,0034,Ramisi,002,007,23916,iebc-2022-register-gazette,2
+ward,0035,Pongwe/Kikoneni,002,008,18833,iebc-2022-register-gazette,2
+ward,0036,Dzombo,002,008,14688,iebc-2022-register-gazette,2
+ward,0037,Mwereni,002,008,15589,iebc-2022-register-gazette,2
+ward,0038,Vanga,002,008,15744,iebc-2022-register-gazette,2
+ward,0039,Tsimba Golini,002,009,20453,iebc-2022-register-gazette,2
+ward,0040,Waa,002,009,20681,iebc-2022-register-gazette,2
+ward,0041,Tiwi,002,009,11016,iebc-2022-register-gazette,2
+ward,0042,Kubo South,002,009,12087,iebc-2022-register-gazette,2
+ward,0043,Mkongani,002,009,18778,iebc-2022-register-gazette,2
+ward,0044,Ndavaya,002,010,12743,iebc-2022-register-gazette,2
+ward,0045,Puma,002,010,9844,iebc-2022-register-gazette,2
+ward,0046,Kinango,002,010,15597,iebc-2022-register-gazette,2
+ward,0047,Mackinnon Road,002,010,14214,iebc-2022-register-gazette,2
+ward,0048,Chengoni/Samburu,002,010,15037,iebc-2022-register-gazette,2
+ward,0049,Mwavumbo,002,010,16243,iebc-2022-register-gazette,2
+ward,0050,Kasemeni,002,010,14445,iebc-2022-register-gazette,2
+ward,0051,Tezo,003,011,14830,iebc-2022-register-gazette,2
+ward,0052,Sokoni,003,011,23955,iebc-2022-register-gazette,2
+ward,0053,Kibarani,003,011,15655,iebc-2022-register-gazette,2
+ward,0054,Dabaso,003,011,13717,iebc-2022-register-gazette,2
+ward,0055,Matsangoni,003,011,15168,iebc-2022-register-gazette,2
+ward,0056,Watamu,003,011,15341,iebc-2022-register-gazette,2
+ward,0057,Mnarani,003,011,18076,iebc-2022-register-gazette,2
+ward,0058,Junju,003,012,15747,iebc-2022-register-gazette,2
+ward,0059,Mwarakaya,003,012,12714,iebc-2022-register-gazette,2
+ward,0060,Shimo La Tewa,003,012,32052,iebc-2022-register-gazette,2
+ward,0061,Chasimba,003,012,14090,iebc-2022-register-gazette,2
+ward,0062,Mtepeni,003,012,23093,iebc-2022-register-gazette,2
+ward,0063,Mariakani,003,013,21332,iebc-2022-register-gazette,2
+ward,0064,Kayafungo,003,013,14897,iebc-2022-register-gazette,2
+ward,0065,Kaloleni,003,013,25995,iebc-2022-register-gazette,2
+ward,0066,Mwanamwinga,003,013,10785,iebc-2022-register-gazette,2
+ward,0067,Mwawesa,003,014,8793,iebc-2022-register-gazette,2
+ward,0068,Ruruma,003,014,12058,iebc-2022-register-gazette,2
+ward,0069,Kambe/Ribe,003,014,11119,iebc-2022-register-gazette,2
+ward,0070,Rabai/Kisurutini,003,014,27195,iebc-2022-register-gazette,2
+ward,0071,Ganze,003,015,16586,iebc-2022-register-gazette,2
+ward,0072,Bamba,003,015,18599,iebc-2022-register-gazette,2
+ward,0073,Jaribuni,003,015,12782,iebc-2022-register-gazette,2
+ward,0074,Sokoke,003,015,19290,iebc-2022-register-gazette,2
+ward,0075,Jilore,003,016,10464,iebc-2022-register-gazette,2
+ward,0076,Kakuyuni,003,016,8750,iebc-2022-register-gazette,2
+ward,0077,Ganda,003,016,18566,iebc-2022-register-gazette,2
+ward,0078,Malindi Town,003,016,30570,iebc-2022-register-gazette,2
+ward,0079,Shella,003,016,26255,iebc-2022-register-gazette,2
+ward,0080,Marafa,003,017,9026,iebc-2022-register-gazette,2
+ward,0081,Magarini,003,017,17099,iebc-2022-register-gazette,2
+ward,0082,Gongoni,003,017,17685,iebc-2022-register-gazette,2
+ward,0083,Adu,003,017,16263,iebc-2022-register-gazette,2
+ward,0084,Garashi,003,017,10466,iebc-2022-register-gazette,2
+ward,0085,Sabaki,003,017,9589,iebc-2022-register-gazette,2
+ward,0086,Kipini East,004,018,7898,iebc-2022-register-gazette,2
+ward,0087,Garsen South,004,018,9990,iebc-2022-register-gazette,2
+ward,0088,Kipini West,004,018,9180,iebc-2022-register-gazette,2
+ward,0089,Garsen Central,004,018,8256,iebc-2022-register-gazette,2
+ward,0090,Garsen West,004,018,10999,iebc-2022-register-gazette,2
+ward,0091,Garsen North,004,018,9130,iebc-2022-register-gazette,2
+ward,0092,Kinakomba,004,019,8318,iebc-2022-register-gazette,2
+ward,0093,Mikinduni,004,019,7570,iebc-2022-register-gazette,2
+ward,0094,Chewani,004,019,14333,iebc-2022-register-gazette,3
+ward,0095,Wayu,004,019,9744,iebc-2022-register-gazette,3
+ward,0096,Chewele,004,020,8109,iebc-2022-register-gazette,3
+ward,0097,Hirimani,004,020,10750,iebc-2022-register-gazette,3
+ward,0098,Bangale,004,020,10129,iebc-2022-register-gazette,3
+ward,0099,Sala,004,020,8806,iebc-2022-register-gazette,3
+ward,0100,Madogo,004,020,7884,iebc-2022-register-gazette,3
+ward,0101,Faza,005,021,16515,iebc-2022-register-gazette,3
+ward,0102,Kiunga,005,021,4583,iebc-2022-register-gazette,3
+ward,0103,Basuba,005,021,949,iebc-2022-register-gazette,3
+ward,0104,Shella,005,022,3632,iebc-2022-register-gazette,3
+ward,0105,Mkomani,005,022,12571,iebc-2022-register-gazette,3
+ward,0106,Hindi,005,022,8533,iebc-2022-register-gazette,3
+ward,0107,Mkunumbi,005,022,8866,iebc-2022-register-gazette,3
+ward,0108,Hongwe,005,022,5071,iebc-2022-register-gazette,3
+ward,0109,Witu,005,022,9697,iebc-2022-register-gazette,3
+ward,0110,Bahari,005,022,11036,iebc-2022-register-gazette,3
+ward,0111,Chala,006,023,9682,iebc-2022-register-gazette,3
+ward,0112,Mahoo,006,023,6817,iebc-2022-register-gazette,3
+ward,0113,Bomani,006,023,10441,iebc-2022-register-gazette,3
+ward,0114,Mboghoni,006,023,8103,iebc-2022-register-gazette,3
+ward,0115,Mata,006,023,5988,iebc-2022-register-gazette,3
+ward,0116,Wundanyi/Mbale,006,024,12988,iebc-2022-register-gazette,3
+ward,0117,Werugha,006,024,6085,iebc-2022-register-gazette,3
+ward,0118,Wumingu/Kishushe,006,024,8007,iebc-2022-register-gazette,3
+ward,0119,Mwanda/Mgange,006,024,7928,iebc-2022-register-gazette,3
+ward,0120,Rong'e,006,025,7080,iebc-2022-register-gazette,3
+ward,0121,Mwatate,006,025,10082,iebc-2022-register-gazette,3
+ward,0122,Bura,006,025,9937,iebc-2022-register-gazette,3
+ward,0123,Chawia,006,025,9208,iebc-2022-register-gazette,3
+ward,0124,Wusi/Kishamba,006,025,8104,iebc-2022-register-gazette,3
+ward,0125,Mbololo,006,026,15880,iebc-2022-register-gazette,3
+ward,0126,Sagalla,006,026,7067,iebc-2022-register-gazette,3
+ward,0127,Kaloleni,006,026,17547,iebc-2022-register-gazette,3
+ward,0128,Marungu,006,026,6681,iebc-2022-register-gazette,3
+ward,0129,Kasigau,006,026,7829,iebc-2022-register-gazette,3
+ward,0130,Ngolia,006,026,6373,iebc-2022-register-gazette,3
+ward,0131,Waberi,007,027,11657,iebc-2022-register-gazette,3
+ward,0132,Galbet,007,027,16698,iebc-2022-register-gazette,3
+ward,0133,Township,007,027,13419,iebc-2022-register-gazette,3
+ward,0134,Iftin,007,027,11479,iebc-2022-register-gazette,3
+ward,0135,Balambala,007,028,4414,iebc-2022-register-gazette,3
+ward,0136,Danyere,007,028,3924,iebc-2022-register-gazette,3
+ward,0137,Jara Jara,007,028,2729,iebc-2022-register-gazette,3
+ward,0138,Saka,007,028,5413,iebc-2022-register-gazette,3
+ward,0139,Sankuri,007,028,9605,iebc-2022-register-gazette,3
+ward,0140,Modogashe,007,029,6388,iebc-2022-register-gazette,3
+ward,0141,Benane,007,029,4463,iebc-2022-register-gazette,3
+ward,0142,Goreale,007,029,2438,iebc-2022-register-gazette,3
+ward,0143,Maalimin,007,029,5091,iebc-2022-register-gazette,3
+ward,0144,Sabena,007,029,3394,iebc-2022-register-gazette,3
+ward,0145,Baraki,007,029,5175,iebc-2022-register-gazette,3
+ward,0146,Dertu,007,030,3744,iebc-2022-register-gazette,3
+ward,0147,Dadaab,007,030,5657,iebc-2022-register-gazette,3
+ward,0148,Labasigale,007,030,4331,iebc-2022-register-gazette,3
+ward,0149,Damajale,007,030,9760,iebc-2022-register-gazette,3
+ward,0150,Liboi,007,030,5362,iebc-2022-register-gazette,3
+ward,0151,Abakaile,007,030,9331,iebc-2022-register-gazette,3
+ward,0152,Bura,007,031,5272,iebc-2022-register-gazette,3
+ward,0153,Dekaharia,007,031,4740,iebc-2022-register-gazette,3
+ward,0154,Jarajila,007,031,3123,iebc-2022-register-gazette,3
+ward,0155,Fafi,007,031,7050,iebc-2022-register-gazette,3
+ward,0156,Nanighi,007,031,7150,iebc-2022-register-gazette,3
+ward,0157,Hulugho,007,032,6266,iebc-2022-register-gazette,3
+ward,0158,Sangailu,007,032,4919,iebc-2022-register-gazette,3
+ward,0159,Ijara,007,032,7383,iebc-2022-register-gazette,3
+ward,0160,Masalani,007,032,11098,iebc-2022-register-gazette,3
+ward,0161,Gurar,008,033,3885,iebc-2022-register-gazette,3
+ward,0162,Bute,008,033,3786,iebc-2022-register-gazette,3
+ward,0163,Korondile,008,033,5317,iebc-2022-register-gazette,3
+ward,0164,Malkagufu,008,033,4031,iebc-2022-register-gazette,3
+ward,0165,Batalu,008,033,6364,iebc-2022-register-gazette,3
+ward,0166,Danaba,008,033,7376,iebc-2022-register-gazette,3
+ward,0167,Godoma,008,033,3168,iebc-2022-register-gazette,4
+ward,0168,Wagberi,008,034,7353,iebc-2022-register-gazette,4
+ward,0169,Township,008,034,10065,iebc-2022-register-gazette,4
+ward,0170,Barwago,008,034,10302,iebc-2022-register-gazette,4
+ward,0171,Khorof/Harar,008,034,8074,iebc-2022-register-gazette,4
+ward,0172,Elben,008,035,3562,iebc-2022-register-gazette,4
+ward,0173,Sarman,008,035,7416,iebc-2022-register-gazette,4
+ward,0174,Tarbaj,008,035,9869,iebc-2022-register-gazette,4
+ward,0175,Wargadud,008,035,4420,iebc-2022-register-gazette,4
+ward,0176,Arbajahan,008,036,8593,iebc-2022-register-gazette,4
+ward,0177,Hadado/Athibohol,008,036,7818,iebc-2022-register-gazette,4
+ward,0178,Adamasajide,008,036,6541,iebc-2022-register-gazette,4
+ward,0179,Ganyure/Wagalla,008,036,8382,iebc-2022-register-gazette,4
+ward,0180,Eldas,008,037,4630,iebc-2022-register-gazette,4
+ward,0181,Della,008,037,6188,iebc-2022-register-gazette,4
+ward,0182,Lakoley South/Basir,008,037,3443,iebc-2022-register-gazette,4
+ward,0183,Elnur/Tula Tula,008,037,9098,iebc-2022-register-gazette,4
+ward,0184,Benane,008,038,11797,iebc-2022-register-gazette,4
+ward,0185,Burder,008,038,4863,iebc-2022-register-gazette,4
+ward,0186,Dadaja Bulla,008,038,5389,iebc-2022-register-gazette,4
+ward,0187,Habasswein,008,038,11026,iebc-2022-register-gazette,4
+ward,0188,Lagboghol South,008,038,7541,iebc-2022-register-gazette,4
+ward,0189,Ibrahim Ure,008,038,6179,iebc-2022-register-gazette,4
+ward,0190,Diif,008,038,11282,iebc-2022-register-gazette,4
+ward,0191,Takaba South,009,039,6742,iebc-2022-register-gazette,4
+ward,0192,Takaba,009,039,5683,iebc-2022-register-gazette,4
+ward,0193,Lagsure,009,039,6746,iebc-2022-register-gazette,4
+ward,0194,Dandu,009,039,9544,iebc-2022-register-gazette,4
+ward,0195,Gither,009,039,8922,iebc-2022-register-gazette,4
+ward,0196,Banissa,009,040,9898,iebc-2022-register-gazette,4
+ward,0197,Derkhale,009,040,7068,iebc-2022-register-gazette,4
+ward,0198,Guba,009,040,1539,iebc-2022-register-gazette,4
+ward,0199,Malkamari,009,040,6440,iebc-2022-register-gazette,4
+ward,0200,Kiliwehiri,009,040,7758,iebc-2022-register-gazette,4
+ward,0201,Ashabito,009,041,7806,iebc-2022-register-gazette,4
+ward,0202,Guticha,009,041,10038,iebc-2022-register-gazette,4
+ward,0203,Morothile,009,041,2777,iebc-2022-register-gazette,4
+ward,0204,Rhamu,009,041,15408,iebc-2022-register-gazette,4
+ward,0205,Rhamu-Dimtu,009,041,9187,iebc-2022-register-gazette,4
+ward,0206,Wargadud,009,042,7341,iebc-2022-register-gazette,4
+ward,0207,Kutulo,009,042,7123,iebc-2022-register-gazette,4
+ward,0208,Elwak South,009,042,6095,iebc-2022-register-gazette,4
+ward,0209,Elwak North,009,042,6279,iebc-2022-register-gazette,4
+ward,0210,Shimbir Fatuma,009,042,7853,iebc-2022-register-gazette,4
+ward,0211,Arabia,009,043,4187,iebc-2022-register-gazette,4
+ward,0212,Township,009,043,14790,iebc-2022-register-gazette,4
+ward,0213,Neboi,009,043,11840,iebc-2022-register-gazette,4
+ward,0214,Khalalio,009,043,11106,iebc-2022-register-gazette,4
+ward,0215,Libehia,009,043,6296,iebc-2022-register-gazette,4
+ward,0216,Sala,009,044,2412,iebc-2022-register-gazette,4
+ward,0217,Fino,009,044,2786,iebc-2022-register-gazette,4
+ward,0218,Lafey,009,044,4932,iebc-2022-register-gazette,4
+ward,0219,Waranqara,009,044,3956,iebc-2022-register-gazette,4
+ward,0220,Alango Gof,009,044,4478,iebc-2022-register-gazette,4
+ward,0221,Butiye,010,045,9614,iebc-2022-register-gazette,4
+ward,0222,Sololo,010,045,8376,iebc-2022-register-gazette,4
+ward,0223,Heillu/Manyatta,010,045,10431,iebc-2022-register-gazette,4
+ward,0224,Golbo,010,045,15692,iebc-2022-register-gazette,4
+ward,0225,Moyale Township,010,045,10237,iebc-2022-register-gazette,4
+ward,0226,Uran,010,045,7932,iebc-2022-register-gazette,4
+ward,0227,Obbu,010,045,4120,iebc-2022-register-gazette,4
+ward,0228,Dukana,010,046,8075,iebc-2022-register-gazette,4
+ward,0229,Maikona,010,046,9865,iebc-2022-register-gazette,4
+ward,0230,Turbi,010,046,6677,iebc-2022-register-gazette,4
+ward,0231,North Horr,010,046,8547,iebc-2022-register-gazette,4
+ward,0232,Illeret,010,046,3691,iebc-2022-register-gazette,4
+ward,0233,Sagante/Jaldesa,010,047,9027,iebc-2022-register-gazette,4
+ward,0234,Karare,010,047,4723,iebc-2022-register-gazette,4
+ward,0235,Marsabit Central,010,047,16459,iebc-2022-register-gazette,4
+ward,0236,Loiyangalani,010,048,7669,iebc-2022-register-gazette,4
+ward,0237,Kargi/South Horr,010,048,5327,iebc-2022-register-gazette,4
+ward,0238,Korr/Ngurunit,010,048,9392,iebc-2022-register-gazette,4
+ward,0239,Logo Logo,010,048,4133,iebc-2022-register-gazette,4
+ward,0240,Laisamis,010,048,6925,iebc-2022-register-gazette,5
+ward,0241,Wabera,011,049,15034,iebc-2022-register-gazette,5
+ward,0242,Bulla Pesa,011,049,15125,iebc-2022-register-gazette,5
+ward,0243,Chari,011,049,4486,iebc-2022-register-gazette,5
+ward,0244,Cherab,011,049,8065,iebc-2022-register-gazette,5
+ward,0245,Ngare Mara,011,049,5434,iebc-2022-register-gazette,5
+ward,0246,Burat,011,049,13195,iebc-2022-register-gazette,5
+ward,0247,Oldo/Nyiro,011,049,5984,iebc-2022-register-gazette,5
+ward,0248,Garbatulla,011,050,7238,iebc-2022-register-gazette,5
+ward,0249,Kinna,011,050,8885,iebc-2022-register-gazette,5
+ward,0250,Sericho,011,050,6058,iebc-2022-register-gazette,5
+ward,0251,Maua,012,051,17213,iebc-2022-register-gazette,5
+ward,0252,Kiegoi/Antubochiu,012,051,16514,iebc-2022-register-gazette,5
+ward,0253,Athiru Gaiti,012,051,14443,iebc-2022-register-gazette,5
+ward,0254,Akachiu,012,051,14371,iebc-2022-register-gazette,5
+ward,0255,Kanuni,012,051,14585,iebc-2022-register-gazette,5
+ward,0256,Akirang'ondu,012,052,15637,iebc-2022-register-gazette,5
+ward,0257,Athiru Ruujine,012,052,19920,iebc-2022-register-gazette,5
+ward,0258,Igembe East,012,052,19964,iebc-2022-register-gazette,5
+ward,0259,Njia,012,052,21810,iebc-2022-register-gazette,5
+ward,0260,Kangeta,012,052,16103,iebc-2022-register-gazette,5
+ward,0261,Antuambui,012,053,17113,iebc-2022-register-gazette,5
+ward,0262,Ntunene,012,053,11829,iebc-2022-register-gazette,5
+ward,0263,Antubetwe Kiongo,012,053,15108,iebc-2022-register-gazette,5
+ward,0264,Naathu,012,053,13879,iebc-2022-register-gazette,5
+ward,0265,Amwathi,012,053,19121,iebc-2022-register-gazette,5
+ward,0266,Athwana,012,054,9123,iebc-2022-register-gazette,5
+ward,0267,Akithii,012,054,16709,iebc-2022-register-gazette,5
+ward,0268,Kianjai,012,054,21037,iebc-2022-register-gazette,5
+ward,0269,Nkomo,012,054,13030,iebc-2022-register-gazette,5
+ward,0270,Mbeu,012,054,10384,iebc-2022-register-gazette,5
+ward,0271,Thangatha,012,055,21025,iebc-2022-register-gazette,5
+ward,0272,Mikinduri,012,055,18246,iebc-2022-register-gazette,5
+ward,0273,Kiguchwa,012,055,11544,iebc-2022-register-gazette,5
+ward,0274,Muthara,012,055,19902,iebc-2022-register-gazette,5
+ward,0275,Karama,012,055,12810,iebc-2022-register-gazette,5
+ward,0276,Municipality,012,056,23655,iebc-2022-register-gazette,5
+ward,0277,Ntima East,012,056,14904,iebc-2022-register-gazette,5
+ward,0278,Ntima West,012,056,19161,iebc-2022-register-gazette,5
+ward,0279,Nyaki West,012,056,21192,iebc-2022-register-gazette,5
+ward,0280,Nyaki East,012,056,17329,iebc-2022-register-gazette,5
+ward,0281,Timau,012,057,22215,iebc-2022-register-gazette,5
+ward,0282,Kisima,012,057,18075,iebc-2022-register-gazette,5
+ward,0283,Kiirua/Naari,012,057,15690,iebc-2022-register-gazette,5
+ward,0284,Ruiri/Rwarera,012,057,11521,iebc-2022-register-gazette,5
+ward,0289,Kibirichia,012,057,14840,iebc-2022-register-gazette,5
+ward,0285,Mwanganthia,012,058,15057,iebc-2022-register-gazette,5
+ward,0286,Abothuguchi Central,012,058,24397,iebc-2022-register-gazette,5
+ward,0287,Abothuguchi West,012,058,24723,iebc-2022-register-gazette,5
+ward,0288,Kiagu,012,058,12318,iebc-2022-register-gazette,5
+ward,0290,Mitunguu,012,059,14078,iebc-2022-register-gazette,5
+ward,0291,Igoji East,012,059,18203,iebc-2022-register-gazette,5
+ward,0292,Igoji West,012,059,12496,iebc-2022-register-gazette,5
+ward,0293,Abogeta East,012,059,21169,iebc-2022-register-gazette,5
+ward,0294,Abogeta West,012,059,19074,iebc-2022-register-gazette,5
+ward,0295,Nkuene,012,059,30622,iebc-2022-register-gazette,5
+ward,0296,Mitheru,013,060,10862,iebc-2022-register-gazette,5
+ward,0297,Muthambi,013,060,12753,iebc-2022-register-gazette,5
+ward,0298,Mwimbi,013,060,15145,iebc-2022-register-gazette,5
+ward,0299,Ganga,013,060,12691,iebc-2022-register-gazette,5
+ward,0300,Chogoria,013,060,21797,iebc-2022-register-gazette,5
+ward,0301,Mariani,013,061,10573,iebc-2022-register-gazette,5
+ward,0302,Karingani,013,061,19043,iebc-2022-register-gazette,5
+ward,0303,Magumoni,013,061,22846,iebc-2022-register-gazette,5
+ward,0304,Mugwe,013,061,15913,iebc-2022-register-gazette,5
+ward,0305,Igambang'ombe,013,061,16299,iebc-2022-register-gazette,5
+ward,0306,Gatunga,013,062,13891,iebc-2022-register-gazette,5
+ward,0307,Mukothima,013,062,13297,iebc-2022-register-gazette,5
+ward,0308,Nkondi,013,062,9543,iebc-2022-register-gazette,5
+ward,0309,Chiakariga,013,062,18715,iebc-2022-register-gazette,5
+ward,0310,Marimanti,013,062,18564,iebc-2022-register-gazette,5
+ward,0311,Ruguru/Ngandori,014,063,18449,iebc-2022-register-gazette,5
+ward,0312,Kithimu,014,063,11824,iebc-2022-register-gazette,5
+ward,0313,Nginda,014,063,18342,iebc-2022-register-gazette,6
+ward,0314,Mbeti North,014,063,17844,iebc-2022-register-gazette,6
+ward,0315,Kirimari,014,063,29617,iebc-2022-register-gazette,6
+ward,0316,Gaturi South,014,063,10512,iebc-2022-register-gazette,6
+ward,0317,Gaturi North,014,064,14872,iebc-2022-register-gazette,6
+ward,0318,Kagaari South,014,064,13564,iebc-2022-register-gazette,6
+ward,0319,Central Ward,014,064,17035,iebc-2022-register-gazette,6
+ward,0320,Kagaari North,014,064,17286,iebc-2022-register-gazette,6
+ward,0321,Kyeni North,014,064,15314,iebc-2022-register-gazette,6
+ward,0322,Kyeni South,014,064,17255,iebc-2022-register-gazette,6
+ward,0323,Mwea,014,065,17232,iebc-2022-register-gazette,6
+ward,0324,Makima,014,065,11753,iebc-2022-register-gazette,6
+ward,0325,Mbeti South,014,065,19083,iebc-2022-register-gazette,6
+ward,0326,Mavuria,014,065,20627,iebc-2022-register-gazette,6
+ward,0327,Kiambere,014,065,8569,iebc-2022-register-gazette,6
+ward,0328,Nthawa,014,066,18882,iebc-2022-register-gazette,6
+ward,0329,Muminji,014,066,9849,iebc-2022-register-gazette,6
+ward,0330,Evurore,014,066,26393,iebc-2022-register-gazette,6
+ward,0331,Ngomeni,015,067,9131,iebc-2022-register-gazette,6
+ward,0332,Kyuso,015,067,19921,iebc-2022-register-gazette,6
+ward,0333,Mumoni,015,067,15877,iebc-2022-register-gazette,6
+ward,0334,Tseikuru,015,067,16471,iebc-2022-register-gazette,6
+ward,0335,Tharaka,015,067,7429,iebc-2022-register-gazette,6
+ward,0336,Kyome/Thaana,015,068,14979,iebc-2022-register-gazette,6
+ward,0337,Nguutani,015,068,15121,iebc-2022-register-gazette,6
+ward,0338,Migwani,015,068,14678,iebc-2022-register-gazette,6
+ward,0339,Kiomo/Kyethani,015,068,12360,iebc-2022-register-gazette,6
+ward,0340,Central,015,069,14525,iebc-2022-register-gazette,6
+ward,0341,Kivou,015,069,12301,iebc-2022-register-gazette,6
+ward,0342,Nguni,015,069,13165,iebc-2022-register-gazette,6
+ward,0343,Nuu,015,069,12729,iebc-2022-register-gazette,6
+ward,0344,Mui,015,069,11039,iebc-2022-register-gazette,6
+ward,0345,Waita,015,069,10472,iebc-2022-register-gazette,6
+ward,0346,Mutonguni,015,070,17979,iebc-2022-register-gazette,6
+ward,0347,Kauwi,015,070,15767,iebc-2022-register-gazette,6
+ward,0348,Matinyani,015,070,14279,iebc-2022-register-gazette,6
+ward,0349,Kwa Mutonga/Kithumula,015,070,11022,iebc-2022-register-gazette,6
+ward,0350,Kisasi,015,071,13840,iebc-2022-register-gazette,6
+ward,0351,Mbitini,015,071,12048,iebc-2022-register-gazette,6
+ward,0352,Kwavonza/Yatta,015,071,18020,iebc-2022-register-gazette,6
+ward,0353,Kanyangi,015,071,11092,iebc-2022-register-gazette,6
+ward,0354,Miambani,015,072,11759,iebc-2022-register-gazette,6
+ward,0355,Township,015,072,19538,iebc-2022-register-gazette,6
+ward,0356,Kyangwithya West,015,072,15931,iebc-2022-register-gazette,6
+ward,0357,Mulango,015,072,15135,iebc-2022-register-gazette,6
+ward,0358,Kyangwithya East,015,072,15401,iebc-2022-register-gazette,6
+ward,0359,Zombe/Mwitika,015,073,13152,iebc-2022-register-gazette,6
+ward,0360,Nzambani,015,073,11723,iebc-2022-register-gazette,6
+ward,0361,Chuluni,015,073,12622,iebc-2022-register-gazette,6
+ward,0362,Voo/Kyamatu,015,073,10003,iebc-2022-register-gazette,6
+ward,0363,Endau/Malalani,015,073,7897,iebc-2022-register-gazette,6
+ward,0364,Mutito/Kaliku,015,073,9980,iebc-2022-register-gazette,6
+ward,0365,Ikanga/Kyatune,015,074,15384,iebc-2022-register-gazette,6
+ward,0366,Mutomo,015,074,12637,iebc-2022-register-gazette,6
+ward,0367,Mutha,015,074,11039,iebc-2022-register-gazette,6
+ward,0368,Ikutha,015,074,12066,iebc-2022-register-gazette,6
+ward,0369,Kanziko,015,074,8403,iebc-2022-register-gazette,6
+ward,0370,Athi,015,074,15843,iebc-2022-register-gazette,6
+ward,0371,Kivaa,016,075,18277,iebc-2022-register-gazette,6
+ward,0372,Masinga Central,016,075,18410,iebc-2022-register-gazette,6
+ward,0373,Ekalakala,016,075,11265,iebc-2022-register-gazette,6
+ward,0374,Muthesya,016,075,8874,iebc-2022-register-gazette,6
+ward,0375,Ndithini,016,075,12053,iebc-2022-register-gazette,6
+ward,0376,Ndalani,016,076,16093,iebc-2022-register-gazette,6
+ward,0377,Matuu,016,076,16826,iebc-2022-register-gazette,6
+ward,0378,Kithimani,016,076,19497,iebc-2022-register-gazette,6
+ward,0379,Ikombe,016,076,18283,iebc-2022-register-gazette,6
+ward,0380,Katangi,016,076,11698,iebc-2022-register-gazette,6
+ward,0381,Kangundo North,016,077,14938,iebc-2022-register-gazette,6
+ward,0382,Kangundo Central,016,077,16502,iebc-2022-register-gazette,6
+ward,0383,Kangundo East,016,077,13340,iebc-2022-register-gazette,6
+ward,0384,Kangundo West,016,077,16016,iebc-2022-register-gazette,6
+ward,0385,Tala,016,078,18614,iebc-2022-register-gazette,6
+ward,0386,Matungulu North,016,078,12504,iebc-2022-register-gazette,7
+ward,0387,Matungulu East,016,078,12826,iebc-2022-register-gazette,7
+ward,0388,Matungulu West,016,078,22817,iebc-2022-register-gazette,7
+ward,0389,Kyeleni,016,078,9080,iebc-2022-register-gazette,7
+ward,0390,Mitaboni,016,079,16756,iebc-2022-register-gazette,7
+ward,0391,Kathiani Central,016,079,15070,iebc-2022-register-gazette,7
+ward,0392,Upper Kaewa/Iveti,016,079,14314,iebc-2022-register-gazette,7
+ward,0393,Lower Kaewa/Kaani,016,079,14084,iebc-2022-register-gazette,7
+ward,0394,Athi River,016,080,44603,iebc-2022-register-gazette,7
+ward,0395,Kinanie,016,080,14831,iebc-2022-register-gazette,7
+ward,0396,Muthwani,016,080,24402,iebc-2022-register-gazette,7
+ward,0397,Syokimau/Mulolongo,016,080,48327,iebc-2022-register-gazette,7
+ward,0398,Kalama,016,081,17173,iebc-2022-register-gazette,7
+ward,0399,Mua,016,081,15242,iebc-2022-register-gazette,7
+ward,0400,Mutituni,016,081,14486,iebc-2022-register-gazette,7
+ward,0401,Machakos Central,016,081,28309,iebc-2022-register-gazette,7
+ward,0402,Mumbuni North,016,081,13778,iebc-2022-register-gazette,7
+ward,0403,Muvuti/Kiima-Kimwe,016,081,17404,iebc-2022-register-gazette,7
+ward,0404,Kola,016,081,10975,iebc-2022-register-gazette,7
+ward,0405,Mbiuni,016,082,16671,iebc-2022-register-gazette,7
+ward,0406,Makutano/ Mwala,016,082,17815,iebc-2022-register-gazette,7
+ward,0407,Masii,016,082,18523,iebc-2022-register-gazette,7
+ward,0408,Muthetheni,016,082,12571,iebc-2022-register-gazette,7
+ward,0409,Wamunyu,016,082,14342,iebc-2022-register-gazette,7
+ward,0410,Kibauni,016,082,9976,iebc-2022-register-gazette,7
+ward,0411,Tulimani,017,083,18803,iebc-2022-register-gazette,7
+ward,0412,Mbooni,017,083,16441,iebc-2022-register-gazette,7
+ward,0413,Kithungo/Kitundu,017,083,13472,iebc-2022-register-gazette,7
+ward,0414,Kiteta/Kisau,017,083,20020,iebc-2022-register-gazette,7
+ward,0415,Waia-Kako,017,083,13127,iebc-2022-register-gazette,7
+ward,0416,Kalawa,017,083,14166,iebc-2022-register-gazette,7
+ward,0417,Kasikeu,017,084,23435,iebc-2022-register-gazette,7
+ward,0418,Mukaa,017,084,14484,iebc-2022-register-gazette,7
+ward,0419,Kiima Kiu/Kalanzoni,017,084,21259,iebc-2022-register-gazette,7
+ward,0420,Ukia,017,085,22344,iebc-2022-register-gazette,7
+ward,0421,Kee,017,085,12212,iebc-2022-register-gazette,7
+ward,0422,Kilungu,017,085,16858,iebc-2022-register-gazette,7
+ward,0423,Ilima,017,085,13774,iebc-2022-register-gazette,7
+ward,0424,Wote,017,086,19472,iebc-2022-register-gazette,7
+ward,0425,Muvau/Kikuumini,017,086,13583,iebc-2022-register-gazette,7
+ward,0426,Mavindini,017,086,11154,iebc-2022-register-gazette,7
+ward,0427,Kitise/Kithuki,017,086,11691,iebc-2022-register-gazette,7
+ward,0428,Kathonzweni,017,086,14661,iebc-2022-register-gazette,7
+ward,0429,Nzaui/Kilili/Kalamba,017,086,18381,iebc-2022-register-gazette,7
+ward,0430,Mbitini,017,086,13770,iebc-2022-register-gazette,7
+ward,0431,Makindu,017,087,22953,iebc-2022-register-gazette,7
+ward,0432,Nguumo,017,087,14185,iebc-2022-register-gazette,7
+ward,0433,Kikumbulyu North,017,087,9889,iebc-2022-register-gazette,7
+ward,0434,Kikumbulyu South,017,087,14056,iebc-2022-register-gazette,7
+ward,0435,Nguu/Masumba,017,087,13747,iebc-2022-register-gazette,7
+ward,0436,Emali/Mulala,017,087,16724,iebc-2022-register-gazette,7
+ward,0437,Masongaleni,017,088,14271,iebc-2022-register-gazette,7
+ward,0438,Mtito Andei,017,088,17622,iebc-2022-register-gazette,7
+ward,0439,Thange,017,088,17020,iebc-2022-register-gazette,7
+ward,0440,Ivingoni/Nzambani,017,088,15827,iebc-2022-register-gazette,7
+ward,0441,Engineer,018,089,16199,iebc-2022-register-gazette,7
+ward,0442,Gathara,018,089,18144,iebc-2022-register-gazette,7
+ward,0443,North Kinangop,018,089,11265,iebc-2022-register-gazette,7
+ward,0444,Murungaru,018,089,15669,iebc-2022-register-gazette,7
+ward,0445,Njabini\Kiburu,018,089,12793,iebc-2022-register-gazette,7
+ward,0446,Nyakio,018,089,15177,iebc-2022-register-gazette,7
+ward,0447,Githabai,018,089,11473,iebc-2022-register-gazette,7
+ward,0448,Magumu,018,089,14827,iebc-2022-register-gazette,7
+ward,0449,Wanjohi,018,090,17474,iebc-2022-register-gazette,7
+ward,0450,Kipipiri,018,090,14364,iebc-2022-register-gazette,7
+ward,0451,Geta,018,090,11098,iebc-2022-register-gazette,7
+ward,0452,Githioro,018,090,11692,iebc-2022-register-gazette,7
+ward,0453,Karau,018,091,13594,iebc-2022-register-gazette,7
+ward,0454,Kanjuiri Range,018,091,15596,iebc-2022-register-gazette,7
+ward,0455,Mirangine,018,091,14695,iebc-2022-register-gazette,7
+ward,0456,Kaimbaga,018,091,13540,iebc-2022-register-gazette,7
+ward,0457,Rurii,018,091,15572,iebc-2022-register-gazette,7
+ward,0458,Gathanji,018,092,12792,iebc-2022-register-gazette,7
+ward,0459,Gatimu,018,092,14875,iebc-2022-register-gazette,8
+ward,0460,Weru,018,092,18548,iebc-2022-register-gazette,8
+ward,0461,Charagita,018,092,13932,iebc-2022-register-gazette,8
+ward,0462,Leshau/Pondo,018,093,13842,iebc-2022-register-gazette,8
+ward,0463,Kiriita,018,093,12977,iebc-2022-register-gazette,8
+ward,0464,Central,018,093,18113,iebc-2022-register-gazette,8
+ward,0465,Shamata,018,093,12914,iebc-2022-register-gazette,8
+ward,0466,Dedan Kimanthi,019,094,14401,iebc-2022-register-gazette,8
+ward,0467,Wamagana,019,094,22275,iebc-2022-register-gazette,8
+ward,0468,Aguthi-Gaaki,019,094,18310,iebc-2022-register-gazette,8
+ward,0469,Mweiga,019,095,12064,iebc-2022-register-gazette,8
+ward,0470,Naromoru Kiamathaga,019,095,17731,iebc-2022-register-gazette,8
+ward,0471,Mwiyogo/Endarasha,019,095,12691,iebc-2022-register-gazette,8
+ward,0472,Mugunda,019,095,16080,iebc-2022-register-gazette,8
+ward,0473,Gatarakwa,019,095,12086,iebc-2022-register-gazette,8
+ward,0474,Thegu River,019,095,16778,iebc-2022-register-gazette,8
+ward,0475,Kabaru,019,095,13280,iebc-2022-register-gazette,8
+ward,0476,Gakawa,019,095,13863,iebc-2022-register-gazette,8
+ward,0477,Ruguru,019,096,14670,iebc-2022-register-gazette,8
+ward,0478,Magutu,019,096,13383,iebc-2022-register-gazette,8
+ward,0479,Iriaini,019,096,18020,iebc-2022-register-gazette,8
+ward,0480,Konyu,019,096,13428,iebc-2022-register-gazette,8
+ward,0481,Kirimukuyu,019,096,18171,iebc-2022-register-gazette,8
+ward,0482,Karatina Town,019,096,26820,iebc-2022-register-gazette,8
+ward,0483,Mahiga,019,097,15138,iebc-2022-register-gazette,8
+ward,0484,Iria-Ini,019,097,19309,iebc-2022-register-gazette,8
+ward,0485,Chinga,019,097,15143,iebc-2022-register-gazette,8
+ward,0486,Karima,019,097,12289,iebc-2022-register-gazette,8
+ward,0487,Gikondi,019,098,12644,iebc-2022-register-gazette,8
+ward,0488,Rugi,019,098,13959,iebc-2022-register-gazette,8
+ward,0489,Mukurwe-Ini West,019,098,12801,iebc-2022-register-gazette,8
+ward,0490,Mukurwe-Ini Central,019,098,19130,iebc-2022-register-gazette,8
+ward,0491,Kiganjo/Mathari,019,099,15985,iebc-2022-register-gazette,8
+ward,0492,Rware,019,099,29246,iebc-2022-register-gazette,8
+ward,0493,Gatitu/Muruguru,019,099,11363,iebc-2022-register-gazette,8
+ward,0494,Ruring'u,019,099,13780,iebc-2022-register-gazette,8
+ward,0495,Kamakwa/Mukaro,019,099,16794,iebc-2022-register-gazette,8
+ward,0496,Mutithi,020,100,19226,iebc-2022-register-gazette,8
+ward,0497,Kangai,020,100,12568,iebc-2022-register-gazette,8
+ward,0498,Thiba,020,100,15157,iebc-2022-register-gazette,8
+ward,0499,Wamumu,020,100,12249,iebc-2022-register-gazette,8
+ward,0500,Nyangati,020,100,17095,iebc-2022-register-gazette,8
+ward,0501,Murinduko,020,100,18935,iebc-2022-register-gazette,8
+ward,0502,Gathigiriri,020,100,11993,iebc-2022-register-gazette,8
+ward,0503,Tebere,020,100,24491,iebc-2022-register-gazette,8
+ward,0504,Kabare,020,101,27559,iebc-2022-register-gazette,8
+ward,0505,Baragwi,020,101,16311,iebc-2022-register-gazette,8
+ward,0506,Njukiini,020,101,16338,iebc-2022-register-gazette,8
+ward,0507,Ngariama,020,101,13976,iebc-2022-register-gazette,8
+ward,0508,Karumandi,020,101,18311,iebc-2022-register-gazette,8
+ward,0509,Mukure,020,102,22087,iebc-2022-register-gazette,8
+ward,0510,Kiine,020,102,27843,iebc-2022-register-gazette,8
+ward,0511,Kariti,020,102,19813,iebc-2022-register-gazette,8
+ward,0512,Mutira,020,103,18169,iebc-2022-register-gazette,8
+ward,0513,Kanyekini,020,103,21863,iebc-2022-register-gazette,8
+ward,0514,Kerugoya,020,103,24745,iebc-2022-register-gazette,8
+ward,0515,Inoi,020,103,17272,iebc-2022-register-gazette,8
+ward,0516,Kanyenya-Ini,021,104,15567,iebc-2022-register-gazette,8
+ward,0517,Muguru,021,104,23583,iebc-2022-register-gazette,8
+ward,0518,Rwathia,021,104,12852,iebc-2022-register-gazette,8
+ward,0519,Gitugi,021,105,20421,iebc-2022-register-gazette,8
+ward,0520,Kiru,021,105,22212,iebc-2022-register-gazette,8
+ward,0521,Kamacharia,021,105,15469,iebc-2022-register-gazette,8
+ward,0522,Wangu,021,106,17355,iebc-2022-register-gazette,8
+ward,0523,Mugoiri,021,106,19001,iebc-2022-register-gazette,8
+ward,0524,Mbiri,021,106,20473,iebc-2022-register-gazette,8
+ward,0525,Township,021,106,24462,iebc-2022-register-gazette,8
+ward,0526,Murarandia,021,106,17998,iebc-2022-register-gazette,8
+ward,0527,Gaturi,021,106,20100,iebc-2022-register-gazette,8
+ward,0528,Kahumbu,021,107,11652,iebc-2022-register-gazette,8
+ward,0529,Muthithi,021,107,14559,iebc-2022-register-gazette,8
+ward,0530,Kigumo,021,107,15527,iebc-2022-register-gazette,8
+ward,0531,Kangari,021,107,22170,iebc-2022-register-gazette,8
+ward,0532,Kinyona,021,107,18701,iebc-2022-register-gazette,9
+ward,0533,Kimorori/Wempa,021,108,26433,iebc-2022-register-gazette,9
+ward,0534,Makuyu,021,108,16588,iebc-2022-register-gazette,9
+ward,0535,Kambiti,021,108,13186,iebc-2022-register-gazette,9
+ward,0536,Kamahuha,021,108,16236,iebc-2022-register-gazette,9
+ward,0537,Ichagaki,021,108,13524,iebc-2022-register-gazette,9
+ward,0538,Nginda,021,108,16416,iebc-2022-register-gazette,9
+ward,0539,Ng'araria,021,109,13776,iebc-2022-register-gazette,9
+ward,0540,Muruka,021,109,16240,iebc-2022-register-gazette,9
+ward,0541,Kagundu-Ini,021,109,19129,iebc-2022-register-gazette,9
+ward,0542,Gaichanjiru,021,109,16280,iebc-2022-register-gazette,9
+ward,0543,Ithiru,021,109,18335,iebc-2022-register-gazette,9
+ward,0544,Ruchu,021,109,21388,iebc-2022-register-gazette,9
+ward,0545,Ithanga,021,110,11310,iebc-2022-register-gazette,9
+ward,0546,Kakuzi/Mitubiri,021,110,15291,iebc-2022-register-gazette,9
+ward,0547,Mugumo-Ini,021,110,14252,iebc-2022-register-gazette,9
+ward,0548,Kihumbu-Ini,021,110,17142,iebc-2022-register-gazette,9
+ward,0549,Gatanga,021,110,16842,iebc-2022-register-gazette,9
+ward,0550,Kariara,021,110,26459,iebc-2022-register-gazette,9
+ward,0551,Kiamwangi,022,111,13808,iebc-2022-register-gazette,9
+ward,0552,Kiganjo,022,111,19067,iebc-2022-register-gazette,9
+ward,0553,Ndarugu,022,111,14486,iebc-2022-register-gazette,9
+ward,0554,Ngenda,022,111,32499,iebc-2022-register-gazette,9
+ward,0555,Gituamba,022,112,19246,iebc-2022-register-gazette,9
+ward,0556,Githobokoni,022,112,15208,iebc-2022-register-gazette,9
+ward,0557,Chania,022,112,18324,iebc-2022-register-gazette,9
+ward,0558,Mang'u,022,112,19032,iebc-2022-register-gazette,9
+ward,0559,Murera,022,113,18075,iebc-2022-register-gazette,9
+ward,0560,Theta,022,113,31397,iebc-2022-register-gazette,9
+ward,0561,Juja,022,113,36666,iebc-2022-register-gazette,9
+ward,0562,Witeithie,022,113,25933,iebc-2022-register-gazette,9
+ward,0563,Kalimoni,022,113,22567,iebc-2022-register-gazette,9
+ward,0564,Township,022,114,44623,iebc-2022-register-gazette,9
+ward,0565,Kamenu,022,114,55315,iebc-2022-register-gazette,9
+ward,0566,Hospital,022,114,33423,iebc-2022-register-gazette,9
+ward,0567,Gatuanyaga,022,114,12555,iebc-2022-register-gazette,9
+ward,0568,Ngoliba,022,114,10102,iebc-2022-register-gazette,9
+ward,0569,Gitothua,022,115,16154,iebc-2022-register-gazette,9
+ward,0570,Biashara,022,115,38706,iebc-2022-register-gazette,9
+ward,0571,Gatongora,022,115,15760,iebc-2022-register-gazette,9
+ward,0572,Kahawa Sukari,022,115,11697,iebc-2022-register-gazette,9
+ward,0573,Kahawa Wendani,022,115,17183,iebc-2022-register-gazette,9
+ward,0574,Kiuu,022,115,25920,iebc-2022-register-gazette,9
+ward,0575,Mwiki,022,115,32582,iebc-2022-register-gazette,9
+ward,0576,Mwihoko,022,115,14086,iebc-2022-register-gazette,9
+ward,0577,Githunguri,022,116,27596,iebc-2022-register-gazette,9
+ward,0578,Githiga,022,116,20616,iebc-2022-register-gazette,9
+ward,0579,Ikinu,022,116,17450,iebc-2022-register-gazette,9
+ward,0580,Ngewa,022,116,18876,iebc-2022-register-gazette,9
+ward,0581,Komothai,022,116,20054,iebc-2022-register-gazette,9
+ward,0582,Ting'ang'a,022,117,14457,iebc-2022-register-gazette,9
+ward,0583,Ndumberi,022,117,22095,iebc-2022-register-gazette,9
+ward,0584,Riabai,022,117,15896,iebc-2022-register-gazette,9
+ward,0585,Township,022,117,34538,iebc-2022-register-gazette,9
+ward,0586,Cianda,022,118,12842,iebc-2022-register-gazette,9
+ward,0587,Karuri,022,118,23677,iebc-2022-register-gazette,9
+ward,0588,Ndenderu,022,118,28523,iebc-2022-register-gazette,9
+ward,0589,Muchatha,022,118,19412,iebc-2022-register-gazette,9
+ward,0590,Kihara,022,118,19814,iebc-2022-register-gazette,9
+ward,0591,Gitaru,022,119,18481,iebc-2022-register-gazette,9
+ward,0592,Muguga,022,119,19681,iebc-2022-register-gazette,9
+ward,0593,Nyadhuna,022,119,21701,iebc-2022-register-gazette,9
+ward,0594,Kabete,022,119,20571,iebc-2022-register-gazette,9
+ward,0595,Uthiru,022,119,11341,iebc-2022-register-gazette,9
+ward,0596,Karai,022,120,15710,iebc-2022-register-gazette,9
+ward,0597,Nachu,022,120,14044,iebc-2022-register-gazette,9
+ward,0598,Sigona,022,120,19571,iebc-2022-register-gazette,9
+ward,0599,Kikuyu,022,120,30130,iebc-2022-register-gazette,9
+ward,0600,Kinoo,022,120,19303,iebc-2022-register-gazette,9
+ward,0601,Bibirioni,022,121,14044,iebc-2022-register-gazette,9
+ward,0602,Limuru Central,022,121,26587,iebc-2022-register-gazette,9
+ward,0603,Ndeiya,022,121,17035,iebc-2022-register-gazette,9
+ward,0604,Limuru East,022,121,17375,iebc-2022-register-gazette,9
+ward,0605,Ngecha Tigoni,022,121,17978,iebc-2022-register-gazette,10
+ward,0606,Kinale,022,122,16503,iebc-2022-register-gazette,10
+ward,0607,Kijabe,022,122,19124,iebc-2022-register-gazette,10
+ward,0608,Nyanduma,022,122,14572,iebc-2022-register-gazette,10
+ward,0609,Kamburu,022,122,12018,iebc-2022-register-gazette,10
+ward,0610,Lari/Kirenga,022,122,18979,iebc-2022-register-gazette,10
+ward,0611,Kaeris,023,123,6586,iebc-2022-register-gazette,10
+ward,0612,Lake Zone,023,123,10896,iebc-2022-register-gazette,10
+ward,0613,Lapur,023,123,7188,iebc-2022-register-gazette,10
+ward,0614,Kaaleng/Kaikor,023,123,8148,iebc-2022-register-gazette,10
+ward,0615,Kibish,023,123,3684,iebc-2022-register-gazette,10
+ward,0616,Nakalale,023,123,6435,iebc-2022-register-gazette,10
+ward,0617,Kakuma,023,124,12153,iebc-2022-register-gazette,10
+ward,0618,Lopur,023,124,5697,iebc-2022-register-gazette,10
+ward,0619,Letea,023,124,5348,iebc-2022-register-gazette,10
+ward,0620,Songot,023,124,4733,iebc-2022-register-gazette,10
+ward,0621,Kalobeyei,023,124,5099,iebc-2022-register-gazette,10
+ward,0622,Lokichoggio,023,124,5490,iebc-2022-register-gazette,10
+ward,0623,Nanaam,023,124,4153,iebc-2022-register-gazette,10
+ward,0624,Kerio Delta,023,125,10672,iebc-2022-register-gazette,10
+ward,0625,Kang'atotha,023,125,7625,iebc-2022-register-gazette,10
+ward,0626,Kalokol,023,125,9179,iebc-2022-register-gazette,10
+ward,0627,Lodwar Township,023,125,17273,iebc-2022-register-gazette,10
+ward,0628,Kanamkemer,023,125,11222,iebc-2022-register-gazette,10
+ward,0629,Kotaruk/Lobei,023,126,8174,iebc-2022-register-gazette,10
+ward,0630,Turkwel,023,126,19528,iebc-2022-register-gazette,10
+ward,0631,Loima,023,126,3978,iebc-2022-register-gazette,10
+ward,0632,Lokiriama/Lorengippi,023,126,4835,iebc-2022-register-gazette,10
+ward,0633,Kaputir,023,127,4123,iebc-2022-register-gazette,10
+ward,0634,Katilu,023,127,13254,iebc-2022-register-gazette,10
+ward,0635,Lobokat,023,127,4259,iebc-2022-register-gazette,10
+ward,0636,Kalapata,023,127,4329,iebc-2022-register-gazette,10
+ward,0637,Lokichar,023,127,14467,iebc-2022-register-gazette,10
+ward,0638,Kapedo/Napeitom,023,128,3721,iebc-2022-register-gazette,10
+ward,0639,Katilia,023,128,6357,iebc-2022-register-gazette,10
+ward,0640,Lokori/Kochodin,023,128,9922,iebc-2022-register-gazette,10
+ward,0641,Riwo,024,129,13552,iebc-2022-register-gazette,10
+ward,0642,Kapenguria,024,129,12074,iebc-2022-register-gazette,10
+ward,0643,Mnagei,024,129,18201,iebc-2022-register-gazette,10
+ward,0644,Siyoi,024,129,8279,iebc-2022-register-gazette,10
+ward,0645,Endugh,024,129,8360,iebc-2022-register-gazette,10
+ward,0646,Sook,024,129,6074,iebc-2022-register-gazette,10
+ward,0647,Sekerr,024,130,9432,iebc-2022-register-gazette,10
+ward,0648,Masool,024,130,8187,iebc-2022-register-gazette,10
+ward,0649,Lomut,024,130,12395,iebc-2022-register-gazette,10
+ward,0650,Weiwei,024,130,13920,iebc-2022-register-gazette,10
+ward,0651,Suam,024,131,8262,iebc-2022-register-gazette,10
+ward,0652,Kodich,024,131,8354,iebc-2022-register-gazette,10
+ward,0653,Kasei,024,131,7384,iebc-2022-register-gazette,10
+ward,0654,Kapchok,024,131,7416,iebc-2022-register-gazette,10
+ward,0655,Kiwawa,024,131,8658,iebc-2022-register-gazette,10
+ward,0656,Alale,024,131,11072,iebc-2022-register-gazette,10
+ward,0657,Chepareria,024,132,18494,iebc-2022-register-gazette,10
+ward,0658,Batei,024,132,13075,iebc-2022-register-gazette,10
+ward,0659,Lelan,024,132,15095,iebc-2022-register-gazette,10
+ward,0660,Tapach,024,132,11742,iebc-2022-register-gazette,10
+ward,0661,Lodokejek,025,133,7458,iebc-2022-register-gazette,10
+ward,0662,Suguta Marmar,025,133,7199,iebc-2022-register-gazette,10
+ward,0663,Maralal,025,133,17580,iebc-2022-register-gazette,10
+ward,0664,Loosuk,025,133,5280,iebc-2022-register-gazette,10
+ward,0665,Poro,025,133,5873,iebc-2022-register-gazette,10
+ward,0666,El-Barta,025,134,5678,iebc-2022-register-gazette,10
+ward,0667,Nachola,025,134,3194,iebc-2022-register-gazette,10
+ward,0668,Ndoto,025,134,6088,iebc-2022-register-gazette,10
+ward,0669,Nyiro,025,134,5779,iebc-2022-register-gazette,10
+ward,0670,Angata Nanyokie,025,134,4204,iebc-2022-register-gazette,10
+ward,0671,Baawa,025,134,4887,iebc-2022-register-gazette,10
+ward,0672,Waso,025,135,6707,iebc-2022-register-gazette,10
+ward,0673,Wamba West,025,135,6816,iebc-2022-register-gazette,10
+ward,0674,Wamba East,025,135,8017,iebc-2022-register-gazette,10
+ward,0675,Wamba North,025,135,5254,iebc-2022-register-gazette,10
+ward,0676,Kapomboi,026,136,21873,iebc-2022-register-gazette,10
+ward,0677,Kwanza,026,136,21487,iebc-2022-register-gazette,10
+ward,0678,Keiyo,026,136,14969,iebc-2022-register-gazette,11
+ward,0679,Bidii,026,136,17510,iebc-2022-register-gazette,11
+ward,0680,Chepchoina,026,137,19068,iebc-2022-register-gazette,11
+ward,0681,Endebess,026,137,15467,iebc-2022-register-gazette,11
+ward,0682,Matumbei,026,137,16153,iebc-2022-register-gazette,11
+ward,0683,Kinyoro,026,138,17994,iebc-2022-register-gazette,11
+ward,0684,Matisi,026,138,26038,iebc-2022-register-gazette,11
+ward,0685,Tuwani,026,138,20232,iebc-2022-register-gazette,11
+ward,0686,Saboti,026,138,14202,iebc-2022-register-gazette,11
+ward,0687,Machewa,026,138,8918,iebc-2022-register-gazette,11
+ward,0688,Kiminini,026,139,17302,iebc-2022-register-gazette,11
+ward,0689,Waitaluk,026,139,18759,iebc-2022-register-gazette,11
+ward,0690,Sirende,026,139,12311,iebc-2022-register-gazette,11
+ward,0691,Hospital,026,139,14565,iebc-2022-register-gazette,11
+ward,0692,Sikhendu,026,139,11573,iebc-2022-register-gazette,11
+ward,0693,Nabiswa,026,139,18730,iebc-2022-register-gazette,11
+ward,0694,Sinyerere,026,140,11603,iebc-2022-register-gazette,11
+ward,0695,Makutano,026,140,9318,iebc-2022-register-gazette,11
+ward,0696,Kaplamai,026,140,13319,iebc-2022-register-gazette,11
+ward,0697,Motosiet,026,140,15528,iebc-2022-register-gazette,11
+ward,0698,Cherangany/Suwerwa,026,140,16734,iebc-2022-register-gazette,11
+ward,0699,Chepsiro/Kiptoror,026,140,11725,iebc-2022-register-gazette,11
+ward,0700,Sitatunga,026,140,13603,iebc-2022-register-gazette,11
+ward,0701,Moi's Bridge,027,141,12754,iebc-2022-register-gazette,11
+ward,0702,Kapkures,027,141,9020,iebc-2022-register-gazette,11
+ward,0703,Ziwa,027,141,17523,iebc-2022-register-gazette,11
+ward,0704,Segero/Barsombe,027,141,13972,iebc-2022-register-gazette,11
+ward,0705,Kipsomba,027,141,9928,iebc-2022-register-gazette,11
+ward,0706,Soy,027,141,11500,iebc-2022-register-gazette,11
+ward,0707,Kuinet/Kapsuswa,027,141,18005,iebc-2022-register-gazette,11
+ward,0708,Ngenyilel,027,142,13131,iebc-2022-register-gazette,11
+ward,0709,Tapsagoi,027,142,16483,iebc-2022-register-gazette,11
+ward,0710,Kamagut,027,142,16462,iebc-2022-register-gazette,11
+ward,0711,Kiplombe,027,142,26347,iebc-2022-register-gazette,11
+ward,0712,Kapsaos,027,142,16119,iebc-2022-register-gazette,11
+ward,0713,Huruma,027,142,31660,iebc-2022-register-gazette,11
+ward,0714,Tembelio,027,143,15237,iebc-2022-register-gazette,11
+ward,0715,Sergoit,027,143,10267,iebc-2022-register-gazette,11
+ward,0716,Karuna/Meibeki,027,143,12979,iebc-2022-register-gazette,11
+ward,0717,Moiben,027,143,14350,iebc-2022-register-gazette,11
+ward,0718,Kimumu,027,143,25044,iebc-2022-register-gazette,11
+ward,0719,Kapsoya,027,144,23578,iebc-2022-register-gazette,11
+ward,0720,Kaptagat,027,144,19923,iebc-2022-register-gazette,11
+ward,0721,Ainabkoi/Olare,027,144,19105,iebc-2022-register-gazette,11
+ward,0722,Simat/Kapseret,027,145,15275,iebc-2022-register-gazette,11
+ward,0723,Kipkenyo,027,145,15509,iebc-2022-register-gazette,11
+ward,0724,Ngeria,027,145,11103,iebc-2022-register-gazette,11
+ward,0725,Megun,027,145,8159,iebc-2022-register-gazette,11
+ward,0726,Langas,027,145,24763,iebc-2022-register-gazette,11
+ward,0727,Racecourse,027,146,20872,iebc-2022-register-gazette,11
+ward,0728,Cheptiret/Kipchamo,027,146,16723,iebc-2022-register-gazette,11
+ward,0729,Tulwet/Chuiyat,027,146,20134,iebc-2022-register-gazette,11
+ward,0730,Tarakwa,027,146,20213,iebc-2022-register-gazette,11
+ward,0731,Kapyego,028,147,8415,iebc-2022-register-gazette,11
+ward,0732,Sambirir,028,147,13394,iebc-2022-register-gazette,11
+ward,0733,Endo,028,147,14238,iebc-2022-register-gazette,11
+ward,0734,Embobut / Embulot,028,147,7625,iebc-2022-register-gazette,11
+ward,0735,Lelan,028,148,10081,iebc-2022-register-gazette,11
+ward,0736,Sengwer,028,148,9603,iebc-2022-register-gazette,11
+ward,0737,Cherang'any/Chebororwa,028,148,9679,iebc-2022-register-gazette,11
+ward,0738,Moiben/Kuserwo,028,148,10775,iebc-2022-register-gazette,11
+ward,0739,Kapsowar,028,148,13187,iebc-2022-register-gazette,11
+ward,0740,Arror,028,148,5243,iebc-2022-register-gazette,11
+ward,0741,Emsoo,028,149,6461,iebc-2022-register-gazette,11
+ward,0742,Kamariny,028,149,17416,iebc-2022-register-gazette,11
+ward,0743,Kapchemutwa,028,149,15672,iebc-2022-register-gazette,11
+ward,0744,Tambach,028,149,9698,iebc-2022-register-gazette,11
+ward,0745,Kaptarakwa,028,150,10426,iebc-2022-register-gazette,11
+ward,0746,Chepkorio,028,150,14294,iebc-2022-register-gazette,11
+ward,0747,Soy North,028,150,9194,iebc-2022-register-gazette,11
+ward,0748,Soy South,028,150,10367,iebc-2022-register-gazette,11
+ward,0749,Kabiemit,028,150,10136,iebc-2022-register-gazette,11
+ward,0750,Metkei,028,150,7980,iebc-2022-register-gazette,11
+ward,0751,Songhor/Soba,029,151,19275,iebc-2022-register-gazette,12
+ward,0752,Tindiret,029,151,14259,iebc-2022-register-gazette,12
+ward,0753,Chemelil/Chemase,029,151,8377,iebc-2022-register-gazette,12
+ward,0754,Kapsimotwo,029,151,9535,iebc-2022-register-gazette,12
+ward,0755,Kabwareng,029,152,11616,iebc-2022-register-gazette,12
+ward,0756,Terik,029,152,8867,iebc-2022-register-gazette,12
+ward,0757,Kemeloi-Maraba,029,152,16371,iebc-2022-register-gazette,12
+ward,0758,Kobujoi,029,152,14495,iebc-2022-register-gazette,12
+ward,0759,Kaptumo-Kaboi,029,152,14355,iebc-2022-register-gazette,12
+ward,0760,Koyo-Ndurio,029,152,12301,iebc-2022-register-gazette,12
+ward,0761,Nandi Hills,029,153,18328,iebc-2022-register-gazette,12
+ward,0762,Chepkunyuk,029,153,19848,iebc-2022-register-gazette,12
+ward,0763,Ol'lessos,029,153,11254,iebc-2022-register-gazette,12
+ward,0764,Kapchorua,029,153,8480,iebc-2022-register-gazette,12
+ward,0765,Chemundu/Kapng'etuny,029,154,14254,iebc-2022-register-gazette,12
+ward,0766,Kosirai,029,154,15667,iebc-2022-register-gazette,12
+ward,0767,Lelmokwo/Ngechek,029,154,14831,iebc-2022-register-gazette,12
+ward,0768,Kaptel/Kamoiywo,029,154,18935,iebc-2022-register-gazette,12
+ward,0769,Kiptuya,029,154,10514,iebc-2022-register-gazette,12
+ward,0770,Chepkumia,029,155,9736,iebc-2022-register-gazette,12
+ward,0771,Kapkangani,029,155,9571,iebc-2022-register-gazette,12
+ward,0772,Kapsabet,029,155,19374,iebc-2022-register-gazette,12
+ward,0773,Kilibwoni,029,155,28259,iebc-2022-register-gazette,12
+ward,0774,Chepterwai,029,156,9837,iebc-2022-register-gazette,12
+ward,0775,Kipkaren,029,156,11748,iebc-2022-register-gazette,12
+ward,0776,Kurgung/Surungai,029,156,10626,iebc-2022-register-gazette,12
+ward,0777,Kabiyet,029,156,12249,iebc-2022-register-gazette,12
+ward,0778,Ndalat,029,156,11127,iebc-2022-register-gazette,12
+ward,0779,Kabisaga,029,156,11750,iebc-2022-register-gazette,12
+ward,0780,Sangalo/Kebulonik,029,156,10449,iebc-2022-register-gazette,12
+ward,0781,Tirioko,030,157,5764,iebc-2022-register-gazette,12
+ward,0782,Kolowa,030,157,6769,iebc-2022-register-gazette,12
+ward,0783,Ribkwo,030,157,5583,iebc-2022-register-gazette,12
+ward,0784,Silale,030,157,3744,iebc-2022-register-gazette,12
+ward,0785,Loiyamorock,030,157,4137,iebc-2022-register-gazette,12
+ward,0786,Tangulbei/Korossi,030,157,6818,iebc-2022-register-gazette,12
+ward,0787,Churo/Amaya,030,157,6244,iebc-2022-register-gazette,12
+ward,0788,Barwessa,030,158,12693,iebc-2022-register-gazette,12
+ward,0789,Kabartonjo,030,158,11270,iebc-2022-register-gazette,12
+ward,0790,Saimo/Kipsaraman,030,158,11657,iebc-2022-register-gazette,12
+ward,0791,Saimo/Soi,030,158,8284,iebc-2022-register-gazette,12
+ward,0792,Bartabwa,030,158,6383,iebc-2022-register-gazette,12
+ward,0793,Kabarnet,030,159,15204,iebc-2022-register-gazette,12
+ward,0794,Sacho,030,159,6205,iebc-2022-register-gazette,12
+ward,0795,Tenges,030,159,6020,iebc-2022-register-gazette,12
+ward,0796,Ewalel/Chapchap,030,159,9551,iebc-2022-register-gazette,12
+ward,0797,Kapropita,030,159,8940,iebc-2022-register-gazette,12
+ward,0798,Marigat,030,160,15859,iebc-2022-register-gazette,12
+ward,0799,Ilchamus,030,160,8722,iebc-2022-register-gazette,12
+ward,0800,Mochongoi,030,160,12938,iebc-2022-register-gazette,12
+ward,0801,Mukutani,030,160,5272,iebc-2022-register-gazette,12
+ward,0802,Mogotio,030,161,17642,iebc-2022-register-gazette,12
+ward,0803,Emining,030,161,10844,iebc-2022-register-gazette,12
+ward,0804,Kisanana,030,161,10436,iebc-2022-register-gazette,12
+ward,0805,Lembus,030,162,12471,iebc-2022-register-gazette,12
+ward,0806,Lembus Kwen,030,162,10757,iebc-2022-register-gazette,12
+ward,0807,Ravine,030,162,11047,iebc-2022-register-gazette,12
+ward,0808,Mumberes/Maji Mazuri,030,162,11165,iebc-2022-register-gazette,12
+ward,0809,Lembus/Perkerra,030,162,10871,iebc-2022-register-gazette,12
+ward,0810,Koibatek,030,162,7763,iebc-2022-register-gazette,12
+ward,0811,Ol-Moran,031,163,10012,iebc-2022-register-gazette,12
+ward,0812,Rumuruti Township,031,163,13241,iebc-2022-register-gazette,12
+ward,0813,Githiga,031,163,16143,iebc-2022-register-gazette,12
+ward,0814,Marmanet,031,163,26627,iebc-2022-register-gazette,12
+ward,0815,Igwamiti,031,163,43194,iebc-2022-register-gazette,12
+ward,0816,Salama,031,163,9648,iebc-2022-register-gazette,12
+ward,0817,Ngobit,031,164,17999,iebc-2022-register-gazette,12
+ward,0818,Tigithi,031,164,18269,iebc-2022-register-gazette,12
+ward,0819,Thingithu,031,164,18893,iebc-2022-register-gazette,12
+ward,0820,Nanyuki,031,164,29014,iebc-2022-register-gazette,12
+ward,0821,Umande,031,164,12220,iebc-2022-register-gazette,12
+ward,0822,Sosian,031,165,18167,iebc-2022-register-gazette,12
+ward,0823,Segera,031,165,11570,iebc-2022-register-gazette,12
+ward,0824,Mugogodo West,031,165,6436,iebc-2022-register-gazette,13
+ward,0825,Mugogodo East,031,165,11579,iebc-2022-register-gazette,13
+ward,0826,Mariashoni,032,166,9669,iebc-2022-register-gazette,13
+ward,0827,Elburgon,032,166,24416,iebc-2022-register-gazette,13
+ward,0828,Turi,032,166,15172,iebc-2022-register-gazette,13
+ward,0829,Molo,032,166,27770,iebc-2022-register-gazette,13
+ward,0830,Mau Narok,032,167,22346,iebc-2022-register-gazette,13
+ward,0831,Mauche,032,167,17605,iebc-2022-register-gazette,13
+ward,0832,Kihingo,032,167,10237,iebc-2022-register-gazette,13
+ward,0833,Nessuit,032,167,9692,iebc-2022-register-gazette,13
+ward,0834,Lare,032,167,15498,iebc-2022-register-gazette,13
+ward,0835,Njoro,032,167,37896,iebc-2022-register-gazette,13
+ward,0836,Biashara,032,168,11915,iebc-2022-register-gazette,13
+ward,0837,Hells Gate,032,168,27303,iebc-2022-register-gazette,13
+ward,0838,Lake View,032,168,21194,iebc-2022-register-gazette,13
+ward,0839,Mai Mahiu,032,168,21934,iebc-2022-register-gazette,13
+ward,0840,Maiella,032,168,15666,iebc-2022-register-gazette,13
+ward,0841,Olkaria,032,168,14768,iebc-2022-register-gazette,13
+ward,0842,Naivasha East,032,168,15448,iebc-2022-register-gazette,13
+ward,0843,Viwandani,032,168,28900,iebc-2022-register-gazette,13
+ward,0844,Gilgil,032,169,29198,iebc-2022-register-gazette,13
+ward,0845,Elementaita,032,169,15370,iebc-2022-register-gazette,13
+ward,0846,Mbaruk/Eburu,032,169,21710,iebc-2022-register-gazette,13
+ward,0847,Malewa West,032,169,15009,iebc-2022-register-gazette,13
+ward,0848,Murindati,032,169,14367,iebc-2022-register-gazette,13
+ward,0849,Amalo,032,170,13110,iebc-2022-register-gazette,13
+ward,0850,Keringet,032,170,20736,iebc-2022-register-gazette,13
+ward,0851,Kiptagich,032,170,15226,iebc-2022-register-gazette,13
+ward,0852,Tinet,032,170,17096,iebc-2022-register-gazette,13
+ward,0853,Kiptororo,032,171,17603,iebc-2022-register-gazette,13
+ward,0854,Nyota,032,171,23206,iebc-2022-register-gazette,13
+ward,0855,Sirikwa,032,171,12828,iebc-2022-register-gazette,13
+ward,0856,Kamara,032,171,17026,iebc-2022-register-gazette,13
+ward,0857,Subukia,032,172,19402,iebc-2022-register-gazette,13
+ward,0858,Waseges,032,172,15666,iebc-2022-register-gazette,13
+ward,0859,Kabazi,032,172,20531,iebc-2022-register-gazette,13
+ward,0860,Menengai West,032,173,19389,iebc-2022-register-gazette,13
+ward,0861,Soin,032,173,14523,iebc-2022-register-gazette,13
+ward,0862,Visoi,032,173,20555,iebc-2022-register-gazette,13
+ward,0863,Mosop,032,173,19670,iebc-2022-register-gazette,13
+ward,0864,Solai,032,173,10488,iebc-2022-register-gazette,13
+ward,0865,Dundori,032,174,15238,iebc-2022-register-gazette,13
+ward,0866,Kabatini,032,174,13154,iebc-2022-register-gazette,13
+ward,0867,Kiamaina,032,174,28983,iebc-2022-register-gazette,13
+ward,0868,Lanet/Umoja,032,174,19251,iebc-2022-register-gazette,13
+ward,0869,Bahati,032,174,20414,iebc-2022-register-gazette,13
+ward,0870,Barut,032,175,6699,iebc-2022-register-gazette,13
+ward,0871,London,032,175,22421,iebc-2022-register-gazette,13
+ward,0872,Kaptembwo,032,175,37748,iebc-2022-register-gazette,13
+ward,0873,Kapkures,032,175,10590,iebc-2022-register-gazette,13
+ward,0874,Rhoda,032,175,14108,iebc-2022-register-gazette,13
+ward,0875,Shaabab,032,175,20561,iebc-2022-register-gazette,13
+ward,0876,Biashara,032,176,33057,iebc-2022-register-gazette,13
+ward,0877,Kivumbini,032,176,14199,iebc-2022-register-gazette,13
+ward,0878,Flamingo,032,176,21919,iebc-2022-register-gazette,13
+ward,0879,Menengai,032,176,23804,iebc-2022-register-gazette,13
+ward,0880,Nakuru East,032,176,32572,iebc-2022-register-gazette,13
+ward,0881,Kilgoris Central,033,177,18433,iebc-2022-register-gazette,13
+ward,0882,Keyian,033,177,10241,iebc-2022-register-gazette,13
+ward,0883,Angata Barikoi,033,177,10634,iebc-2022-register-gazette,13
+ward,0884,Shankoe,033,177,12740,iebc-2022-register-gazette,13
+ward,0885,Kimintet,033,177,10401,iebc-2022-register-gazette,13
+ward,0886,Lolgorian,033,177,14434,iebc-2022-register-gazette,13
+ward,0887,Ilkerin,033,178,13509,iebc-2022-register-gazette,13
+ward,0888,Ololmasani,033,178,12560,iebc-2022-register-gazette,13
+ward,0889,Mogondo,033,178,8019,iebc-2022-register-gazette,13
+ward,0890,Kapsasian,033,178,9952,iebc-2022-register-gazette,13
+ward,0891,Olpusimoru,033,179,9260,iebc-2022-register-gazette,13
+ward,0892,Olokurto,033,179,11038,iebc-2022-register-gazette,13
+ward,0893,Narok Town,033,179,29452,iebc-2022-register-gazette,13
+ward,0894,Nkareta,033,179,9611,iebc-2022-register-gazette,13
+ward,0895,Olorropil,033,179,13829,iebc-2022-register-gazette,13
+ward,0896,Melili,033,179,15475,iebc-2022-register-gazette,13
+ward,0897,Mosiro,033,180,14164,iebc-2022-register-gazette,14
+ward,0898,Ildamat,033,180,10070,iebc-2022-register-gazette,14
+ward,0899,Keekonyokie,033,180,11121,iebc-2022-register-gazette,14
+ward,0900,Suswa,033,180,11180,iebc-2022-register-gazette,14
+ward,0901,Majimoto/Naroosura,033,181,19825,iebc-2022-register-gazette,14
+ward,0902,Ololulung'a,033,181,15922,iebc-2022-register-gazette,14
+ward,0903,Melelo,033,181,11373,iebc-2022-register-gazette,14
+ward,0904,Loita,033,181,11350,iebc-2022-register-gazette,14
+ward,0905,Sogoo,033,181,10072,iebc-2022-register-gazette,14
+ward,0906,Sagamian,033,181,7523,iebc-2022-register-gazette,14
+ward,0907,Ilmotiok,033,182,19176,iebc-2022-register-gazette,14
+ward,0908,Mara,033,182,16597,iebc-2022-register-gazette,14
+ward,0909,Siana,033,182,17882,iebc-2022-register-gazette,14
+ward,0910,Naikarra,033,182,12941,iebc-2022-register-gazette,14
+ward,0911,Olkeri,034,183,31549,iebc-2022-register-gazette,14
+ward,0912,Ongata Rongai,034,183,27576,iebc-2022-register-gazette,14
+ward,0913,Nkaimurunya,034,183,33207,iebc-2022-register-gazette,14
+ward,0914,Oloolua,034,183,19810,iebc-2022-register-gazette,14
+ward,0915,Ngong,034,183,22738,iebc-2022-register-gazette,14
+ward,0916,Purko,034,184,4848,iebc-2022-register-gazette,14
+ward,0917,Ildamat,034,184,9535,iebc-2022-register-gazette,14
+ward,0918,Dalalekutuk,034,184,17734,iebc-2022-register-gazette,14
+ward,0919,Matapato North,034,184,16776,iebc-2022-register-gazette,14
+ward,0920,Matapato South,034,184,16930,iebc-2022-register-gazette,14
+ward,0921,Kaputiei North,034,185,21660,iebc-2022-register-gazette,14
+ward,0922,Kitengela,034,185,38746,iebc-2022-register-gazette,14
+ward,0923,Oloosirkon/Sholinke,034,185,33748,iebc-2022-register-gazette,14
+ward,0924,Kenyawa-Poka,034,185,12782,iebc-2022-register-gazette,14
+ward,0925,Imaroro,034,185,9400,iebc-2022-register-gazette,14
+ward,0926,Keekonyokie,034,186,33307,iebc-2022-register-gazette,14
+ward,0927,Iloodokilani,034,186,9476,iebc-2022-register-gazette,14
+ward,0928,Magadi,034,186,11204,iebc-2022-register-gazette,14
+ward,0929,Ewuaso Oonkidong'i,034,186,16972,iebc-2022-register-gazette,14
+ward,0930,Mosiro,034,186,4214,iebc-2022-register-gazette,14
+ward,0931,Entonet/Lenkisim,034,187,12775,iebc-2022-register-gazette,14
+ward,0932,Mbirikani/Eselenkei,034,187,10725,iebc-2022-register-gazette,14
+ward,0933,Kuku,034,187,18515,iebc-2022-register-gazette,14
+ward,0934,Rombo,034,187,17467,iebc-2022-register-gazette,14
+ward,0935,Kimana,034,187,11579,iebc-2022-register-gazette,14
+ward,0936,Londiani,035,188,14597,iebc-2022-register-gazette,14
+ward,0937,Kedowa/Kimugul,035,188,21798,iebc-2022-register-gazette,14
+ward,0938,Chepseon,035,188,18219,iebc-2022-register-gazette,14
+ward,0939,Tendeno/Sorget,035,188,9065,iebc-2022-register-gazette,14
+ward,0940,Kunyak,035,189,8876,iebc-2022-register-gazette,14
+ward,0941,Kamasian,035,189,11827,iebc-2022-register-gazette,14
+ward,0942,Kipkelion,035,189,15140,iebc-2022-register-gazette,14
+ward,0943,Chilchila,035,189,17117,iebc-2022-register-gazette,14
+ward,0944,Kapsoit,035,190,16117,iebc-2022-register-gazette,14
+ward,0945,Ainamoi,035,190,10473,iebc-2022-register-gazette,14
+ward,0946,Kapkugerwet,035,190,17635,iebc-2022-register-gazette,14
+ward,0947,Kipchebor,035,190,16520,iebc-2022-register-gazette,14
+ward,0948,Kipchimchim,035,190,7969,iebc-2022-register-gazette,14
+ward,0949,Kapsaos,035,190,16310,iebc-2022-register-gazette,14
+ward,0950,Kisiara,035,191,12486,iebc-2022-register-gazette,14
+ward,0951,Tebesonik,035,191,11471,iebc-2022-register-gazette,14
+ward,0952,Cheboin,035,191,13297,iebc-2022-register-gazette,14
+ward,0953,Chemosot,035,191,16344,iebc-2022-register-gazette,14
+ward,0954,Litein,035,191,15858,iebc-2022-register-gazette,14
+ward,0955,Cheplanget,035,191,13560,iebc-2022-register-gazette,14
+ward,0956,Kapkatet,035,191,12304,iebc-2022-register-gazette,14
+ward,0957,Waldai,035,192,20119,iebc-2022-register-gazette,14
+ward,0958,Kabianga,035,192,21052,iebc-2022-register-gazette,14
+ward,0959,Cheptororiet/Seretut,035,192,11964,iebc-2022-register-gazette,14
+ward,0960,Chaik,035,192,10584,iebc-2022-register-gazette,14
+ward,0961,Kapsuser,035,192,11456,iebc-2022-register-gazette,14
+ward,0962,Sigowet,035,193,18986,iebc-2022-register-gazette,14
+ward,0963,Kaplelartet,035,193,16262,iebc-2022-register-gazette,14
+ward,0964,Soliat,035,193,9682,iebc-2022-register-gazette,14
+ward,0965,Soin,035,193,10979,iebc-2022-register-gazette,14
+ward,0966,Ndanai/Abosi,036,194,17049,iebc-2022-register-gazette,14
+ward,0967,Chemagel,036,194,18870,iebc-2022-register-gazette,14
+ward,0968,Kipsonoi,036,194,17736,iebc-2022-register-gazette,14
+ward,0969,Kapletundo,036,194,20992,iebc-2022-register-gazette,14
+ward,0970,Rongena/Manaret,036,194,12034,iebc-2022-register-gazette,15
+ward,0971,Kong'asis,036,195,14005,iebc-2022-register-gazette,15
+ward,0972,Nyangores,036,195,19286,iebc-2022-register-gazette,15
+ward,0973,Sigor,036,195,15849,iebc-2022-register-gazette,15
+ward,0974,Chebunyo,036,195,15982,iebc-2022-register-gazette,15
+ward,0975,Siongiroi,036,195,15018,iebc-2022-register-gazette,15
+ward,0976,Merigi,036,196,14673,iebc-2022-register-gazette,15
+ward,0977,Kembu,036,196,12901,iebc-2022-register-gazette,15
+ward,0978,Longisa,036,196,14576,iebc-2022-register-gazette,15
+ward,0979,Kipreres,036,196,12101,iebc-2022-register-gazette,15
+ward,0980,Chemaner,036,196,9389,iebc-2022-register-gazette,15
+ward,0981,Silibwet Township,036,197,17882,iebc-2022-register-gazette,15
+ward,0982,Ndaraweta,036,197,12233,iebc-2022-register-gazette,15
+ward,0983,Singorwet,036,197,12483,iebc-2022-register-gazette,15
+ward,0984,Chesoen,036,197,17516,iebc-2022-register-gazette,15
+ward,0985,Mutarakwa,036,197,11295,iebc-2022-register-gazette,15
+ward,0986,Chepchabas,036,198,9316,iebc-2022-register-gazette,15
+ward,0987,Kimulot,036,198,12321,iebc-2022-register-gazette,15
+ward,0988,Mogogosiek,036,198,18069,iebc-2022-register-gazette,15
+ward,0989,Boito,036,198,17019,iebc-2022-register-gazette,15
+ward,0990,Embomos,036,198,18390,iebc-2022-register-gazette,15
+ward,0991,Mautuma,037,199,13465,iebc-2022-register-gazette,15
+ward,0992,Lugari,037,199,15331,iebc-2022-register-gazette,15
+ward,0993,Lumakanda,037,199,17655,iebc-2022-register-gazette,15
+ward,0994,Chekalini,037,199,11992,iebc-2022-register-gazette,15
+ward,0995,Chevaywa,037,199,14821,iebc-2022-register-gazette,15
+ward,0996,Lwandeti,037,199,13644,iebc-2022-register-gazette,15
+ward,0997,Likuyani,037,200,16545,iebc-2022-register-gazette,15
+ward,0998,Sango,037,200,12022,iebc-2022-register-gazette,15
+ward,0999,Kongoni,037,200,14564,iebc-2022-register-gazette,15
+ward,1000,Nzoia,037,200,16973,iebc-2022-register-gazette,15
+ward,1001,Sinoko,037,200,12345,iebc-2022-register-gazette,15
+ward,1002,West Kabras,037,201,11699,iebc-2022-register-gazette,15
+ward,1003,Chemuche,037,201,14139,iebc-2022-register-gazette,15
+ward,1004,East Kabras,037,201,9995,iebc-2022-register-gazette,15
+ward,1005,Butali/Chegulo,037,201,15146,iebc-2022-register-gazette,15
+ward,1006,Manda-Shivanga,037,201,14677,iebc-2022-register-gazette,15
+ward,1007,Shirugu-Mugai,037,201,12238,iebc-2022-register-gazette,15
+ward,1008,South Kabras,037,201,16523,iebc-2022-register-gazette,15
+ward,1009,Butsotso East,037,202,11165,iebc-2022-register-gazette,15
+ward,1010,Butsotso South,037,202,9094,iebc-2022-register-gazette,15
+ward,1011,Butsotso Central,037,202,13902,iebc-2022-register-gazette,15
+ward,1012,Sheywe,037,202,30312,iebc-2022-register-gazette,15
+ward,1013,Mahiakalo,037,202,9750,iebc-2022-register-gazette,15
+ward,1014,Shirere,037,202,15404,iebc-2022-register-gazette,15
+ward,1015,Ingostse-Mathia,037,203,10171,iebc-2022-register-gazette,15
+ward,1016,Shinoyi-Shikomari-Esumeyia,037,203,11689,iebc-2022-register-gazette,15
+ward,1017,Bunyala West,037,203,15946,iebc-2022-register-gazette,15
+ward,1018,Bunyala East,037,203,11126,iebc-2022-register-gazette,15
+ward,1019,Bunyala Central,037,203,15811,iebc-2022-register-gazette,15
+ward,1020,Mumias Central,037,204,16551,iebc-2022-register-gazette,15
+ward,1021,Mumias North,037,204,9113,iebc-2022-register-gazette,15
+ward,1022,Etenje,037,204,13017,iebc-2022-register-gazette,15
+ward,1023,Musanda,037,204,14636,iebc-2022-register-gazette,15
+ward,1024,Lusheya/Lubinu,037,205,16731,iebc-2022-register-gazette,15
+ward,1025,Malaha/Isongo/Makunga,037,205,14885,iebc-2022-register-gazette,15
+ward,1026,East Wanga,037,205,18952,iebc-2022-register-gazette,15
+ward,1027,Koyonzo,037,206,19476,iebc-2022-register-gazette,15
+ward,1028,Kholera,037,206,14513,iebc-2022-register-gazette,15
+ward,1029,Khalaba,037,206,9414,iebc-2022-register-gazette,15
+ward,1030,Mayoni,037,206,15352,iebc-2022-register-gazette,15
+ward,1031,Namamali,037,206,15175,iebc-2022-register-gazette,15
+ward,1032,Marama West,037,207,16581,iebc-2022-register-gazette,15
+ward,1033,Marama Central,037,207,20328,iebc-2022-register-gazette,15
+ward,1034,Marenyo - Shianda,037,207,10996,iebc-2022-register-gazette,15
+ward,1035,Marama North,037,207,10961,iebc-2022-register-gazette,15
+ward,1036,Marama South,037,207,11358,iebc-2022-register-gazette,15
+ward,1037,Kisa North,037,208,10810,iebc-2022-register-gazette,15
+ward,1038,Kisa East,037,208,10385,iebc-2022-register-gazette,15
+ward,1039,Kisa West,037,208,10815,iebc-2022-register-gazette,15
+ward,1040,Kisa Central,037,208,23081,iebc-2022-register-gazette,15
+ward,1041,Isukha North,037,209,11965,iebc-2022-register-gazette,15
+ward,1042,Murhanda,037,209,12994,iebc-2022-register-gazette,15
+ward,1043,Isukha Central,037,209,16111,iebc-2022-register-gazette,16
+ward,1044,Isukha South,037,209,16003,iebc-2022-register-gazette,16
+ward,1045,Isukha East,037,209,9724,iebc-2022-register-gazette,16
+ward,1046,Isukha West,037,209,10181,iebc-2022-register-gazette,16
+ward,1047,Idakho South,037,210,10404,iebc-2022-register-gazette,16
+ward,1048,Idakho East,037,210,15195,iebc-2022-register-gazette,16
+ward,1049,Idakho North,037,210,13605,iebc-2022-register-gazette,16
+ward,1050,Idakho Central,037,210,17095,iebc-2022-register-gazette,16
+ward,1051,Lugaga-Wamuluma,038,211,17381,iebc-2022-register-gazette,16
+ward,1052,South Maragoli,038,211,11192,iebc-2022-register-gazette,16
+ward,1053,Central Maragoli,038,211,13114,iebc-2022-register-gazette,16
+ward,1054,Mungoma,038,211,10602,iebc-2022-register-gazette,16
+ward,1055,Lyaduywa/Izava,038,212,14899,iebc-2022-register-gazette,16
+ward,1056,West Sabatia,038,212,11930,iebc-2022-register-gazette,16
+ward,1057,Chavakali,038,212,10564,iebc-2022-register-gazette,16
+ward,1058,North Maragoli,038,212,10314,iebc-2022-register-gazette,16
+ward,1059,Wodanga,038,212,11351,iebc-2022-register-gazette,16
+ward,1060,Busali,038,212,11817,iebc-2022-register-gazette,16
+ward,1061,Shiru,038,213,12686,iebc-2022-register-gazette,16
+ward,1062,Gisambai,038,213,10216,iebc-2022-register-gazette,16
+ward,1063,Shamakhokho,038,213,14503,iebc-2022-register-gazette,16
+ward,1064,Banja,038,213,11950,iebc-2022-register-gazette,16
+ward,1065,Muhudu,038,213,9183,iebc-2022-register-gazette,16
+ward,1066,Tambua,038,213,10913,iebc-2022-register-gazette,16
+ward,1067,Jepkoyai,038,213,10933,iebc-2022-register-gazette,16
+ward,1068,Luanda Township,038,214,10486,iebc-2022-register-gazette,16
+ward,1069,Wemilabi,038,214,11618,iebc-2022-register-gazette,16
+ward,1070,Mwibona,038,214,10132,iebc-2022-register-gazette,16
+ward,1071,Luanda South,038,214,11484,iebc-2022-register-gazette,16
+ward,1072,Emabungo,038,214,12590,iebc-2022-register-gazette,16
+ward,1073,North East Bunyore,038,215,16648,iebc-2022-register-gazette,16
+ward,1074,Central Bunyore,038,215,16731,iebc-2022-register-gazette,16
+ward,1075,West Bunyore,038,215,16806,iebc-2022-register-gazette,16
+ward,1076,Cheptais,039,216,13342,iebc-2022-register-gazette,16
+ward,1077,Chesikaki,039,216,11375,iebc-2022-register-gazette,16
+ward,1078,Chepyuk,039,216,11075,iebc-2022-register-gazette,16
+ward,1079,Kapkateny,039,216,12141,iebc-2022-register-gazette,16
+ward,1080,Kaptama,039,216,13714,iebc-2022-register-gazette,16
+ward,1081,Elgon,039,216,14512,iebc-2022-register-gazette,16
+ward,1082,Namwela,039,217,13686,iebc-2022-register-gazette,16
+ward,1083,Malakisi/South Kulisiru,039,217,17728,iebc-2022-register-gazette,16
+ward,1084,Lwandanyi,039,217,17303,iebc-2022-register-gazette,16
+ward,1085,Kabuchai/Chwele,039,218,18288,iebc-2022-register-gazette,16
+ward,1086,West Nalondo,039,218,16198,iebc-2022-register-gazette,16
+ward,1087,Bwake/Luuya,039,218,15366,iebc-2022-register-gazette,16
+ward,1088,Mukuyuni,039,218,17369,iebc-2022-register-gazette,16
+ward,1089,South Bukusu,039,219,11587,iebc-2022-register-gazette,16
+ward,1090,Bumula,039,219,13425,iebc-2022-register-gazette,16
+ward,1091,Khasoko,039,219,9270,iebc-2022-register-gazette,16
+ward,1092,Kabula,039,219,9817,iebc-2022-register-gazette,16
+ward,1093,Kimaeti,039,219,15546,iebc-2022-register-gazette,16
+ward,1094,West Bukusu,039,219,9769,iebc-2022-register-gazette,16
+ward,1095,Siboti,039,219,12633,iebc-2022-register-gazette,16
+ward,1096,Bukembe West,039,220,10831,iebc-2022-register-gazette,16
+ward,1097,Bukembe East,039,220,13035,iebc-2022-register-gazette,16
+ward,1098,Township,039,220,17919,iebc-2022-register-gazette,16
+ward,1099,Khalaba,039,220,14167,iebc-2022-register-gazette,16
+ward,1100,Musikoma,039,220,15826,iebc-2022-register-gazette,16
+ward,1101,East Sang'alo,039,220,15555,iebc-2022-register-gazette,16
+ward,1102,Marakaru/Tuuti,039,220,16191,iebc-2022-register-gazette,16
+ward,1103,West Sang'alo,039,220,14809,iebc-2022-register-gazette,16
+ward,1104,Mihuu,039,221,17438,iebc-2022-register-gazette,16
+ward,1105,Ndivisi,039,221,17755,iebc-2022-register-gazette,16
+ward,1106,Maraka,039,221,13757,iebc-2022-register-gazette,16
+ward,1107,Misikhu,039,222,14118,iebc-2022-register-gazette,16
+ward,1108,Sitikho,039,222,12540,iebc-2022-register-gazette,16
+ward,1109,Matulo,039,222,16304,iebc-2022-register-gazette,16
+ward,1110,Bokoli,039,222,15670,iebc-2022-register-gazette,16
+ward,1111,Kibingei,039,223,15664,iebc-2022-register-gazette,16
+ward,1112,Kimilili,039,223,19062,iebc-2022-register-gazette,16
+ward,1113,Maeni,039,223,11452,iebc-2022-register-gazette,16
+ward,1114,Kamukuywa,039,223,15409,iebc-2022-register-gazette,16
+ward,1115,Mbakalo,039,224,13311,iebc-2022-register-gazette,16
+ward,1116,Naitiri/Kabuyefwe,039,224,16232,iebc-2022-register-gazette,17
+ward,1117,Milima,039,224,15700,iebc-2022-register-gazette,17
+ward,1118,Ndalu/ Tabani,039,224,11250,iebc-2022-register-gazette,17
+ward,1119,Tongaren,039,224,15124,iebc-2022-register-gazette,17
+ward,1120,Soysambu/ Mitua,039,224,13335,iebc-2022-register-gazette,17
+ward,1121,Malaba Central,040,225,13248,iebc-2022-register-gazette,17
+ward,1122,Malaba North,040,225,8401,iebc-2022-register-gazette,17
+ward,1123,Ang'urai South,040,225,9821,iebc-2022-register-gazette,17
+ward,1124,Ang'urai North,040,225,10148,iebc-2022-register-gazette,17
+ward,1125,Ang'urai East,040,225,7764,iebc-2022-register-gazette,17
+ward,1126,Malaba South,040,225,10413,iebc-2022-register-gazette,17
+ward,1127,Ang'orom,040,226,13730,iebc-2022-register-gazette,17
+ward,1128,Chakol South,040,226,15351,iebc-2022-register-gazette,17
+ward,1129,Chakol North,040,226,9450,iebc-2022-register-gazette,17
+ward,1130,Amukura West,040,226,8862,iebc-2022-register-gazette,17
+ward,1131,Amukura East,040,226,11549,iebc-2022-register-gazette,17
+ward,1132,Amukura Central,040,226,12326,iebc-2022-register-gazette,17
+ward,1133,Nambale Township,040,227,17638,iebc-2022-register-gazette,17
+ward,1134,Bukhayo North/Waltsi,040,227,10945,iebc-2022-register-gazette,17
+ward,1135,Bukhayo East,040,227,11614,iebc-2022-register-gazette,17
+ward,1136,Bukhayo Central,040,227,10348,iebc-2022-register-gazette,17
+ward,1137,Bukhayo West,040,228,17548,iebc-2022-register-gazette,17
+ward,1138,Mayenje,040,228,8184,iebc-2022-register-gazette,17
+ward,1139,Matayos South,040,228,15980,iebc-2022-register-gazette,17
+ward,1140,Busibwabo,040,228,6500,iebc-2022-register-gazette,17
+ward,1141,Burumba,040,228,19496,iebc-2022-register-gazette,17
+ward,1142,Marachi West,040,229,11575,iebc-2022-register-gazette,17
+ward,1143,Kingandole,040,229,9906,iebc-2022-register-gazette,17
+ward,1144,Marachi Central,040,229,11685,iebc-2022-register-gazette,17
+ward,1145,Marachi East,040,229,11105,iebc-2022-register-gazette,17
+ward,1146,Marachi North,040,229,12937,iebc-2022-register-gazette,17
+ward,1147,Elugulu,040,229,10169,iebc-2022-register-gazette,17
+ward,1148,Namboboto Nambuku,040,230,15900,iebc-2022-register-gazette,17
+ward,1149,Nangina,040,230,12527,iebc-2022-register-gazette,17
+ward,1150,Ageng'a Nanguba,040,230,14284,iebc-2022-register-gazette,17
+ward,1151,Bwiri,040,230,11320,iebc-2022-register-gazette,17
+ward,1152,Bunyala Central,040,231,7725,iebc-2022-register-gazette,17
+ward,1153,Bunyala North,040,231,13637,iebc-2022-register-gazette,17
+ward,1154,Bunyala West,040,231,14863,iebc-2022-register-gazette,17
+ward,1155,Bunyala South,040,231,9807,iebc-2022-register-gazette,17
+ward,1156,West Ugenya,041,232,18973,iebc-2022-register-gazette,17
+ward,1157,Ukwala,041,232,14870,iebc-2022-register-gazette,17
+ward,1158,North Ugenya,041,232,16987,iebc-2022-register-gazette,17
+ward,1159,East Ugenya,041,232,18197,iebc-2022-register-gazette,17
+ward,1160,Sidindi,041,233,14980,iebc-2022-register-gazette,17
+ward,1161,Sigomere,041,233,18052,iebc-2022-register-gazette,17
+ward,1162,Ugunja,041,233,27082,iebc-2022-register-gazette,17
+ward,1163,Usonga,041,234,9273,iebc-2022-register-gazette,17
+ward,1164,West Alego,041,234,19154,iebc-2022-register-gazette,17
+ward,1165,Central Alego,041,234,18893,iebc-2022-register-gazette,17
+ward,1166,Siaya Township,041,234,26832,iebc-2022-register-gazette,17
+ward,1167,North Alego,041,234,19005,iebc-2022-register-gazette,17
+ward,1168,South East Alego,041,234,28845,iebc-2022-register-gazette,17
+ward,1169,North Gem,041,235,19321,iebc-2022-register-gazette,17
+ward,1170,West Gem,041,235,14228,iebc-2022-register-gazette,17
+ward,1171,Central Gem,041,235,13633,iebc-2022-register-gazette,17
+ward,1172,Yala Township,041,235,13874,iebc-2022-register-gazette,17
+ward,1173,East Gem,041,235,13952,iebc-2022-register-gazette,17
+ward,1174,South Gem,041,235,18560,iebc-2022-register-gazette,17
+ward,1175,West Yimbo,041,236,15638,iebc-2022-register-gazette,17
+ward,1176,Central Sakwa,041,236,13782,iebc-2022-register-gazette,17
+ward,1177,South Sakwa,041,236,14827,iebc-2022-register-gazette,17
+ward,1178,Yimbo East,041,236,17008,iebc-2022-register-gazette,17
+ward,1179,West Sakwa,041,236,21323,iebc-2022-register-gazette,17
+ward,1180,North Sakwa,041,236,21457,iebc-2022-register-gazette,17
+ward,1181,East Asembo,041,237,21741,iebc-2022-register-gazette,17
+ward,1182,West Asembo,041,237,21599,iebc-2022-register-gazette,17
+ward,1183,North Uyoma,041,237,13158,iebc-2022-register-gazette,17
+ward,1184,South Uyoma,041,237,11140,iebc-2022-register-gazette,17
+ward,1185,West Uyoma,041,237,17211,iebc-2022-register-gazette,17
+ward,1186,Kajulu,042,238,26717,iebc-2022-register-gazette,17
+ward,1187,Kolwa East,042,238,15294,iebc-2022-register-gazette,17
+ward,1188,Manyatta 'B',042,238,15095,iebc-2022-register-gazette,17
+ward,1189,Nyalenda 'A',042,238,13765,iebc-2022-register-gazette,18
+ward,1190,Kolwa Central,042,238,22306,iebc-2022-register-gazette,18
+ward,1191,South West Kisumu,042,239,15592,iebc-2022-register-gazette,18
+ward,1192,Central Kisumu,042,239,21829,iebc-2022-register-gazette,18
+ward,1193,Kisumu North,042,239,17599,iebc-2022-register-gazette,18
+ward,1194,West Kisumu,042,239,13932,iebc-2022-register-gazette,18
+ward,1195,North West Kisumu,042,239,13975,iebc-2022-register-gazette,18
+ward,1196,Railways,042,240,25365,iebc-2022-register-gazette,18
+ward,1197,Migosi,042,240,18193,iebc-2022-register-gazette,18
+ward,1198,Shaurimoyo Kaloleni,042,240,17675,iebc-2022-register-gazette,18
+ward,1199,Market Milimani,042,240,29278,iebc-2022-register-gazette,18
+ward,1200,Kondele,042,240,23019,iebc-2022-register-gazette,18
+ward,1201,Nyalenda B,042,240,16619,iebc-2022-register-gazette,18
+ward,1202,West Seme,042,241,17896,iebc-2022-register-gazette,18
+ward,1203,Central Seme,042,241,14995,iebc-2022-register-gazette,18
+ward,1204,East Seme,042,241,13920,iebc-2022-register-gazette,18
+ward,1205,North Seme,042,241,15234,iebc-2022-register-gazette,18
+ward,1206,East Kano/Wawidhi,042,242,10146,iebc-2022-register-gazette,18
+ward,1207,Awasi/Onjiko,042,242,18448,iebc-2022-register-gazette,18
+ward,1208,Ahero,042,242,18131,iebc-2022-register-gazette,18
+ward,1209,Kabonyo/Kanyagwal,042,242,13012,iebc-2022-register-gazette,18
+ward,1210,Kobura,042,242,21020,iebc-2022-register-gazette,18
+ward,1211,Miwani,042,243,10846,iebc-2022-register-gazette,18
+ward,1212,Ombeyi,042,243,13969,iebc-2022-register-gazette,18
+ward,1213,Masogo/Nyang'oma,042,243,18629,iebc-2022-register-gazette,18
+ward,1214,Chemelil,042,243,16933,iebc-2022-register-gazette,18
+ward,1215,Muhoroni/Koru,042,243,19388,iebc-2022-register-gazette,18
+ward,1216,South West Nyakach,042,244,10003,iebc-2022-register-gazette,18
+ward,1217,North Nyakach,042,244,21438,iebc-2022-register-gazette,18
+ward,1218,Central Nyakach,042,244,14199,iebc-2022-register-gazette,18
+ward,1219,West Nyakach,042,244,14900,iebc-2022-register-gazette,18
+ward,1220,South East Nyakach,042,244,17394,iebc-2022-register-gazette,18
+ward,1221,West Kasipul,043,245,14303,iebc-2022-register-gazette,18
+ward,1222,South Kasipul,043,245,14318,iebc-2022-register-gazette,18
+ward,1223,Central Kasipul,043,245,15476,iebc-2022-register-gazette,18
+ward,1224,East Kamagak,043,245,9074,iebc-2022-register-gazette,18
+ward,1225,West Kamagak,043,245,14342,iebc-2022-register-gazette,18
+ward,1226,Kabondo East,043,246,17062,iebc-2022-register-gazette,18
+ward,1227,Kabondo West,043,246,16927,iebc-2022-register-gazette,18
+ward,1228,Kokwanyo/Kakelo,043,246,15402,iebc-2022-register-gazette,18
+ward,1229,Kojwach,043,246,10519,iebc-2022-register-gazette,18
+ward,1230,West Karachuonyo,043,247,11870,iebc-2022-register-gazette,18
+ward,1231,North Karachuonyo,043,247,13731,iebc-2022-register-gazette,18
+ward,1232,Central,043,247,12560,iebc-2022-register-gazette,18
+ward,1233,Kanyaluo,043,247,11255,iebc-2022-register-gazette,18
+ward,1234,Kibiri,043,247,12053,iebc-2022-register-gazette,18
+ward,1235,Wangchieng,043,247,19362,iebc-2022-register-gazette,18
+ward,1236,Kendu Bay Town,043,247,13350,iebc-2022-register-gazette,18
+ward,1237,West Gem,043,248,12456,iebc-2022-register-gazette,18
+ward,1238,East Gem,043,248,13448,iebc-2022-register-gazette,18
+ward,1239,Kagan,043,248,16000,iebc-2022-register-gazette,18
+ward,1240,Kochia,043,248,16982,iebc-2022-register-gazette,18
+ward,1241,Homa Bay Central,043,249,21119,iebc-2022-register-gazette,18
+ward,1242,Homa Bay Arujo,043,249,13283,iebc-2022-register-gazette,18
+ward,1243,Homa Bay West,043,249,8283,iebc-2022-register-gazette,18
+ward,1244,Homa Bay East,043,249,15650,iebc-2022-register-gazette,18
+ward,1245,Kwabwai,043,250,16085,iebc-2022-register-gazette,18
+ward,1246,Kanyadoto,043,250,9315,iebc-2022-register-gazette,18
+ward,1247,Kanyikela,043,250,5350,iebc-2022-register-gazette,18
+ward,1248,Kabuoch North,043,250,19358,iebc-2022-register-gazette,18
+ward,1249,Kabuoch South/Pala,043,250,13741,iebc-2022-register-gazette,18
+ward,1250,Kanyamwa Kologi,043,250,13399,iebc-2022-register-gazette,18
+ward,1251,Kanyamwa Kosewe,043,250,19486,iebc-2022-register-gazette,18
+ward,1252,Mfangano Island,043,251,10569,iebc-2022-register-gazette,18
+ward,1253,Rusinga Island,043,251,14320,iebc-2022-register-gazette,18
+ward,1254,Kasgunga,043,251,12876,iebc-2022-register-gazette,18
+ward,1255,Gembe,043,251,9941,iebc-2022-register-gazette,18
+ward,1256,Lambwe,043,251,12968,iebc-2022-register-gazette,18
+ward,1257,Gwassi South,043,252,18433,iebc-2022-register-gazette,18
+ward,1258,Gwassi North,043,252,15405,iebc-2022-register-gazette,18
+ward,1259,Kaksingri West,043,252,13960,iebc-2022-register-gazette,18
+ward,1260,Ruma-Kaksingri,043,252,7040,iebc-2022-register-gazette,18
+ward,1261,North Kamagambo,044,253,10426,iebc-2022-register-gazette,18
+ward,1262,Central Kamagambo,044,253,19077,iebc-2022-register-gazette,19
+ward,1263,East Kamagambo,044,253,16141,iebc-2022-register-gazette,19
+ward,1264,South Kamagambo,044,253,13537,iebc-2022-register-gazette,19
+ward,1265,North Sakwa,044,254,11768,iebc-2022-register-gazette,19
+ward,1266,South Sakwa,044,254,17750,iebc-2022-register-gazette,19
+ward,1267,West Sakwa,044,254,11831,iebc-2022-register-gazette,19
+ward,1268,Central Sakwa,044,254,14623,iebc-2022-register-gazette,19
+ward,1269,God Jope,044,255,10344,iebc-2022-register-gazette,19
+ward,1270,Suna Central,044,255,18244,iebc-2022-register-gazette,19
+ward,1271,Kakrao,044,255,16948,iebc-2022-register-gazette,19
+ward,1272,Kwa,044,255,8929,iebc-2022-register-gazette,19
+ward,1273,Wiga,044,256,13692,iebc-2022-register-gazette,19
+ward,1274,Wasweta Ii,044,256,12007,iebc-2022-register-gazette,19
+ward,1275,Ragana-Oruba,044,256,20216,iebc-2022-register-gazette,19
+ward,1276,Wasimbete,044,256,10771,iebc-2022-register-gazette,19
+ward,1277,West Kanyamkago,044,257,14886,iebc-2022-register-gazette,19
+ward,1278,North Kanyamkago,044,257,16336,iebc-2022-register-gazette,19
+ward,1279,Central Kanyamkago,044,257,10295,iebc-2022-register-gazette,19
+ward,1280,South Kanyamkago,044,257,16057,iebc-2022-register-gazette,19
+ward,1281,East Kanyamkago,044,257,7489,iebc-2022-register-gazette,19
+ward,1282,Kachien'g,044,258,10551,iebc-2022-register-gazette,19
+ward,1283,Kanyasa,044,258,7748,iebc-2022-register-gazette,19
+ward,1284,North Kadem,044,258,15113,iebc-2022-register-gazette,19
+ward,1285,Macalder/Kanyarwanda,044,258,13187,iebc-2022-register-gazette,19
+ward,1286,Kaler,044,258,5727,iebc-2022-register-gazette,19
+ward,1287,Got Kachola,044,258,10923,iebc-2022-register-gazette,19
+ward,1288,Muhuru,044,258,10183,iebc-2022-register-gazette,19
+ward,1289,Bukira East,044,259,8957,iebc-2022-register-gazette,19
+ward,1290,Bukira Centrl/Ikerege,044,259,7865,iebc-2022-register-gazette,19
+ward,1291,Isibania,044,259,9169,iebc-2022-register-gazette,19
+ward,1292,Makerero,044,259,6056,iebc-2022-register-gazette,19
+ward,1293,Masaba,044,259,9214,iebc-2022-register-gazette,19
+ward,1294,Tagare,044,259,9780,iebc-2022-register-gazette,19
+ward,1295,Nyamosense/Komosoko,044,259,11203,iebc-2022-register-gazette,19
+ward,1296,Gokeharaka/Getambwega,044,260,7962,iebc-2022-register-gazette,19
+ward,1297,Ntimaru West,044,260,8628,iebc-2022-register-gazette,19
+ward,1298,Ntimaru East,044,260,5591,iebc-2022-register-gazette,19
+ward,1299,Nyabasi East,044,260,8930,iebc-2022-register-gazette,19
+ward,1300,Nyabasi West,044,260,10865,iebc-2022-register-gazette,19
+ward,1301,Bomariba,045,261,11167,iebc-2022-register-gazette,19
+ward,1302,Bogiakumu,045,261,17744,iebc-2022-register-gazette,19
+ward,1303,Bomorenda,045,261,17363,iebc-2022-register-gazette,19
+ward,1304,Riana,045,261,18356,iebc-2022-register-gazette,19
+ward,1305,Tabaka,045,262,16395,iebc-2022-register-gazette,19
+ward,1306,Boikang'a,045,262,10127,iebc-2022-register-gazette,19
+ward,1307,Bogetenga,045,262,14408,iebc-2022-register-gazette,19
+ward,1308,Borabu / Chitago,045,262,17760,iebc-2022-register-gazette,19
+ward,1309,Moticho,045,262,12699,iebc-2022-register-gazette,19
+ward,1310,Getenga,045,262,7615,iebc-2022-register-gazette,19
+ward,1311,Bombaba Borabu,045,263,12474,iebc-2022-register-gazette,19
+ward,1312,Boochi Borabu,045,263,8650,iebc-2022-register-gazette,19
+ward,1313,Bokimonge,045,263,18795,iebc-2022-register-gazette,19
+ward,1314,Magenche,045,263,17072,iebc-2022-register-gazette,19
+ward,1315,Masige West,045,264,12614,iebc-2022-register-gazette,19
+ward,1316,Masige East,045,264,11667,iebc-2022-register-gazette,19
+ward,1317,Basi Central,045,264,13122,iebc-2022-register-gazette,19
+ward,1318,Nyacheki,045,264,16988,iebc-2022-register-gazette,19
+ward,1319,Basi Bogetaorio,045,264,16319,iebc-2022-register-gazette,19
+ward,1320,Bobasi Chache,045,264,12997,iebc-2022-register-gazette,19
+ward,1321,Sameta/Mokwerero,045,264,11884,iebc-2022-register-gazette,19
+ward,1322,Bobasi Boitangare,045,264,10469,iebc-2022-register-gazette,19
+ward,1323,Majoge Basi,045,265,13016,iebc-2022-register-gazette,19
+ward,1324,Boochi/Tendere,045,265,17987,iebc-2022-register-gazette,19
+ward,1325,Bosoti/Sengera,045,265,18298,iebc-2022-register-gazette,19
+ward,1326,Ichuni,045,266,15662,iebc-2022-register-gazette,19
+ward,1327,Nyamasibi,045,266,11782,iebc-2022-register-gazette,19
+ward,1328,Masimba,045,266,14188,iebc-2022-register-gazette,19
+ward,1329,Gesusu,045,266,14569,iebc-2022-register-gazette,19
+ward,1330,Kiamokama,045,266,12392,iebc-2022-register-gazette,19
+ward,1331,Bobaracho,045,267,19235,iebc-2022-register-gazette,19
+ward,1332,Kisii Central,045,267,24550,iebc-2022-register-gazette,19
+ward,1333,Keumbu,045,267,10022,iebc-2022-register-gazette,19
+ward,1334,Kiogoro,045,267,10510,iebc-2022-register-gazette,19
+ward,1335,Birongo,045,267,11320,iebc-2022-register-gazette,20
+ward,1336,Ibeno,045,267,12916,iebc-2022-register-gazette,20
+ward,1337,Monyerero,045,268,15350,iebc-2022-register-gazette,20
+ward,1338,Sensi,045,268,15165,iebc-2022-register-gazette,20
+ward,1339,Marani,045,268,15466,iebc-2022-register-gazette,20
+ward,1340,Kegogi,045,268,10989,iebc-2022-register-gazette,20
+ward,1341,Bogusero,045,269,12271,iebc-2022-register-gazette,20
+ward,1342,Bogeka,045,269,7774,iebc-2022-register-gazette,20
+ward,1343,Nyakoe,045,269,12178,iebc-2022-register-gazette,20
+ward,1344,Kitutu Central,045,269,24345,iebc-2022-register-gazette,20
+ward,1345,Nyatieko,045,269,10340,iebc-2022-register-gazette,20
+ward,1346,Rigoma,046,270,19808,iebc-2022-register-gazette,20
+ward,1347,Gachuba,046,270,16245,iebc-2022-register-gazette,20
+ward,1348,Kemera,046,270,18264,iebc-2022-register-gazette,20
+ward,1349,Magombo,046,270,13683,iebc-2022-register-gazette,20
+ward,1350,Manga,046,270,19212,iebc-2022-register-gazette,20
+ward,1351,Gesima,046,270,19057,iebc-2022-register-gazette,20
+ward,1352,Nyamaiya,046,271,16431,iebc-2022-register-gazette,20
+ward,1353,Bogichora,046,271,21267,iebc-2022-register-gazette,20
+ward,1354,Bosamaro,046,271,20028,iebc-2022-register-gazette,20
+ward,1355,Bonyamatuta,046,271,15455,iebc-2022-register-gazette,20
+ward,1356,Township,046,271,15018,iebc-2022-register-gazette,20
+ward,1357,Itibo,046,272,13950,iebc-2022-register-gazette,20
+ward,1358,Bomwagamo,046,272,10152,iebc-2022-register-gazette,20
+ward,1359,Bokeira,046,272,13595,iebc-2022-register-gazette,20
+ward,1360,Magwagwa,046,272,12780,iebc-2022-register-gazette,20
+ward,1361,Ekerenyo,046,272,14273,iebc-2022-register-gazette,20
+ward,1362,Mekenene,046,273,10730,iebc-2022-register-gazette,20
+ward,1363,Kiabonyoru,046,273,22625,iebc-2022-register-gazette,20
+ward,1364,Nyansiongo,046,273,16050,iebc-2022-register-gazette,20
+ward,1365,Esise,046,273,14660,iebc-2022-register-gazette,20
+ward,1366,Kitisuru,047,274,29237,iebc-2022-register-gazette,20
+ward,1367,Parklands/Highridge,047,274,37144,iebc-2022-register-gazette,20
+ward,1368,Karura,047,274,29548,iebc-2022-register-gazette,20
+ward,1369,Kangemi,047,274,32551,iebc-2022-register-gazette,20
+ward,1370,Mountain View,047,274,32259,iebc-2022-register-gazette,20
+ward,1371,Kilimani,047,275,38927,iebc-2022-register-gazette,20
+ward,1372,Kawangware,047,275,28468,iebc-2022-register-gazette,20
+ward,1373,Gatina,047,275,34831,iebc-2022-register-gazette,20
+ward,1374,Kileleshwa,047,275,26343,iebc-2022-register-gazette,20
+ward,1375,Kabiro,047,275,29090,iebc-2022-register-gazette,20
+ward,1376,Mutu-Ini,047,276,13484,iebc-2022-register-gazette,20
+ward,1377,Ngando,047,276,24892,iebc-2022-register-gazette,20
+ward,1378,Riruta,047,276,37766,iebc-2022-register-gazette,20
+ward,1379,Uthiru/Ruthimitu,047,276,19657,iebc-2022-register-gazette,20
+ward,1380,Waithaka,047,276,19131,iebc-2022-register-gazette,20
+ward,1381,Karen,047,277,34450,iebc-2022-register-gazette,20
+ward,1382,Nairobi West,047,277,18386,iebc-2022-register-gazette,20
+ward,1383,Mugumu-Ini,047,277,37864,iebc-2022-register-gazette,20
+ward,1384,South C,047,277,33149,iebc-2022-register-gazette,20
+ward,1385,Nyayo Highrise,047,277,21800,iebc-2022-register-gazette,20
+ward,1386,Laini Saba,047,278,19378,iebc-2022-register-gazette,20
+ward,1387,Lindi,047,278,19082,iebc-2022-register-gazette,20
+ward,1388,Makina,047,278,28408,iebc-2022-register-gazette,20
+ward,1389,Woodley/Kenyatta Golf Course,047,278,28972,iebc-2022-register-gazette,20
+ward,1390,Sarangombe,047,278,32442,iebc-2022-register-gazette,20
+ward,1391,Githurai,047,279,35899,iebc-2022-register-gazette,20
+ward,1392,Kahawa West,047,279,38586,iebc-2022-register-gazette,20
+ward,1393,Zimmerman,047,279,30701,iebc-2022-register-gazette,20
+ward,1394,Roysambu,047,279,31158,iebc-2022-register-gazette,20
+ward,1395,Kahawa,047,279,17428,iebc-2022-register-gazette,20
+ward,1396,Clay City,047,280,34387,iebc-2022-register-gazette,20
+ward,1397,Mwiki,047,280,27837,iebc-2022-register-gazette,20
+ward,1398,Kasarani,047,280,27525,iebc-2022-register-gazette,20
+ward,1399,Njiru,047,280,28140,iebc-2022-register-gazette,20
+ward,1400,Ruai,047,280,37361,iebc-2022-register-gazette,20
+ward,1401,Baba Dogo,047,281,29419,iebc-2022-register-gazette,20
+ward,1402,Utalii,047,281,27599,iebc-2022-register-gazette,20
+ward,1403,Mathare North,047,281,29334,iebc-2022-register-gazette,20
+ward,1404,Lucky Summer,047,281,20690,iebc-2022-register-gazette,20
+ward,1405,Korogocho,047,281,17440,iebc-2022-register-gazette,20
+ward,1406,Imara Daima,047,282,38096,iebc-2022-register-gazette,20
+ward,1407,Kwa Njenga,047,282,28554,iebc-2022-register-gazette,20
+ward,1408,Kwa Reuben,047,282,33591,iebc-2022-register-gazette,21
+ward,1409,Pipeline,047,282,37900,iebc-2022-register-gazette,21
+ward,1410,Kware,047,282,29812,iebc-2022-register-gazette,21
+ward,1411,Kariobangi North,047,283,24500,iebc-2022-register-gazette,21
+ward,1412,Dandora Area I,047,283,20543,iebc-2022-register-gazette,21
+ward,1413,Dandora Area Ii,047,283,19761,iebc-2022-register-gazette,21
+ward,1414,Dandora Area Iii,047,283,21247,iebc-2022-register-gazette,21
+ward,1415,Dandora Area Iv,047,283,27293,iebc-2022-register-gazette,21
+ward,1416,Kayole North,047,284,25563,iebc-2022-register-gazette,21
+ward,1417,Kayole Central,047,284,26855,iebc-2022-register-gazette,21
+ward,1418,Kayole South,047,284,41154,iebc-2022-register-gazette,21
+ward,1419,Komarock,047,284,33127,iebc-2022-register-gazette,21
+ward,1420,Matopeni/Spring Valley,047,284,19193,iebc-2022-register-gazette,21
+ward,1421,Upper Savannah,047,285,28928,iebc-2022-register-gazette,21
+ward,1422,Lower Savannah,047,285,30104,iebc-2022-register-gazette,21
+ward,1423,Embakasi,047,285,46291,iebc-2022-register-gazette,21
+ward,1424,Utawala,047,285,25707,iebc-2022-register-gazette,21
+ward,1425,Mihango,047,285,23569,iebc-2022-register-gazette,21
+ward,1426,Umoja I,047,286,40554,iebc-2022-register-gazette,21
+ward,1427,Umoja Ii,047,286,39562,iebc-2022-register-gazette,21
+ward,1428,Mowlem,047,286,23423,iebc-2022-register-gazette,21
+ward,1429,Kariobangi South,047,286,38339,iebc-2022-register-gazette,21
+ward,1430,Maringo/Hamza,047,287,39821,iebc-2022-register-gazette,21
+ward,1431,Viwandani,047,287,24650,iebc-2022-register-gazette,21
+ward,1432,Harambee,047,287,36498,iebc-2022-register-gazette,21
+ward,1433,Makongeni,047,287,28658,iebc-2022-register-gazette,21
+ward,1434,Pumwani,047,288,39130,iebc-2022-register-gazette,21
+ward,1435,Eastleigh North,047,288,27523,iebc-2022-register-gazette,21
+ward,1436,Eastleigh South,047,288,28019,iebc-2022-register-gazette,21
+ward,1437,Airbase,047,288,16352,iebc-2022-register-gazette,21
+ward,1438,California,047,288,17492,iebc-2022-register-gazette,21
+ward,1439,Nairobi Central,047,289,52186,iebc-2022-register-gazette,21
+ward,1440,Ngara,047,289,27816,iebc-2022-register-gazette,21
+ward,1441,Pangani,047,289,18494,iebc-2022-register-gazette,21
+ward,1442,Ziwani/Kariokor,047,289,16790,iebc-2022-register-gazette,21
+ward,1443,Landimawe,047,289,20436,iebc-2022-register-gazette,21
+ward,1444,Nairobi South,047,289,33853,iebc-2022-register-gazette,21
+ward,1445,Hospital,047,290,12512,iebc-2022-register-gazette,21
+ward,1446,Mabatini,047,290,20976,iebc-2022-register-gazette,21
+ward,1447,Huruma,047,290,23018,iebc-2022-register-gazette,21
+ward,1448,Ngei,047,290,24699,iebc-2022-register-gazette,21
+ward,1449,Mlango Kubwa,047,290,22765,iebc-2022-register-gazette,21
+ward,1450,Kiamaiko,047,290,19193,iebc-2022-register-gazette,21
+prison_polling_station,049292145100101,Shimo La Tewa Main,,,375,iebc-2022-register-gazette,26
+prison_polling_station,049292145100201,Shimo La Tewa Women,,,10,iebc-2022-register-gazette,26
+prison_polling_station,049292145100301,Shimo La Tewa Medium,,,30,iebc-2022-register-gazette,26
+prison_polling_station,049292145100501,Kingorani Prison (B),,,34,iebc-2022-register-gazette,26
+prison_polling_station,049292145100601,Kwale Main Prison (B),,,59,iebc-2022-register-gazette,26
+prison_polling_station,049292145100701,Kwale Women,,,4,iebc-2022-register-gazette,26
+prison_polling_station,049292145100801,Kilifi Prison,,,48,iebc-2022-register-gazette,26
+prison_polling_station,049292145100901,Kaloleni,,,25,iebc-2022-register-gazette,26
+prison_polling_station,049292145101001,Malindi Prison (B),,,154,iebc-2022-register-gazette,26
+prison_polling_station,049292145101101,Malindi Women,,,13,iebc-2022-register-gazette,26
+prison_polling_station,049292145101201,Hola Prison,,,14,iebc-2022-register-gazette,26
+prison_polling_station,049292145101301,Hindi Prison,,,15,iebc-2022-register-gazette,26
+prison_polling_station,049292145101401,Taveta Prison,,,31,iebc-2022-register-gazette,26
+prison_polling_station,049292145101501,Wundanyi,,,39,iebc-2022-register-gazette,26
+prison_polling_station,049292145101601,Voi Remand Prison,,,40,iebc-2022-register-gazette,26
+prison_polling_station,049292145101701,Manyani,,,189,iebc-2022-register-gazette,26
+prison_polling_station,049292145101801,Garissa Main,,,40,iebc-2022-register-gazette,26
+prison_polling_station,049292145102001,Wajir,,,9,iebc-2022-register-gazette,26
+prison_polling_station,049292145102101,Mandera,,,4,iebc-2022-register-gazette,26
+prison_polling_station,049292145102201,Moyale Prison,,,6,iebc-2022-register-gazette,26
+prison_polling_station,049292145102301,Marsabit Prison,,,26,iebc-2022-register-gazette,26
+prison_polling_station,049292145102401,Isiolo Prison,,,31,iebc-2022-register-gazette,26
+prison_polling_station,049292145102501,Kangeta Prison,,,37,iebc-2022-register-gazette,26
+prison_polling_station,049292145102601,Meru Main,,,360,iebc-2022-register-gazette,26
+prison_polling_station,049292145102701,Meru Women,,,22,iebc-2022-register-gazette,26
+prison_polling_station,049292145102801,Uruku Prison,,,15,iebc-2022-register-gazette,26
+prison_polling_station,049292145103001,Chuka,,,34,iebc-2022-register-gazette,26
+prison_polling_station,049292145103201,Embu Main,,,349,iebc-2022-register-gazette,26
+prison_polling_station,049292145103301,Embu Women,,,33,iebc-2022-register-gazette,26
+prison_polling_station,049292145103401,Mwingi Prison,,,52,iebc-2022-register-gazette,26
+prison_polling_station,049292145103501,Kitui Women,,,1,iebc-2022-register-gazette,26
+prison_polling_station,049292145103601,Kitui Prison (B),,,22,iebc-2022-register-gazette,26
+prison_polling_station,049292145103801,Yatta Prison (B),,,49,iebc-2022-register-gazette,26
+prison_polling_station,049292145103901,Machakos Main,,,67,iebc-2022-register-gazette,26
+prison_polling_station,049292145104001,Machakos Women,,,10,iebc-2022-register-gazette,26
+prison_polling_station,049292145104101,Makueni Prison (B),,,115,iebc-2022-register-gazette,26
+prison_polling_station,049292145104201,Nyandarua Prison,,,52,iebc-2022-register-gazette,26
+prison_polling_station,049292145104301,Nyeri Main,,,276,iebc-2022-register-gazette,26
+prison_polling_station,049292145104401,Nyeri Women,,,17,iebc-2022-register-gazette,26
+prison_polling_station,049292145104501,Nyeri Medium,,,75,iebc-2022-register-gazette,26
+prison_polling_station,049292145104601,Mwea Prison,,,74,iebc-2022-register-gazette,26
+prison_polling_station,049292145104701,Kerugoya Prison,,,62,iebc-2022-register-gazette,26
+prison_polling_station,049292145104801,Muranga Priosn,,,71,iebc-2022-register-gazette,27
+prison_polling_station,049292145104901,Muranga Women,,,5,iebc-2022-register-gazette,27
+prison_polling_station,049292145105001,Muranjau Prison,,,22,iebc-2022-register-gazette,27
+prison_polling_station,049292145105101,Thika Main Prison,,,14,iebc-2022-register-gazette,27
+prison_polling_station,049292145105201,Thika Women Prison,,,5,iebc-2022-register-gazette,27
+prison_polling_station,049292145105301,Ruiru Prison,,,51,iebc-2022-register-gazette,27
+prison_polling_station,049292145105401,Kiambu Prison,,,90,iebc-2022-register-gazette,27
+prison_polling_station,049292145105601,Kapenguria,,,16,iebc-2022-register-gazette,27
+prison_polling_station,049292145105701,Maralal,,,38,iebc-2022-register-gazette,27
+prison_polling_station,049292145105801,Kitale Medium,,,21,iebc-2022-register-gazette,27
+prison_polling_station,049292145105901,Kitale Annex,,,36,iebc-2022-register-gazette,27
+prison_polling_station,049292145106001,Kitale Women,,,16,iebc-2022-register-gazette,27
+prison_polling_station,049292145106101,Kitale Main Prison (B),,,176,iebc-2022-register-gazette,27
+prison_polling_station,049292145106201,Eldoret Women,,,5,iebc-2022-register-gazette,27
+prison_polling_station,049292145106301,Eldoret Main,,,124,iebc-2022-register-gazette,27
+prison_polling_station,049292145106401,Ngeria Farm,,,50,iebc-2022-register-gazette,27
+prison_polling_station,049292145106501,Tambach Prison,,,20,iebc-2022-register-gazette,27
+prison_polling_station,049292145106601,Kapsabet Prison,,,105,iebc-2022-register-gazette,27
+prison_polling_station,049292145106701,Kabarnet Prison,,,29,iebc-2022-register-gazette,27
+prison_polling_station,049292145106801,Eldama Ravine Prison,,,25,iebc-2022-register-gazette,27
+prison_polling_station,049292145106901,Rumuruti,,,36,iebc-2022-register-gazette,27
+prison_polling_station,049292145107001,T/Fall Prison,,,76,iebc-2022-register-gazette,27
+prison_polling_station,049292145107101,T/Fall Women,,,9,iebc-2022-register-gazette,27
+prison_polling_station,049292145107201,Nanyuki Prison,,,140,iebc-2022-register-gazette,27
+prison_polling_station,049292145107301,Naivasha Main,,,390,iebc-2022-register-gazette,27
+prison_polling_station,049292145107401,Naivasha Medium,,,75,iebc-2022-register-gazette,27
+prison_polling_station,049292145107501,Naivasha Women,,,13,iebc-2022-register-gazette,27
+prison_polling_station,049292145107601,Nakuru Main,,,171,iebc-2022-register-gazette,27
+prison_polling_station,049292145107701,Nakuru Women,,,10,iebc-2022-register-gazette,27
+prison_polling_station,049292145107801,Narok Prison,,,56,iebc-2022-register-gazette,27
+prison_polling_station,049292145107901,Kajiado Prison,,,43,iebc-2022-register-gazette,27
+prison_polling_station,049292145108001,Athir River Prison,,,70,iebc-2022-register-gazette,27
+prison_polling_station,049292145108201,Kericho Main,,,46,iebc-2022-register-gazette,27
+prison_polling_station,049292145108401,Kericho Annex,,,13,iebc-2022-register-gazette,27
+prison_polling_station,049292145108501,Sotik Prison,,,17,iebc-2022-register-gazette,27
+prison_polling_station,049292145108601,Bomet Prison,,,21,iebc-2022-register-gazette,27
+prison_polling_station,049292145108701,Kakamega Main,,,135,iebc-2022-register-gazette,27
+prison_polling_station,049292145108801,Kakamega Women,,,8,iebc-2022-register-gazette,27
+prison_polling_station,049292145108901,Shikusa Farm,,,15,iebc-2022-register-gazette,27
+prison_polling_station,049292145109101,Vihiga Prison,,,20,iebc-2022-register-gazette,27
+prison_polling_station,049292145109201,Bungoma Prison (B),,,14,iebc-2022-register-gazette,27
+prison_polling_station,049292145109301,Busia Women Wing,,,1,iebc-2022-register-gazette,27
+prison_polling_station,049292145109401,Busia Prison,,,61,iebc-2022-register-gazette,27
+prison_polling_station,049292145109501,Siaya Prison (B),,,7,iebc-2022-register-gazette,27
+prison_polling_station,049292145109601,Kisumu Main,,,494,iebc-2022-register-gazette,27
+prison_polling_station,049292145109701,Kisumu Women,,,22,iebc-2022-register-gazette,27
+prison_polling_station,049292145109801,Kisumu Medium,,,132,iebc-2022-register-gazette,27
+prison_polling_station,049292145109901,Kibos Main Prison (B),,,79,iebc-2022-register-gazette,27
+prison_polling_station,049292145110001,Kibos Medium Prison (B),,,15,iebc-2022-register-gazette,27
+prison_polling_station,049292145110201,Homa Bay Prison,,,40,iebc-2022-register-gazette,27
+prison_polling_station,049292145110301,Migori Women,,,6,iebc-2022-register-gazette,27
+prison_polling_station,049292145110401,Migori Prison (B),,,24,iebc-2022-register-gazette,27
+prison_polling_station,049292145110501,Kehancha Prison/Kendege,,,4,iebc-2022-register-gazette,27
+prison_polling_station,049292145110601,Kisii Main,,,92,iebc-2022-register-gazette,27
+prison_polling_station,049292145110701,Kisii Women,,,9,iebc-2022-register-gazette,27
+prison_polling_station,049292145110901,Nairobi West,,,91,iebc-2022-register-gazette,27
+prison_polling_station,049292145111001,Langata Women Prison,,,130,iebc-2022-register-gazette,27
+prison_polling_station,049292145111201,Kamiti Medium Prison,,,215,iebc-2022-register-gazette,27
+prison_polling_station,049292145111301,Kamiti Main Prison,,,362,iebc-2022-register-gazette,27
+prison_polling_station,049292145111302,Kamiti Main Prison,,,362,iebc-2022-register-gazette,27
+prison_polling_station,049292145111601,Nairobi Remand/Allocation,,,81,iebc-2022-register-gazette,27
+prison_polling_station,049292145111801,Kilgoris Prison,,,12,iebc-2022-register-gazette,27
+prison_polling_station,049292145111901,Loitokitok Gk Prison,,,3,iebc-2022-register-gazette,27
+prison_polling_station,049292145112101,Lodwar Gk Prison,,,26,iebc-2022-register-gazette,27
+diaspora_polling_station,048291500000101,Tanzania,,,496,iebc-2022-register-gazette,27
+diaspora_polling_station,048291500000102,Tanzania,,,496,iebc-2022-register-gazette,27
+diaspora_polling_station,048291500000201,Tanzania,,,410,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500100301,Uganda,,,471,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500100302,Uganda,,,470,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500100303,Uganda,,,470,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500200401,Rwanda,,,545,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500200402,Rwanda,,,545,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500300501,Burundi,,,201,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500400601,South Africa,,,479,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500400602,South Africa,,,479,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500500701,South Sudan,,,489,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500500702,South Sudan,,,488,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500600801,Germany,,,314,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500700901,United Kingdom,,,399,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500700902,United Kingdom,,,399,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500801001,Qatar,,,479,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500801002,Qatar,,,479,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500801003,Qatar,,,479,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500901101,United Arab Emirates,,,103,iebc-2022-register-gazette,28
+diaspora_polling_station,048291500901201,United Arab Emirates,,,642,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501001301,Canada,,,112,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501001401,Canada,,,167,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501001501,Canada,,,87,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501101601,United States of America,,,314,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501101701,United States of America,,,298,iebc-2022-register-gazette,28
+diaspora_polling_station,048291501101801,United States of America,,,132,iebc-2022-register-gazette,28

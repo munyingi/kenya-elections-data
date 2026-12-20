@@ -1,0 +1,62 @@
+election_id,candidate,party,votes,share_pct,valid,rejected,votes_cast,registered,basis,source_id,source_page,note
+2022-08-09-general,William Samoei Ruto,UDA,7176141,50.49,14213137,113614,14326751,22120458,printed national total,iebc-2022-form34c,national total line,
+2022-08-09-general,Raila Odinga,AZIMIO,6942930,48.85,14213137,113614,14326751,22120458,printed national total,iebc-2022-form34c,national total line,
+2022-08-09-general,George Luchiri Wajackoyah,RPK,61969,0.44,14213137,113614,14326751,22120458,printed national total,iebc-2022-form34c,national total line,
+2022-08-09-general,David Mwaure Waihiga,AGANO,31987,0.23,14213137,113614,14326751,22120458,printed national total,iebc-2022-form34c,national total line,
+2017-10-26-fresh-presidential,Uhuru Kenyatta,JP,7483895,98.26,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Raila Odinga,ODM,73228,0.96,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,John Ekuru Longoggy Aukot,THIRDWAY,21333,0.28,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Mohamed Abduba Dida,ARK,14107,0.19,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Japheth Kavinga Kaluyu,IND,8261,0.11,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Michael Wainaina Mwaura,IND,6007,0.08,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Joseph William Nthiga Nyagah,IND,5554,0.07,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-10-26-fresh-presidential,Shakhalaga Khwa Jirongo,UDP,3832,0.05,7616217,,,,printed national total,iebc-2017-data-report,Table 3 (PDF p. 6),
+2017-08-08-general,Uhuru Kenyatta,JP,8203290,54.27,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Raila Odinga,ODM,6762224,44.74,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Joseph William Nthiga Nyagah,IND,42259,0.28,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Mohamed Abduba Dida,ARK,38093,0.25,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,John Ekuru Longoggy Aukot,THIRDWAY,27311,0.18,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Japheth Kavinga Kaluyu,IND,16482,0.11,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Michael Wainaina Mwaura,IND,13257,0.09,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2017-08-08-general,Shakhalaga Khwa Jirongo,UDP,11705,0.08,15114622,81685,15196307,19611423,printed national total,iebc-2017-form34c-august,national total line,Nullified by the Supreme Court on 1 September 2017.
+2013-03-04-general,Uhuru Kenyatta,TNA,6173433,50.51,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Raila Odinga,,5340546,43.7,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Musalia Mudavadi,,483981,3.96,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Peter Kenneth,,72786,0.6,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Mohamed Abduba Dida,,52848,0.43,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Martha Wangari Karua,,43881,0.36,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,James Legilisho Kiyiapi,,40998,0.34,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2013-03-04-general,Paul Kibugi Muite,,12580,0.1,12221053,108975,12330028,14352545,"printed national total, including the diaspora",iebc-2013-election-data,section 6 (printed p. 86),IEBC's declared percentages (Kenyatta 50.07%) are of all votes cast including rejected ballots; share_pct here is of valid votes.
+2007-12-27-general,Mwai Kibaki,PNU,4584721,46.42,9877028,,,14296180,"declared, as quoted by IREC",irec-2008-report,overview table (PDF p. 324),Disputed. IREC found true results could not be established.
+2007-12-27-general,Raila Amolo Odinga,ODM,,44.07,9877028,,,14296180,"declared, as quoted by IREC",irec-2008-report,overview table (PDF p. 324),Disputed. IREC found true results could not be established.
+2007-12-27-general,Stephen Kalonzo Musyoka,ODM-K,,8.91,9877028,,,14296180,"declared, as quoted by IREC",irec-2008-report,overview table (PDF p. 324),Disputed. IREC found true results could not be established.
+2007-12-27-general,Mwai Kibaki,PNU,4431654,45.86,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Raila Amolo Odinga,ODM,4295776,44.45,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Stephen Kalonzo Musyoka,ODM-K,878549,9.09,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Joseph Karani Ngacha,KPTP,20376,0.21,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Pius Muiru Mwangi,KPP,9466,0.1,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Nazlin Omar Fazaldin Rajput,WCPK,8578,0.09,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Kenneth Stanley Njindo Matiba,SSA,7854,0.08,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,David Waweru Ng'ethe,CCU,5899,0.06,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2007-12-27-general,Nixon Jeremiah Kukubo,RPK,5820,0.06,9663972,,,,sum of the ECK constituency sheets (205 of 210),eck-2007-presidential-results,every constituency page,"Five constituencies have no figures in the ECK file, so this falls short of the declared total."
+2002-12-27-general,Mwai Kibaki,NARC,3647658,62.21,5863472,113905,5977377,10451150,printed national total,eck-2002-report,Appendix 5,
+2002-12-27-general,Uhuru Kenyatta,KANU,1836055,31.31,5863472,113905,5977377,10451150,printed national total,eck-2002-report,Appendix 5,
+2002-12-27-general,Simeon Nyachae,FORD-P,345161,5.89,5863472,113905,5977377,10451150,printed national total,eck-2002-report,Appendix 5,
+2002-12-27-general,James Orengo,SDP,24568,0.42,5863472,113905,5977377,10451150,printed national total,eck-2002-report,Appendix 5,
+2002-12-27-general,David Waweru Ng'ethe,CCU,10030,0.17,5863472,113905,5977377,10451150,printed national total,eck-2002-report,Appendix 5,
+1997-12-29-general,Daniel arap Moi,KANU,2500320,40.45,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Mwai Kibaki,DP,1905640,30.83,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Raila Odinga,NDP,667825,10.8,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Michael Christopher Wamalwa,FORD-K,505713,8.18,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Charity Ngilu,SDP,487538,7.89,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Martin Shikuku,FORD-A,36392,0.59,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Katama Mkangi,KNC,23529,0.38,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,George Moseti Anyona,KSC,16403,0.27,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Kimani wa Nyoike,FORD-P,8608,0.14,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Koigi wa Wamwere,KENDA,7662,0.12,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Munyua Waiyaki,UPPK,6104,0.1,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Godfrey Kaibiria M'Mwereria,GAP,4602,0.07,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Wangari Muta Maathai,LPK,4149,0.07,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,Stephen Omondi Oludhe,EIP,3673,0.06,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1997-12-29-general,David Waweru Ng'ethe,UMMA,3543,0.06,6181701,101291,6282992,8967569,sum of the 210 constituency rows,eck-1997-report,Appendices 3 and 6,
+1992-12-29-general,Daniel arap Moi,,,,,,,,winner as declared in the Kenya Gazette,gazette-1993-01-04-president,Kenya Gazette Special Issue of 4 January 1993,No official vote figures for 1992 are held in this repository.

@@ -1,0 +1,37 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Rebuild gold from bronze
+        run: python pipeline/build.py
+
+      - name: Gold must reproduce exactly
+        run: |
+          git diff --stat --exit-code -- data/gold/*.csv data/gold/manifest.json docs/DATA_DICTIONARY.md \
+            || (echo "The committed gold tables do not match a fresh build from data/bronze. Run 'make gold' and commit." && exit 1)
+
+      - name: Reconciliation checks
+        run: python pipeline/validate.py
+
+      - name: Tests
+        run: python -m pytest -q tests
+
+      - name: Check report must be current
+        run: git diff --exit-code -- data/CHECKS.md || (echo "Run 'make check' and commit data/CHECKS.md." && exit 1)

@@ -1,0 +1,1774 @@
+{
+ "election": {
+  "year": 2013,
+  "type": "general",
+  "round": 1
+ },
+ "seat": "Governor",
+ "status": "final",
+ "registered_not_published": true,
+ "source_document": {
+  "id": "iebc-2013-election-data",
+  "title": "4th March 2013 General Election, Election Data",
+  "source_org": "IEBC",
+  "doc_type": "Official results compendium",
+  "page_reference": "Section for Governor",
+  "url": "https://iebc.or.ke/uploads/resources/1cmYt8QRvP.pdf",
+  "checksum": "sha256:73c4f6ae9ebe917fed4e3bed67221a10328383ba79ced3ea5f172c1dc1716a98",
+  "extraction_method": "pdfplumber column bands, pipeline/extract/iebc_2013_county_seats.py",
+  "known_limitation": "This table publishes votes only, no registered-voter or rejected-ballot column exists in the source, so turnout for this race is unknown and is not derived from the presidential register."
+ },
+ "contests": [
+  {
+   "unit_code": 1,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "FOR GOVERNOR. MARCH 4TH CANDIDATES NAMES ABDALLA HEMED MWARUWA",
+     "party": "2013 GENERAL ELECTION POLITICAL PARTY THE NATIONAL ALLIANCE",
+     "party_full": "2013 GENERAL ELECTION POLITICAL PARTY THE NATIONAL ALLIANCE",
+     "votes": 17335
+    },
+    {
+     "person": "ANDERSON CHIBULE WATSUMA",
+     "party": "KADU-ASILI",
+     "party_full": "KADU-ASILI",
+     "votes": 2258
+    },
+    {
+     "person": "HASSAN ALI JOHO",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 132583
+    },
+    {
+     "person": "IBRAHIM KHAMIS ATHMAN",
+     "party": "REPUBLICAN CONGRESS PARTY",
+     "party_full": "REPUBLICAN CONGRESS PARTY",
+     "votes": 10124
+    },
+    {
+     "person": "LAWRENCE KAMAU MACHARIA.",
+     "party": "PARTY OF DEMOCRATIC UNITY",
+     "party_full": "PARTY OF DEMOCRATIC UNITY",
+     "votes": 1064
+    },
+    {
+     "person": "MUTUKU ISAAC MALILA",
+     "party": "NEW DEMOCRATS",
+     "party_full": "NEW DEMOCRATS",
+     "votes": 1368
+    },
+    {
+     "person": "SULEIMAN SAID SALEH SHAHBAL",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 94905
+    },
+    {
+     "person": "TENDAI LEWA MTANA",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 9045
+    }
+   ]
+  },
+  {
+   "unit_code": 2,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "JAMES DANIEL GEREZA DENA",
+     "party": "KENYA AFRICAN DEMOCRATIC UNION ASILI",
+     "party_full": "KENYA AFRICAN DEMOCRATIC UNION ASILI",
+     "votes": 7403
+    },
+    {
+     "person": "KASSIM RIGGA MAMBO",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 7199
+    },
+    {
+     "person": "SALIM MVURYA NGALA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 63078
+    },
+    {
+     "person": "SIMEON MWERO MKALLA",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 22262
+    },
+    {
+     "person": "MICHAEL CHIDZAO NYANJE",
+     "party": "TIP",
+     "party_full": "THE INDEPENDENT PARTY",
+     "votes": 2929
+    },
+    {
+     "person": "MWARAPAYO ABDALLA MOHAMED WA- MWACHAI",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 20338
+    }
+   ]
+  },
+  {
+   "unit_code": 3,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "AMASON JEFFA KINGI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 94868
+    },
+    {
+     "person": "ANTHONY KINGI KAZUNGU",
+     "party": "REPUBLICAN CONGRESS PARTY",
+     "party_full": "REPUBLICAN CONGRESS PARTY",
+     "votes": 8063
+    },
+    {
+     "person": "FRANCIS BAYA",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 38391
+    },
+    {
+     "person": "GABRIEL KATANA GONA",
+     "party": "KENYA AFRICAN DEMOCRATIC UNION ASILI",
+     "party_full": "KENYA AFRICAN DEMOCRATIC UNION ASILI",
+     "votes": 37346
+    },
+    {
+     "person": "GEOFFREY CHARO KAHINDI",
+     "party": "SHIRIKISHO PARTY OF KENYA",
+     "party_full": "SHIRIKISHO PARTY OF KENYA",
+     "votes": 5082
+    },
+    {
+     "person": "JOHN MWAPAHE LENGA",
+     "party": "CCU",
+     "party_full": "CHAMA CHA UZALENDO",
+     "votes": 7700
+    },
+    {
+     "person": "JOHN SAFARI MUMBA",
+     "party": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "party_full": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "votes": 6669
+    },
+    {
+     "person": "LENNO MWAMBURA MBAGA",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 3803
+    },
+    {
+     "person": "MICHAEL JEFWA TINGA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 12439
+    }
+   ]
+  },
+  {
+   "unit_code": 4,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ADAM BARISA DHIDHA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 8352
+    },
+    {
+     "person": "DANSON BUYA MUNGATANA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 14076
+    },
+    {
+     "person": "MANDARA BARISSA BADIRIBO",
+     "party": "NARK K",
+     "party_full": "NARK K",
+     "votes": 6990
+    },
+    {
+     "person": "MOLU GALGALO SHAMBARO",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 9450
+    },
+    {
+     "person": "TUNEA HUSSEIN DHADHO",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 23739
+    }
+   ]
+  },
+  {
+   "unit_code": 5,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ABDALLA TIMAMI ISSA",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 19744
+    },
+    {
+     "person": "SWALEH SWALEH SALIM",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 4232
+    },
+    {
+     "person": "TWAHA FAHIM YASIN",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 17785
+    },
+    {
+     "person": "WAIHIGA DAVID MWAURE",
+     "party": "AGANO PARTY",
+     "party_full": "AGANO PARTY",
+     "votes": 1525
+    }
+   ]
+  },
+  {
+   "unit_code": 6,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ELIJAH MWAMIDI MWANDOE",
+     "party": "SDP",
+     "party_full": "SOCIAL DEMOCRATIC PARTY",
+     "votes": 5234
+    },
+    {
+     "person": "JACINTA WANJALA MWATELA",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 32890
+    },
+    {
+     "person": "JOHN MTUTA MRUTTU",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 34290
+    },
+    {
+     "person": "MWANYENGELA NGALI",
+     "party": "NARC-K",
+     "party_full": "NARC-KENYA",
+     "votes": 6784
+    },
+    {
+     "person": "SOPHY WALI KIBAI",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 3551
+    },
+    {
+     "person": "WISDOM MWAMBURI",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 7714
+    }
+   ]
+  },
+  {
+   "unit_code": 7,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "NATHIF JAMA ADAN",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 37910
+    },
+    {
+     "person": "ALI BUNOW KORANE",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 35098
+    },
+    {
+     "person": "MOHAMED MOWLID SHURIE",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 8486
+    },
+    {
+     "person": "HARUN MOHAMED YUSSUF",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 9642
+    }
+   ]
+  },
+  {
+   "unit_code": 8,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "MOHAMED ABDI MAHAMUD",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 35269
+    },
+    {
+     "person": "AHMED ABDULLAHI MOHAMAD",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 40622
+    },
+    {
+     "person": "MOHAMED ALI MURSAL",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 22919
+    },
+    {
+     "person": "MAALIM MAHAMED OMAR",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 589
+    }
+   ]
+  },
+  {
+   "unit_code": 9,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ADAN ABDULLA ABDIKADIR",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 29035
+    },
+    {
+     "person": "ABDI NOOR AHMED",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 970
+    },
+    {
+     "person": "IBRAHIM ROBA ALI",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 74149
+    }
+   ]
+  },
+  {
+   "unit_code": 10,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ABDALLA CHACHU TADICHA",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 6204
+    },
+    {
+     "person": "MOHAMUD MOHAMED ALI",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 34829
+    },
+    {
+     "person": "UKUR YATANI KANACHO",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 48491
+    }
+   ]
+  },
+  {
+   "unit_code": 11,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ABDUL BAHARI ALI",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 15489
+    },
+    {
+     "person": "DOMIZIANO LAIKURU MAINGI",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 12642
+    },
+    {
+     "person": "GODANA DOYO ADHI",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 18660
+    },
+    {
+     "person": "YUSUF WAKO DOGO",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 776
+    }
+   ]
+  },
+  {
+   "unit_code": 12,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "HEZEKIAH GICHUNGE",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 34340
+    },
+    {
+     "person": "JUSTO MATI MAORE",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 9500
+    },
+    {
+     "person": "KILEMI MWIRIA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 180273
+    },
+    {
+     "person": "PETER GATIRAU MUNYA",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 184273
+    },
+    {
+     "person": "REUBEN MBAINE MARAMBII",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 12134
+    }
+   ]
+  },
+  {
+   "unit_code": 13,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "FRANCIS KIJOGI MUTEGI",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 10663
+    },
+    {
+     "person": "PETKAY SHEN MIRITI",
+     "party": "UNITY PARTY OF KENYA",
+     "party_full": "UNITY PARTY OF KENYA",
+     "votes": 55903
+    },
+    {
+     "person": "SAMUEL MBAE RAGWA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 71033
+    }
+   ]
+  },
+  {
+   "unit_code": 14,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ADRIAN KINYUA NDUMA",
+     "party": "FORD ASILI",
+     "party_full": "FORD ASILI",
+     "votes": 2720
+    },
+    {
+     "person": "DR. PETER NJAGI NJUKI KUMANTHA",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 5362
+    },
+    {
+     "person": "KITHINJI KIRAGU",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 89516
+    },
+    {
+     "person": "MARTIN NYAGA WAMBORA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 94471
+    },
+    {
+     "person": "SYLVESTER M GAKUMU KARUCU",
+     "party": "NARC-K",
+     "party_full": "NARC-KENYA",
+     "votes": 4939
+    }
+   ]
+  },
+  {
+   "unit_code": 15,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "JULIUS KIEMA KILONZO",
+     "party": "NARC",
+     "party_full": "NATIONAL RAINBOW COALITION",
+     "votes": 85723
+    },
+    {
+     "person": "JULIUS MAKAU MALOMBE",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 163904
+    },
+    {
+     "person": "PHILIP NZAMBA KITONGA",
+     "party": "NATIONAL LABOUR PARTY",
+     "party_full": "NATIONAL LABOUR PARTY",
+     "votes": 24574
+    }
+   ]
+  },
+  {
+   "unit_code": 16,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ALFRED NGANGA MUTUA",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 257367
+    },
+    {
+     "person": "ANTONY MWAU WAMBUA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 5460
+    },
+    {
+     "person": "MUMINA FIDEL JIMMI",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 1856
+    },
+    {
+     "person": "THOMAS NZIOKI KIBUA",
+     "party": "DEMOCRATIC PARTY OF KENYA",
+     "party_full": "DEMOCRATIC PARTY OF KENYA",
+     "votes": 4797
+    },
+    {
+     "person": "TITUS JOHN NDUNDU",
+     "party": "PARTY OF DEMOCRATIC UNITY",
+     "party_full": "PARTY OF DEMOCRATIC UNITY",
+     "votes": 2694
+    },
+    {
+     "person": "WAVINYA NDETI",
+     "party": "CCU",
+     "party_full": "CHAMA CHA UZALENDO",
+     "votes": 92219
+    }
+   ]
+  },
+  {
+   "unit_code": 17,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "COSMAS KYALO MUTHEMBWA",
+     "party": "PEOPLES PARTY OF KENYA",
+     "party_full": "PEOPLES PARTY OF KENYA",
+     "votes": 4893
+    },
+    {
+     "person": "JONES MUTUKU MUTWII",
+     "party": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "party_full": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "votes": 6948
+    },
+    {
+     "person": "KIVUTHA KIBWANA",
+     "party": "MUUNGANO",
+     "party_full": "MUUNGANO PARTY",
+     "votes": 146760
+    },
+    {
+     "person": "PETER ELIUD MUTUA MAUNDU",
+     "party": "DEMOCRATIC PARTY OF KENYA",
+     "party_full": "DEMOCRATIC PARTY OF KENYA",
+     "votes": 5235
+    },
+    {
+     "person": "PETER KAVOO KILONZO",
+     "party": "TIP",
+     "party_full": "THE INDEPENDENT PARTY",
+     "votes": 5131
+    },
+    {
+     "person": "PHILIP KYALO KITUTI KALOKI",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 79615
+    }
+   ]
+  },
+  {
+   "unit_code": 18,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "DANIEL WAITHAKA MWANGI",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 162418
+    },
+    {
+     "person": "DAVID MWANIKI NGUGI",
+     "party": "GNU",
+     "party_full": "GRAND NATIONAL UNION",
+     "votes": 19561
+    },
+    {
+     "person": "PETER MWANGI GATHIMBA",
+     "party": "NARC",
+     "party_full": "NATIONAL RAINBOW COALITION",
+     "votes": 55896
+    }
+   ]
+  },
+  {
+   "unit_code": 19,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "JAMES NDERITU GACHAGUA",
+     "party": "GNU",
+     "party_full": "GRAND NATIONAL UNION",
+     "votes": 137469
+    },
+    {
+     "person": "JOHN GITHINJI WANG'ONDU",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 2849
+    },
+    {
+     "person": "MWANGI NJURURI MUTAHI",
+     "party": "NARC-K",
+     "party_full": "NARC-KENYA",
+     "votes": 9234
+    },
+    {
+     "person": "PATRICK WAHOME GAKURU",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 127776
+    },
+    {
+     "person": "THUO MATHENGE",
+     "party": "SABA SABA ASILI",
+     "party_full": "SABA SABA ASILI",
+     "votes": 48892
+    }
+   ]
+  },
+  {
+   "unit_code": 20,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "BEDAN MURIITHI KAGAI",
+     "party": "GNU",
+     "party_full": "GRAND NATIONAL UNION",
+     "votes": 65070
+    },
+    {
+     "person": "JAMES KAREU KIBICHO",
+     "party": "NARC-K",
+     "party_full": "NARC-KENYA",
+     "votes": 10325
+    },
+    {
+     "person": "JAMES MUNYAMBU NYAGAH",
+     "party": "DEMOCRATIC PARTY OF KENYA",
+     "party_full": "DEMOCRATIC PARTY OF KENYA",
+     "votes": 6435
+    },
+    {
+     "person": "JOHN MWANGI KIRAGU",
+     "party": "AGANO PARTY",
+     "party_full": "AGANO PARTY",
+     "votes": 7134
+    },
+    {
+     "person": "JOSEPH KATHURI NDATHI",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 148226
+    }
+   ]
+  },
+  {
+   "unit_code": 21,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "GACHURU WA KARENGE",
+     "party": "KENYA PEOPLES PARTY",
+     "party_full": "KENYA PEOPLES PARTY",
+     "votes": 4477
+    },
+    {
+     "person": "JULIUS NDUNGU KABERERE",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 31597
+    },
+    {
+     "person": "MOSES NDUNGU MWANGI",
+     "party": "MZALENDO",
+     "party_full": "MZALENDO",
+     "votes": 43164
+    },
+    {
+     "person": "SAMUEL MWANGI NJUGUA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 4636
+    },
+    {
+     "person": "WAIRIA MWANGI",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 336070
+    }
+   ]
+  },
+  {
+   "unit_code": 22,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "BEDAN NGANGA MBUGUA",
+     "party": "SAFINA",
+     "party_full": "SAFINA",
+     "votes": 6219
+    },
+    {
+     "person": "CHARLES WERU GIKARIA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 27987
+    },
+    {
+     "person": "DAVID MUHIA GITHII",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 7787
+    },
+    {
+     "person": "GAKURU KANYANJA",
+     "party": "ALLIANCE APRTY OF KENYA",
+     "party_full": "ALLIANCE APRTY OF KENYA",
+     "votes": 5722
+    },
+    {
+     "person": "JAMES KARANJA NYORO",
+     "party": "NARC",
+     "party_full": "NARC",
+     "votes": 241658
+    },
+    {
+     "person": "WILLIAM KABOGO GITAU",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 487631
+    }
+   ]
+  },
+  {
+   "unit_code": 23,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "EKALIMANA MALACHY CHARLES",
+     "party": "NFK",
+     "party_full": "NEW FORD KENYA",
+     "votes": 28576
+    },
+    {
+     "person": "LOGURALE MATTHEW ESINYEN",
+     "party": "NARC-K",
+     "party_full": "NARC-KENYA",
+     "votes": 1319
+    },
+    {
+     "person": "LOMULEN PETER LOKOL",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 2602
+    },
+    {
+     "person": "LOTETHIRO PETER EMURIA",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 15808
+    },
+    {
+     "person": "NANOK JOSPHAT KOLI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 52020
+    }
+   ]
+  },
+  {
+   "unit_code": 24,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "KITALEI SIMON KACHAPIN",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 60859
+    },
+    {
+     "person": "LIPALE GEOFREY",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 27057
+    },
+    {
+     "person": "POWON MICAH PKOPUS",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 18145
+    },
+    {
+     "person": "RIPKO HEZRON KROP",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 1760
+    }
+   ]
+  },
+  {
+   "unit_code": 25,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "LEKUPE STEPHEN LMSOTA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 22475
+    },
+    {
+     "person": "LENOLKULAL MOSES KASAINE",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 25907
+    },
+    {
+     "person": "LENGALA DAVID WILLIAM",
+     "party": "MAZINGIRA GREENS PARTY OF KENYA",
+     "party_full": "MAZINGIRA GREENS PARTY OF KENYA",
+     "votes": 640
+    },
+    {
+     "person": "LOLWERIKOI MICHAEL",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 4710
+    }
+   ]
+  },
+  {
+   "unit_code": 26,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "GODFREY SIUNDU WASIKE",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 3544
+    },
+    {
+     "person": "JOEL ONSARE GESUKA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 29030
+    },
+    {
+     "person": "MAURICE KAIKAI BISAU",
+     "party": "NFK",
+     "party_full": "NEW FORD KENYA",
+     "votes": 33177
+    },
+    {
+     "person": "NOAH MAHALANGANGA WEKESA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 37988
+    },
+    {
+     "person": "PATRICK SIMIYU KHAEMBA",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 89063
+    }
+   ]
+  },
+  {
+   "unit_code": 27,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "KAMAR MARGARET JEPKOECH",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 70912
+    },
+    {
+     "person": "MANDAGO JACKSON KIPLAGAT",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 210682
+    }
+   ]
+  },
+  {
+   "unit_code": 28,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ABRAHAM KIPKEINO TALEL",
+     "party": "THE NATIONAL VISION PARTY",
+     "party_full": "THE NATIONAL VISION PARTY",
+     "votes": 7570
+    },
+    {
+     "person": "ALEX TANUI TOLGOS",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 71395
+    },
+    {
+     "person": "LITAMOI KIBIWOT JOSEPH",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 4759
+    },
+    {
+     "person": "CHANGWONY MOSES KIPLGAT",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 27304
+    },
+    {
+     "person": "TIMOTHY KIPCHUMBA BIWOTT",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 11178
+    }
+   ]
+  },
+  {
+   "unit_code": 29,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "BETT JUDAH KIMELI",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 17292
+    },
+    {
+     "person": "CHESON SORANEI CHELULEI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 13067
+    },
+    {
+     "person": "LAGAT CLEOPHAS KIPROP",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 194291
+    },
+    {
+     "person": "LAGAT JOSEPH MANJOY",
+     "party": "RBK",
+     "party_full": "RESTORE AND BUILD KENYA",
+     "votes": 7261
+    }
+   ]
+  },
+  {
+   "unit_code": 30,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "AARON TUIKONG",
+     "party": "AGANO PARTY",
+     "party_full": "AGANO PARTY",
+     "votes": 5066
+    },
+    {
+     "person": "CHEBOI BENJAMIN",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 99356
+    },
+    {
+     "person": "JOEL K KOIMA",
+     "party": "NATIONAL VISION PARTY",
+     "party_full": "NATIONAL VISION PARTY",
+     "votes": 3021
+    },
+    {
+     "person": "SAMSON K. KIBII",
+     "party": "KENDA",
+     "party_full": "KENDA",
+     "votes": 2417
+    },
+    {
+     "person": "STANLEY KIPTIS",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 44883
+    }
+   ]
+  },
+  {
+   "unit_code": 31,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "FESTUS MWANGI KIUNJURI",
+     "party": "GNU",
+     "party_full": "GRAND NATIONAL UNION",
+     "votes": 42906
+    },
+    {
+     "person": "JOSHUA WAKAHORA IRUNGU",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 83678
+    },
+    {
+     "person": "NDIRITU MURIITHI",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 19176
+    },
+    {
+     "person": "RICHARD MBURU KAMAU",
+     "party": "AGANO PARTY",
+     "party_full": "AGANO PARTY",
+     "votes": 9939
+    }
+   ]
+  },
+  {
+   "unit_code": 32,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "FRANCIS PETER KIRANGA",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 19057
+    },
+    {
+     "person": "KINUTHIA MBUGUA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 470495
+    },
+    {
+     "person": "LAWRENCE KIPROP BOMETT",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 118965
+    }
+   ]
+  },
+  {
+   "unit_code": 33,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "DANIEL TALENGO KIPTUNEN",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 20073
+    },
+    {
+     "person": "FRANCIS SIMIREN NKOITOI",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 20789
+    },
+    {
+     "person": "JOHN OLOISHURU KONCHELLAH",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 9207
+    },
+    {
+     "person": "JOHNSON PARSOLOI NCHOE",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 39100
+    },
+    {
+     "person": "JOSEPH TIAMPATI OLE MUSUNI",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 55008
+    },
+    {
+     "person": "LEDAMA OLE KINA",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 4175
+    },
+    {
+     "person": "SAMUEL KUNTAI TUNAI",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 87832
+    }
+   ]
+  },
+  {
+   "unit_code": 34,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "DANIEL MPUTE NINA (URP)",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 95526
+    },
+    {
+     "person": "DAVID K. NKEDIANYE (ODM)",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 125563
+    },
+    {
+     "person": "MOSES PAR (DPANTAI)",
+     "party": "DEMOCRATIC PARTY OF KENYA",
+     "party_full": "DEMOCRATIC PARTY OF KENYA",
+     "votes": 14042
+    },
+    {
+     "person": "NJOROGE OBADIAH KIMANI (POA) (POA)",
+     "party": "PARTY OF ACTION",
+     "party_full": "PARTY OF ACTION",
+     "votes": 26221
+    }
+   ]
+  },
+  {
+   "unit_code": 35,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "CHARLES DAVY KIPNGETICH ARAP KIRUI",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 31254
+    },
+    {
+     "person": "JOEL KIPKOSGEI SIGEI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 14714
+    },
+    {
+     "person": "JONAH KIPKEMOI KETER",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 29878
+    },
+    {
+     "person": "PAUL KIPRONO CHEPKWONY",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 181862
+    }
+   ]
+  },
+  {
+   "unit_code": 36,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "DAVID SHADRACK ROTICH",
+     "party": "FPK",
+     "party_full": "FEDERAL PARTY OF KENYA",
+     "votes": 4156
+    },
+    {
+     "person": "ISSACK KIPRONO RUTO",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 136377
+    },
+    {
+     "person": "JOHN KIPSANG ARAP KOECH",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 5233
+    },
+    {
+     "person": "JULIUS KIPYEGON KONES",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 74272
+    },
+    {
+     "person": "SAMMY KIPNGETICH KIRUI",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 5252
+    }
+   ]
+  },
+  {
+   "unit_code": 37,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "MWILITSA ALBERT STANSLOUS",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 7593
+    },
+    {
+     "person": "WANGIA JARED WAUDO",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 3389
+    },
+    {
+     "person": "NDOMBI LAWRENCE SIMBAUNI",
+     "party": "FPK",
+     "party_full": "FEDERAL PARTY OF KENYA",
+     "votes": 16731
+    },
+    {
+     "person": "OLANDO PAUL POLLAND",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 42273
+    },
+    {
+     "person": "SHITANDA SOITA PETER",
+     "party": "NFK",
+     "party_full": "NEW FORD KENYA",
+     "votes": 134966
+    },
+    {
+     "person": "OPARANYAH WYCLIFFE AMBETSA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 260911
+    }
+   ]
+  },
+  {
+   "unit_code": 38,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "EPAINTIOUS MOSES AKARANGA",
+     "party": "PPK",
+     "party_full": "PROGRESSIVE PARTY OF KENYA",
+     "votes": 58543
+    },
+    {
+     "person": "FRANCIS INGANJI MWANGA",
+     "party": "NATIONAL AGENDA PARTY OF KENYA",
+     "party_full": "NATIONAL AGENDA PARTY OF KENYA",
+     "votes": 3160
+    },
+    {
+     "person": "JAIRUS BOSTON AMAYI",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 37873
+    },
+    {
+     "person": "JUSTUS INONDA MWANJE",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 2887
+    },
+    {
+     "person": "KENNEDY ENOSI BUTIKO",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 57096
+    },
+    {
+     "person": "REUBEN KIGAME LICHETE",
+     "party": "RBK",
+     "party_full": "RESTORE AND BUILD KENYA",
+     "votes": 4880
+    }
+   ]
+  },
+  {
+   "unit_code": 39,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ALFRED KHANGATI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 69577
+    },
+    {
+     "person": "COSMAS BARASA SIMIYU",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 8399
+    },
+    {
+     "person": "JACK BENEIAH TUMWA",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 18974
+    },
+    {
+     "person": "KENNETH MAKELO LUSAKA",
+     "party": "NFK",
+     "party_full": "NEW FORD KENYA",
+     "votes": 242549
+    },
+    {
+     "person": "MUKHAMULE WALINYWA WABWOBA",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 6128
+    }
+   ]
+  },
+  {
+   "unit_code": 40,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ALICE BETTY WERE",
+     "party": "THE LABOUR PARTY OF KENYA",
+     "party_full": "THE LABOUR PARTY OF KENYA",
+     "votes": 11212
+    },
+    {
+     "person": "BENJAMIN ONYANGO OKWARA",
+     "party": "SAFINA",
+     "party_full": "SAFINA",
+     "votes": 3236
+    },
+    {
+     "person": "PHILEMON LAMECK IMO",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 12766
+    },
+    {
+     "person": "SOSPETERS ODEKE OJAAMONG SON",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 117078
+    },
+    {
+     "person": "VINCENT SIDAI ESYEPET",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 74670
+    }
+   ]
+  },
+  {
+   "unit_code": 41,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ABONG\u2019O MALIK OBAMA",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 2814
+    },
+    {
+     "person": "CORNEL RASANGA AMOTH",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 138908
+    },
+    {
+     "person": "NELLIE OKWIRI",
+     "party": "FPK",
+     "party_full": "FEDERAL PARTY OF KENYA",
+     "votes": 2297
+    },
+    {
+     "person": "NOAH MIGUDO WINJA",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 1262
+    },
+    {
+     "person": "THOMAS PAUL M. OKORE",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 969
+    },
+    {
+     "person": "WILLIAM ODHIAMBO ODUOL",
+     "party": "NATIONAL AGENDA PARTY OF KENYA",
+     "party_full": "NATIONAL AGENDA PARTY OF KENYA",
+     "votes": 135413
+    }
+   ]
+  },
+  {
+   "unit_code": 42,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "FRANCIS OTIENO OSENYA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 7300
+    },
+    {
+     "person": "JACKTON NYANUNGO RANGUMA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 336270
+    }
+   ]
+  },
+  {
+   "unit_code": 43,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "BENSON OWITI ODHIAMBO",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 5257
+    },
+    {
+     "person": "CYPRIAN OTIENO AWITI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 295657
+    },
+    {
+     "person": "PHILIP OCHIENG AUKO",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 2925
+    }
+   ]
+  },
+  {
+   "unit_code": 44,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "EDWARD AKONGO OYUGI",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 115270
+    },
+    {
+     "person": "TOM JOSEPH MBOYA MARTIN",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 10310
+    },
+    {
+     "person": "ZACHARIA OKOTH OBADO",
+     "party": "PDP",
+     "party_full": "PEOPLES DEMOCRATIC PARTY",
+     "votes": 132687
+    }
+   ]
+  },
+  {
+   "unit_code": 45,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "MACHOKA JOHN ORURU",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 11759
+    },
+    {
+     "person": "NDEMO SALIM PETER",
+     "party": "FORD P",
+     "party_full": "FORD P",
+     "votes": 13684
+    },
+    {
+     "person": "NYABERI JUSTRY P LUMUMBA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 63616
+    },
+    {
+     "person": "NYANGWESO ALFRED AKUNGA",
+     "party": "URP",
+     "party_full": "UNITED REPUBLICAN PARTY",
+     "votes": 8342
+    },
+    {
+     "person": "OGUTU ZADOC ABEL",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 16058
+    },
+    {
+     "person": "ONGWAE JAMES ELVIS OMARIBA",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 229380
+    }
+   ]
+  },
+  {
+   "unit_code": 46,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "CHARLES MOSONGO AUMBI",
+     "party": "FPK",
+     "party_full": "FEDERAL PARTY OF KENYA",
+     "votes": 2863
+    },
+    {
+     "person": "CHARLES ONSONGO MOCHAMA",
+     "party": "TIP",
+     "party_full": "THE INDEPENDENT PARTY",
+     "votes": 29401
+    },
+    {
+     "person": "CHARLES PATTERSON OTWORI",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 1786
+    },
+    {
+     "person": "CLEVE AGOKI MAINDA OMENGE",
+     "party": "FARMERS PARTY",
+     "party_full": "FARMERS PARTY",
+     "votes": 3629
+    },
+    {
+     "person": "DENNIS MATARA ABINCHA",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 5075
+    },
+    {
+     "person": "EVANS MISATI JAMES",
+     "party": "PPK",
+     "party_full": "PROGRESSIVE PARTY OF KENYA",
+     "votes": 26991
+    },
+    {
+     "person": "FREDRICK OMBUI MOCHAMA",
+     "party": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "party_full": "PARTY OF INDEPENDENT CANDIDATES OF KENYA",
+     "votes": 3568
+    },
+    {
+     "person": "GEORGE MATUNDA NYANCHAMA",
+     "party": "RBK",
+     "party_full": "RESTORE AND BUILD KENYA",
+     "votes": 3589
+    },
+    {
+     "person": "GEORGE NYABERA NYARIBO",
+     "party": "UDF",
+     "party_full": "UNITED DEMOCRATIC FORUM PARTY",
+     "votes": 1693
+    },
+    {
+     "person": "JOHN NYAGARAMA OBIERO",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 33664
+    },
+    {
+     "person": "KINARO KIMAIGA NDUBI",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 6218
+    },
+    {
+     "person": "MOMANYI NYASIMI JOB",
+     "party": "REPUBLICAN LIBERTY PARTY",
+     "party_full": "REPUBLICAN LIBERTY PARTY",
+     "votes": 5472
+    },
+    {
+     "person": "PETER BITA ONDIEKI",
+     "party": "PDP",
+     "party_full": "PEOPLES DEMOCRATIC PARTY",
+     "votes": 11648
+    },
+    {
+     "person": "PETER MONG'ARE KING'OINA",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 12141
+    },
+    {
+     "person": "SAMSON MWANCHA NYANG'AU OKIOMA",
+     "party": "FORD-P",
+     "party_full": "FORD-PEOPLE",
+     "votes": 17476
+    },
+    {
+     "person": "WILLIAM MORURI NYAKIBA",
+     "party": "KANU",
+     "party_full": "KENYA AFRICAN NATIONAL UNION",
+     "votes": 15115
+    }
+   ]
+  },
+  {
+   "unit_code": 47,
+   "unit_level": "county",
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "ALICE C. NGOK",
+     "party": "NATIONAL VISION PARTY",
+     "party_full": "NATIONAL VISION PARTY",
+     "votes": 3865
+    },
+    {
+     "person": "ERIC M. ARITA",
+     "party": "FORD-K",
+     "party_full": "FORD-KENYA",
+     "votes": 4201
+    },
+    {
+     "person": "EVANS O. KIDERO",
+     "party": "ODM",
+     "party_full": "ORANGE DEMOCRATIC MOVEMENT",
+     "votes": 692490
+    },
+    {
+     "person": "FERDINAND WAITITU",
+     "party": "TNA",
+     "party_full": "THE NATIONAL ALLIANCE",
+     "votes": 618047
+    },
+    {
+     "person": "GEOFFREY T. KOBIA",
+     "party": "NARC",
+     "party_full": "NARC",
+     "votes": 5334
+    },
+    {
+     "person": "JIMNAH M. MBARU",
+     "party": "APK",
+     "party_full": "ALLIANCE PARTY OF KENYA",
+     "votes": 52510
+    },
+    {
+     "person": "JOSEPH MUCHUNU",
+     "party": "KNC",
+     "party_full": "KENYA NATIONAL CONGRESS",
+     "votes": 1736
+    },
+    {
+     "person": "PHILIP M. KISIA",
+     "party": "FPK",
+     "party_full": "FEDERAL PARTY OF KENYA",
+     "votes": 5154
+    },
+    {
+     "person": "RICHARD K. MUTINDA",
+     "party": "WDM",
+     "party_full": "WIPER DEMOCRATIC MOVEMENT - KENYA",
+     "votes": 7445
+    },
+    {
+     "person": "WANYIRI KIHORO",
+     "party": "IND",
+     "party_full": "INDEPENDENT CANDIDATE",
+     "votes": 1754
+    }
+   ]
+  }
+ ]
+}

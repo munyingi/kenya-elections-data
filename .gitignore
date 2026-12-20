@@ -1,0 +1,8 @@
+# source PDFs: fetched and verified by scripts/fetch_sources.py, never committed
+raw/*
+!raw/README.md
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store

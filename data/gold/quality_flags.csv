@@ -1,0 +1,336 @@
+table,election_id,record,issue,handling,source_id
+results_units,2022-08-09-general,"president, Kilifi","Form 34C prints 285,496 valid votes; the candidates add up to 285,486.",Kept as printed. Shares should use the candidates' sum.,iebc-2022-form34c
+results_units,2022-08-09-general,"president, West Pokot","Form 34C prints 173,705 valid votes; the candidates add up to 173,605.",Kept as printed. Shares should use the candidates' sum.,iebc-2022-form34c
+results_units,2017-10-26-fresh-presidential,"president, Siaya",No poll took place; the source prints the register and no votes.,Kept with zero votes and status 'no poll held'; never read as a result.,iebc-2017-data-report
+results_units,2017-10-26-fresh-presidential,"president, Homa Bay",No poll took place; the source prints the register and no votes.,Kept with zero votes and status 'no poll held'; never read as a result.,iebc-2017-data-report
+results_units,2007-12-27-general,"president, Kamukunji",The ECK page is blank.,No figures.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Changamwe",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Mvita",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Matuga","Candidates add up to 27,611, printed valid votes 27,315.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kaloleni","Candidates add up to 40,578, printed valid votes 40,581.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Ganze","Candidates add up to 24,555, printed valid votes 24,142.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Galole","Candidates add up to 14,215, printed valid votes 14,161.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Bura","Candidates add up to 16,880, printed valid votes 17,456.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Lamu East","Valid plus rejected is 9,230, printed votes cast 9,236.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Wajir North",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Wajir South","Candidates add up to 19,164, printed valid votes 18,021.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Mandera Central","Candidates add up to 30,717, printed valid votes 30,677.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Moyale","Candidates add up to 23,328, printed valid votes 23,772.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Tigania East","Candidates add up to 45,961, printed valid votes 45,970.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, North Imenti",No page for this constituency in the ECK file.,No figures.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Machakos Town","Candidates add up to 45,801, printed valid votes 45,811.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kilome","Candidates add up to 28,384, printed valid votes 31,807.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kipipiri","Candidates add up to 36,517, printed valid votes 36,470.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Mukurweini","Candidates add up to 47,450, printed valid votes 47,352.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Nyeri Town","Candidates add up to 53,230, printed valid votes 53,228.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Mwea","Candidates add up to 63,081, printed valid votes 63,060.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Ndia","Candidates add up to 46,524, printed valid votes 46,493.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kirinyaga Central","Candidates add up to 53,688, printed valid votes 55,061.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kangema",No page for this constituency in the ECK file.,No figures.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kigumo","Valid plus rejected is 59,983, printed votes cast 59,984.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Maragwa","Candidates add up to 57,754, printed valid votes 59,795.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Gatanga","Candidates add up to 72,902, printed valid votes 72,907; valid plus rejected is 73,423, printed votes cast 73,418.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kiambaa","Candidates add up to 86,360, printed valid votes 86,420.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kacheliba","Candidates add up to 14,216, printed valid votes 14,236.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kapenguria","Candidates add up to 38,815, printed valid votes 38,550.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Sigor",No page for this constituency in the ECK file.,No figures.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Mogotio","Valid plus rejected is 23,015, printed votes cast 22,335.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Molo","Candidates add up to 99,140, printed valid votes 99,143.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kajiado North","Candidates add up to 78,371, printed valid votes 78,351.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Konoin","Candidates add up to 41,097, printed valid votes 40,808.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Buret","Valid plus rejected is 53,594, printed votes cast 53,593.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Malava","Candidates add up to 35,507, printed valid votes 5,970.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Lugari","Valid plus rejected is 66,656, printed votes cast 66,654.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Butere","Valid plus rejected is 35,376, printed votes cast 35,497.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Khwisero","Candidates add up to 25,749, printed valid votes 25,839.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Emuhaya","Candidates add up to 45,427, printed valid votes 46,370.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Sabatia","Candidates add up to 41,266, printed valid votes 41,759.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kanduyi",No page for this constituency in the ECK file.,No figures.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Bondo","Candidates add up to 53,386, printed valid votes 53,173.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Ndhiwa","Candidates add up to 57,514, printed valid votes 57,510.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Nyatike","Candidates add up to 49,010, printed valid votes 48,938.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Kuria","Candidates add up to 43,383, printed valid votes 43,843; valid plus rejected is 44,455, printed votes cast 44,445.",Kept as printed.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, Bomachoge",Rejected ballots not printed on the sheet.,Left empty.,eck-2007-presidential-results
+results_units,2007-12-27-general,"president, North Mugirango","Candidates add up to 58,510, printed valid votes 59,010.",Kept as printed.,eck-2007-presidential-results
+results,2013-03-04-general,"mp, all constituencies","The results table prints long names over two lines; the extraction keeps the line next to the vote figure, so part of a candidate's name can be missing (for example 'KIBE MUIGUA' for Amos Kibe Muigua).",Votes and parties are unaffected and reconcile with the printed seat totals. Winners' full names are taken from Gazette Notice 3159 in the winners table.,iebc-2013-election-data
+results,2017-08-08-general,"governor, Tharaka-Nithi, MUTHOMI SAMWEL RAGWA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"governor, Embu, MAXWELL LEONARD NJERU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"governor, Kirinyaga, MURIITHI MARTHA KARUA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"governor, Nairobi, MICHAEL MUMO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2013-03-04-general,"governor, Mombasa, FOR GOVERNOR. MARCH 4TH CANDIDATES NAMES ABDALLA HEMED MWARUWA",name: table header text removed; party: table header text removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Kwale, JAMES DANIEL GEREZA DENA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Kilifi, GABRIEL KATANA GONA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Tana River, MANDARA BARISSA BADIRIBO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Murang'a, MOSES NDUNGU MWANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Kiambu, GAKURU KANYANJA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Elgeyo-Marakwet, ABRAHAM KIPKEINO TALEL",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Busia, ALICE BETTY WERE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"governor, Kisii, NDEMO SALIM PETER",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2017-08-08-general,"senator, Tana River, HANTIRO ABDUL BARAKO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Lamu, ATHMAN DAVID MWAURE WAIHIGA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Taita-Taveta, MWASHUSHE DONALD KISAKA MWAWASI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Garissa, IDRISS IBRAHIM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Kirinyaga, DISHON KIRIMA KARIMI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Kirinyaga, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Kiambu, KEVIN CHEGE GITHUKU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"senator, Nairobi, MOMANYI DENNIS NDWIGA NTHUMBI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2013-03-04-general,"senator, Mombasa, ELECTION 4TH MARCH VOTES - 12,131,294 FOR SENATOR. MARCH 4TH 2013 GENERAL CANDIDATES NAMES ALICE MBODZE JOSEPH SHEME",name: table header text removed; party: table header text removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"senator, Wajir, AHMED,MOHAMED ABDULLAHI","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"senator, Kiambu, NDUA THUO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"senator, Elgeyo-Marakwet, KIPYATOR NICHOLAS KIPRONO BIWOTT",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"senator, Nakuru, JAYNE NJERI WANJIRU KIHARA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2017-08-08-general,"woman_rep, Mombasa, KHADIJA ABDALLA MUHS1N","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kilifi, WITNESS NYEVU KAMB1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kilifi, BETTY MEDZA K1TSAO","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Tana River, MOHAMED SADDIA HALIMA KORO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Tana River, RUK1A ABD1 MOHAMED","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Tana River, ZAMZAM ZA1NAB SOBA","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Lamu, ESHA N1ZAR ABDALLA","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Lamu, MAR1YAM ABDALLA","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Lamu, ABUBAKAR MON1CAH MUTHON1 MARUBU","name: digit read as letter (1 to I, 0 to O); party: digit read as letter",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Lamu, SHAK1LA ABDALLA MOHAMED","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Lamu, RUWE1DA OBO","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Taita-Taveta, MOHAMED ROS1NA MGHO1 K1SOCH1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Taita-Taveta, LYD1A HA1KA M1Z1GH1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Taita-Taveta, MNENE PR1C1LAR MWAD1ME","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Taita-Taveta, HOPE AN1SA MWAK1O","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Garissa, SANGUL1 FATUMA K1NS1 ABASS","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Garissa, MARYAN SHE1KH ABD1KAD1R","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Garissa, AM1NA MOHAMED KE1NAN","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Wajir, FATUMA GEDI AL1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Isiolo, OKOTU NASIBO HAWA ABD1RAHMAN","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Isiolo, TIYAH GALGALO AL1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Embu, MONICA CYOMBUA G1TAR1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Embu, VIOLET MUKAMI GRACE",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kitui, JANE MWENDE K1BAT1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kitui, KIMUYU HALIMA MBATHI MUTHENG1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Machakos, BENTA ANYANGO MAURA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Nyeri, JANE SUSAN GATHII MWATHE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kiambu, LYDIA NJERI NDUNG'U",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, West Pokot, MARY R1K1R1KO","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, West Pokot, RODAH CHEPKOPUS ROT1NO","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Uasin Gishu, GRACE KENDAGOR K1PKEMO1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Uasin Gishu, RAEL CHEBICHII LELE1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Baringo, SUSAN CHEPKURUI K1MOSOP","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Baringo, CHESIYNA GRACE JEMUTAI K1PTU1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Narok, AGNES CHEPKEMOI BUS1ENE1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kericho, CHEPNGENO EMILY CHEROTICH K1RU1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kakamega, IRENE MUYOKA WANYONYI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Vihiga, ALICE MUHONJA K1RAMB1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Vihiga, MERCY ADEMA LUGAR1K1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Bungoma, MARGARET TOILI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Bungoma, NABWIRE CATHERINE WAMB1L1ANGA","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Busia, WINNIE AWUOR OYUG1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kisumu, HULDA ATIENO ODH1AMBO","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Kisii, REBECCAH KEMUMA KEROS1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"woman_rep, Nyamira, EUNIAH NYANDUKO OCHOK1","name: digit read as letter (1 to I, 0 to O)",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2013-03-04-general,"woman_rep, Mombasa, MARGARET AKOTH OLANG.",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kwale, FATUMA HAMISI MASITO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kilifi, JULIET RIZIKI BAYA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Marsabit, NURIA GOLLO HALAKE",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Embu, FLORIC KAGENI KAUNE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Makueni, JANE WAVINYA MUOKA KITUNDU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kirinyaga, BETH WAMBURA NGUNYI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kirinyaga, GRACE CHRISTINE NYAGA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kiambu, ANN WAHINGA KANINI",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Samburu, LENAITORONO SILVANA NDARAMA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Trans Nzoia, SUSAN JEMAIYO KIROP",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Uasin Gishu, NIUSTER JEPKEMBOI BITOK",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Laikipia, IRENE WACHUKA JOHN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kajiado, GLADYS WAMBUI MAINA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Kajiado, JENIFFER SIKINAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Bomet, LILA CHEPKEMOI SIELEY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Bungoma, JACKLINE NEKESA NYONGESA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"woman_rep, Busia, OJIAMBO JULIA AUMA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2017-08-08-general,"mp, Jomvu, JOSEPH MUTIE ISHMAEL",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mvita, PATRICK ALFRED WEKOMA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Lamu West, MARY IMMACULATE W NYAGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Wajir West, ABASS NUNOW SHIHAW",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Eldas, JAMAL ABDINASIR AHMED",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mandera North, ABDI ALI MOHAMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mandera East, ABDI NOOR SHEIKH",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, North Horr, PETER KORIYE AKOL",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Saku, HUSSEIN TARRY SASURA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Tigania East, GIKUNDI SAMUEL NTUALA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, North Imenti, KENNETH MURIUKI MUKETHA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Buuri, LENISSON BUNDI MARETE",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Central Imenti, GEOFFREY MURIUNGI KIUGU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Maara, HASSAN MARTIN KITHINJI RECHE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Runyenjes, JOHN NJIRU GATHANGU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mbeere South, SARAH NJIRO MWIGE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Kaiti, GABRIEL MUSIU MAINGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Tetu, GERALD NDIRANGU KIHORO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mathira, GEORGE WARUTERE THINWA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Othaya, JOSEPH MINJIRE GAKU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Othaya, EMILIO KIBUI MWANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mukurweini, NDAGITARI KARIMI NDIRANGU PETER",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Nyeri Town, BRIAN MUTEMBEI GITHINJI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Nyeri Town, JOSEPH MAINA NJERI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Mwea, FRANCIS NJENGA MUCHOKI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Ndia, JULIUS MUTETI MURIMI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Kirinyaga Central, FRANCIS MACHARIA WANJOHI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Kangema, JOHN NJOROGE MUCHERU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Juja, DORCAS WANJIRU CHEGE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Juja, DAVID MWANGI KURIA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Githunguri, FRANCIS MBURU MACHUA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Samburu East, LALAMPAA TOM JONATHAN",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Narok West, KIPLANGAT KOSKEI TYSON",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Hamisi, EMMANUEL MUGALA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Kimilili, EMMANUEL WASIKE MAKOKHA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Nambale, CALISTUS CRINIS ALERI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Kuria East, ESTHER R CHACHA MATIKO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Nyaribari Masaba, ELIJAH MOSOMI MOINDI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Westlands, JESSEE WANYEKI MWANGI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Dagoretti North, LIVINGSTONE KAMADI OBUGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2017-08-08-general,"mp, Ruaraka, JOSEPH ISABOKE MARANGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2017-data-report
+results,2013-03-04-general,"mp, Changamwe, MARCH NATIONAL - 12,194,562 KYALO KIMANTHI",name: table header text removed; party: table header text removed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Jomvu, KOMBO JUMA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Nyali, AKISA OJAJU",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Nyali, ALI SHEIKH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Msambweni, MJAKA MTENGO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Msambweni, MWARAPAYO WA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Lungalunga, KOMBORA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Matuga, MBWANA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kinango, NDEGWA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kinango, MWANYOHA M",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kilifi North, BILAHI MRABU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kilifi South, CHOME MUNGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kilifi South, KIARIE KIMANI",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kaloleni, M. KENGA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Malindi, SEIF MOHAMED",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Malindi, MJAPE LUGO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Magarini, NGALA SHIDA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Magarini, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Taveta, KIMENZU MULI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mwatate, MWANDOE RIGHA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Voi, WACHENJE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Garissa Township, ADEN FARAH",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mandera East, ABDINOOR",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mandera East, IBRAHIM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Isiolo South, TENE DABASSO",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Igembe Central, GITONGA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Buuri, KINYUA WANJANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Tharaka, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Manyatta, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mwingi West, MUSYOKA KIANDA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitui Rural, MARK KITUTE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitui Central, KATEE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitui South, KITHALA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Masinga, NZISA KASINGIU","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Masinga, KANINI NDIVO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Yatta, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kangundo, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kangundo, MBITHE KITANA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mavoko, KALATA MALII","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mwala, NDUNGE MULI","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mbooni, MUSILA MUSYOKA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mbooni, KAVINI NDAMBUKI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kilome, NYAMAI MUTUKU","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kilome, MUSAU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kaiti, MUITHYA MUTIE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kaiti, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Makueni, MUTUA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kibwezi West, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kibwezi East, MUTUA MAVEKE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kinangop, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mwea, MAINA MUGO",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mwea, MUKAMI NYAMBURA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Gichugu, GACHINGA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kirinyaga Central, MAINA NJOKA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kangema, GITHIGA MWANGI",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mathioya, NGOTHO KEIGE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiharu, MWANGI MACHRIA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kigumo, MBURU MEMIA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kigumo, KIHARA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Gatundu North, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ruiru, MWAURA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ruiru, IRUNGU GATHII","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ruiru, NGANGA KINGARA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Githunguri, NGARARI",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Githunguri, NGATA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Githunguri, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiambu, MACHUA WAITHAKA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiambu, WAKIOH KIGURU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiambaa, ROBERT D.M",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiambaa, WARUINGE KIMANI",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kabete, KARANJA NJUGUNA",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kabete, MAINA GATHUGU",party: truncated label completed,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kabete, WANJOHI NJOROGE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kikuyu, ANTHONY MOSES NJEHU",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Turkana Central, FRANCIS MARIAO","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Sigor, LOTODO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Pokot South, MARTIN APEREM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kwanza, AMOS BARASA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kiminini, MOSES MAINA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ainabkoi, C. K WILLIAM",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Marakwet East, JOHN KIPTOO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Marakwet West, WESLEY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Keiyo North, ROBERT KIPTANUI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Keiyo South, JOHN KIBET",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Tinderet, CHRISTOPHER",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Aldai, DOUGLAS ROTICH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Nandi Hills, JACOB KIMELI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Chesumei, CHRISTOPHER",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Emgwen, JOEL KIPKOSGEI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mosop, KIPROTICH LELEY",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Baringo Central, LANGAT",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Laikipia West, PETER MUMO GATHURU","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Emurua Dikirr, KIBET KITUR",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kajiado East, ESTHER MATEE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kipkelion East, KIBET KEMEI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kipkelion West, WYCLIFF KIPKEMOI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Belgut, KOECH STEVE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Malava, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Lurambi, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Matungu, OWITI WASIKE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Butere, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Vihiga, KIDAMBU SUNGUDI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Sabatia, MULANDA MULINDI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Sabatia, SERETA CHOGE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Hamisi, INGATI","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Hamisi, ALUSE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Webuye East, MABELLE",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Tongaren, WAFULA SIFUNA",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Nambale, MAKHOKHA OKOIT","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Butula, PETER BWIRE",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Budalangi, PETER G",party: spelling corrected,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Budalangi, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bondo, WILLIAM ADIADO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kisumu Central, ATIENO AMONDE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Karachuonyo, OFAFA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ndhiwa, OWUOR OTIENO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ndhiwa, JOMO OSODO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Suba North, ODOYO CHIEF",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Awendo, A.A. OKONG'O",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Awendo, O. MIDODO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Uriri, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Uriri, WERE KOCHWA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kuria East, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bonchari, OKEYO GETATE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, South Mugirango, KENGERE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bomachoge Borabu, MBAKA NYAUDI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bomachoge Borabu, NYAMETO","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bobasi, MOMANYI MOCHAMA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Bobasi, ONSERIO","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Nyaribari Chache, STEPHENE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Chache North, NEMWEL MAYAKA","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Chache North, LAWRENCE",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Chache South, GWARO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Masaba, NYAUNCHO BOSIRE","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Masaba, MOTARI OKIBO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kitutu Masaba, MUMBO MOSOTI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, West Mugirango, BARAKE ORERO","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, North Mugirango, nan","name: not captured by the extraction; party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, North Mugirango, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, North Mugirango, nan",name: not captured by the extraction,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Westlands, RICHARD NGANGA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Dagoretti North, HILLARY OJIAMBO",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Dagoretti North, ESADIAH SOREH",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Dagoretti North, MBUGUA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Kibra, JAMES AGUMBA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Roysambu, CATHRINE MAGIRI","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Roysambu, KAMAU ISABELLA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Ruaraka, JUMA MASIKA",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Embakasi South, BARRACK",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Embakasi South, WAMBUA MUSAU","party: only the end of a wrapped label was captured, not resolved",Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data
+results,2013-03-04-general,"mp, Mathare, MWANGANGI",party: variant of the same label,Cleaned value in candidate and party; the printed value kept beside it.,iebc-2013-election-data

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Kenya elections data"
+abstract: >-
+  Kenyan election results (1992 to 2022) and the 2022 register of voters, extracted from official IEBC, ECK,
+  Kenya Gazette and IREC documents, cleaned, and reconciled against the totals those documents print.
+authors:
+  - family-names: Munyingi
+    given-names: Samwel Kamau
+license: CC-BY-4.0
+repository-code: "https://github.com/munyingi/kenya-elections-data"
+keywords:
+  - Kenya
+  - elections
+  - IEBC
+  - open data
+  - data engineering
+version: "1.0.0"
+date-released: "2026-12-20"

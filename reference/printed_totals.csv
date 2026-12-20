@@ -1,0 +1,54 @@
+source_id,page_reference,election_id,scope,field,value
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,registered,19611423
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,aukot,27311
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,dida,38093
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,jirongo,11705
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,kaluyu,16482
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,kenyatta,8203290
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,mwaura,13257
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,nyagah,42259
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,odinga,6762224
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,valid,15114622
+iebc-2017-form34c-august,national total line,2017-08-08-general,national,rejected,81685
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,John Ekuru Longoggy Aukot,21333
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Mohamed Abduba Dida,14107
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Shakhalaga Khwa Jirongo,3832
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Japheth Kavinga Kaluyu,8261
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Uhuru Kenyatta,7483895
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Michael Wainaina Mwaura,6007
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Joseph William Nthiga Nyagah,5554
+iebc-2017-data-report,Table 3 (PDF p. 6),2017-10-26-fresh-presidential,national,Raila Odinga,73228
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,DIDA,52848
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,KARUA,43881
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,KENNETH,72786
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,KENYATTA,6173433
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,KIYIAPI,40998
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,MUDAVADI,483981
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,MUITE,12580
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,ODINGA,5340546
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,valid,12221053
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,rejected,108975
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,cast,12330028
+iebc-2013-election-data,section 6 grand total including diaspora (printed p. 86),2013-03-04-general,national,registered,14352545
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,valid,2318
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,rejected,10
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,registered,2637
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,registered,14296180
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,valid,9877028
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,winner_votes,4584721
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,winner_share_pct,46.42
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,runner_up_share_pct,44.07
+irec-2008-report,overview table (PDF p. 324),2007-12-27-general,national,third_share_pct,8.91
+irec-2008-report,overview table (PDF p. 324),1997-12-29-general,national,winner_votes,2500320
+irec-2008-report,overview table (PDF p. 324),1997-12-29-general,national,winner_share_pct,40.45
+irec-2008-report,overview table (PDF p. 324),1997-12-29-general,national,runner_up_share_pct,30.83
+eck-1997-report,Table 13.2 total (p. 109),1997-12-29-general,national,mp_seats,210
+eck-2002-report,Appendix 7 total row,2002-12-27-general,national,mp_valid_votes,5887046
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,DIDA,6
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,KARUA,31
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,KENNETH,78
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,KENYATTA,951
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,KIYIAPI,7
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,MUDAVADI,20
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,MUITE,1
+iebc-2013-election-data,section 6 diaspora total (printed p. 86),2013-03-04-general,diaspora,ODINGA,1224

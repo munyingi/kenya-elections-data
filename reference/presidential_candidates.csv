@@ -1,0 +1,59 @@
+election_id,column_key,candidate,party,source_id,source_page
+1997-12-29-general,ODINGA,Raila Odinga,NDP,eck-1997-report,Appendix 6
+1997-12-29-general,NGETHE,David Waweru Ng'ethe,UMMA,eck-1997-report,Appendix 6
+1997-12-29-general,KAIBIRIA,Godfrey Kaibiria M'Mwereria,GAP,eck-1997-report,Appendix 6
+1997-12-29-general,WAIYAKI,Munyua Waiyaki,UPPK,eck-1997-report,Appendix 6
+1997-12-29-general,MAATHAI,Wangari Muta Maathai,LPK,eck-1997-report,Appendix 6
+1997-12-29-general,NYOIKE,Kimani wa Nyoike,FORD-P,eck-1997-report,Appendix 6
+1997-12-29-general,MOI,Daniel arap Moi,KANU,eck-1997-report,Appendix 6
+1997-12-29-general,OLUDHE,Stephen Omondi Oludhe,EIP,eck-1997-report,Appendix 6
+1997-12-29-general,ANYONA,George Moseti Anyona,KSC,eck-1997-report,Appendix 6
+1997-12-29-general,WAMWERE,Koigi wa Wamwere,KENDA,eck-1997-report,Appendix 6
+1997-12-29-general,MKANGI,Katama Mkangi,KNC,eck-1997-report,Appendix 6
+1997-12-29-general,OYONDI,Martin Shikuku,FORD-A,eck-1997-report,Appendix 6
+1997-12-29-general,KIBAKI,Mwai Kibaki,DP,eck-1997-report,Appendix 6
+1997-12-29-general,WAMALWA,Michael Christopher Wamalwa,FORD-K,eck-1997-report,Appendix 6
+1997-12-29-general,NGILU,Charity Ngilu,SDP,eck-1997-report,Appendix 6
+2002-12-27-general,kenyatta_kanu,Uhuru Kenyatta,KANU,eck-2002-report,Appendix 5
+2002-12-27-general,kibaki_narc,Mwai Kibaki,NARC,eck-2002-report,Appendix 5
+2002-12-27-general,nyachae_fordp,Simeon Nyachae,FORD-P,eck-2002-report,Appendix 5
+2002-12-27-general,orengo_sdp,James Orengo,SDP,eck-2002-report,Appendix 5
+2002-12-27-general,ngethe_ccu,David Waweru Ng'ethe,CCU,eck-2002-report,Appendix 5
+2007-12-27-general,KIBAKI,Mwai Kibaki,PNU,eck-2007-presidential-results,every constituency page
+2007-12-27-general,KUKUBO,Nixon Jeremiah Kukubo,RPK,eck-2007-presidential-results,every constituency page
+2007-12-27-general,MATIBA,Kenneth Stanley Njindo Matiba,SSA,eck-2007-presidential-results,every constituency page
+2007-12-27-general,MUSYOKA,Stephen Kalonzo Musyoka,ODM-K,eck-2007-presidential-results,every constituency page
+2007-12-27-general,MWANGI,Pius Muiru Mwangi,KPP,eck-2007-presidential-results,every constituency page
+2007-12-27-general,NGACHA,Joseph Karani Ngacha,KPTP,eck-2007-presidential-results,every constituency page
+2007-12-27-general,NGETHE,David Waweru Ng'ethe,CCU,eck-2007-presidential-results,every constituency page
+2007-12-27-general,ODINGA,Raila Amolo Odinga,ODM,eck-2007-presidential-results,every constituency page
+2007-12-27-general,RAJPUT,Nazlin Omar Fazaldin Rajput,WCPK,eck-2007-presidential-results,every constituency page
+2013-03-04-general,DIDA,Mohamed Abduba Dida,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,KARUA,Martha Wangari Karua,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,KENNETH,Peter Kenneth,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,KENYATTA,Uhuru Kenyatta,TNA,iebc-2013-election-data,printed p. 86; party from section 12.1
+2013-03-04-general,KIYIAPI,James Legilisho Kiyiapi,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,MUDAVADI,Musalia Mudavadi,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,MUITE,Paul Kibugi Muite,,iebc-2013-election-data,printed p. 86
+2013-03-04-general,ODINGA,Raila Odinga,,iebc-2013-election-data,printed p. 86
+2017-08-08-general,aukot,John Ekuru Longoggy Aukot,THIRDWAY,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,dida,Mohamed Abduba Dida,ARK,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,jirongo,Shakhalaga Khwa Jirongo,UDP,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,kaluyu,Japheth Kavinga Kaluyu,IND,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,kenyatta,Uhuru Kenyatta,JP,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,mwaura,Michael Wainaina Mwaura,IND,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,nyagah,Joseph William Nthiga Nyagah,IND,iebc-2017-data-report,Table 2 (PDF p. 6)
+2017-08-08-general,odinga,Raila Odinga,ODM,iebc-2017-data-report,Table 2 (PDF p. 6)
+2022-08-09-general,odinga_raila,Raila Odinga,AZIMIO,iebc-2022-candidates-gazette,Gazette Notice 7995 First Schedule (PDF p. 1)
+2022-08-09-general,ruto_william_samoei,William Samoei Ruto,UDA,iebc-2022-candidates-gazette,Gazette Notice 7995 First Schedule (PDF p. 1)
+2022-08-09-general,waihiga_david_mwaure,David Mwaure Waihiga,AGANO,iebc-2022-candidates-gazette,Gazette Notice 7995 First Schedule (PDF p. 2)
+2022-08-09-general,wajackoyah_george_luchiri,George Luchiri Wajackoyah,RPK,iebc-2022-candidates-gazette,Gazette Notice 7995 First Schedule (PDF p. 2)
+2017-10-26-fresh-presidential,John Ekuru Longoggy Aukot,John Ekuru Longoggy Aukot,THIRDWAY,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Mohamed Abduba Dida,Mohamed Abduba Dida,ARK,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Shakhalaga Khwa Jirongo,Shakhalaga Khwa Jirongo,UDP,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Japheth Kavinga Kaluyu,Japheth Kavinga Kaluyu,IND,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Uhuru Kenyatta,Uhuru Kenyatta,JP,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Michael Wainaina Mwaura,Michael Wainaina Mwaura,IND,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Joseph William Nthiga Nyagah,Joseph William Nthiga Nyagah,IND,iebc-2017-data-report,Table 3 (PDF p. 6)
+2017-10-26-fresh-presidential,Raila Odinga,Raila Odinga,ODM,iebc-2017-data-report,Table 3 (PDF p. 6)
+1992-12-29-general,MOI,Daniel arap Moi,,gazette-1993-01-04-president,Kenya Gazette Special Issue of 4 January 1993

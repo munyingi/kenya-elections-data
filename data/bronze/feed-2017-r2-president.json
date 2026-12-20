@@ -1,0 +1,2374 @@
+{
+ "election": {
+  "year": 2017,
+  "type": "fresh_presidential",
+  "round": 2
+ },
+ "seat": "President",
+ "status": "final",
+ "source_document": {
+  "id": "iebc-2017-data-report",
+  "title": "IEBC Data Report of 2017 Elections",
+  "source_org": "IEBC",
+  "doc_type": "Official results compendium",
+  "page_reference": "Section 5.2, printed pp.21-25",
+  "url": "https://www.iebc.or.ke/uploads/resources/siEABKREDq.pdf",
+  "checksum": "sha256:6469ab334994c87932807ab463b638cce7e63ae8204da3f22d696fb65d3c5cb7",
+  "extraction_method": "pdfplumber row regex, pipeline/extract/iebc_2017_fresh_president.py",
+  "context": "Re-run ordered after the Supreme Court nullified the 8 August result. The ODM candidate withdrew and called for a boycott, so the turnout and vote shares here are not comparable with a contested election and must not be read as one."
+ },
+ "contests": [
+  {
+   "unit_code": 1,
+   "unit_level": "county",
+   "registered": 580613,
+   "rejected": 446,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 214
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 393
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 22
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 85
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 78350
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 26
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 42
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1332
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 2,
+   "unit_level": "county",
+   "registered": 281102,
+   "rejected": 263,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 110
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 176
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 26
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 56
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 30750
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 30
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 64
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1873
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 3,
+   "unit_level": "county",
+   "registered": 508266,
+   "rejected": 441,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 198
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 175
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 44
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 74
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 38475
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 45
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 40
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 3071
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 4,
+   "unit_level": "county",
+   "registered": 118338,
+   "rejected": 106,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 26
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 167
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 6
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 86
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 25112
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 6
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 30
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 701
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 5,
+   "unit_level": "county",
+   "registered": 69793,
+   "rejected": 376,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 41
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 142
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 17
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 26
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 22213
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 86
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 26
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 522
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 6,
+   "unit_level": "county",
+   "registered": 155926,
+   "rejected": 214,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 171
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 108
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 34
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 44
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 24034
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 23
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 55
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1408
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 7,
+   "unit_level": "county",
+   "registered": 163375,
+   "rejected": 96,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 20
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 383
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 3
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 9
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 37805
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 9
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 17
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 457
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 8,
+   "unit_level": "county",
+   "registered": 162912,
+   "rejected": 68,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 26
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 339
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 7
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 11
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 30647
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 13
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 13
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 427
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 9,
+   "unit_level": "county",
+   "registered": 175650,
+   "rejected": 30,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 11
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 265
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 18
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 81
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 23869
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 194
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 9
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 387
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 10,
+   "unit_level": "county",
+   "registered": 141730,
+   "rejected": 67,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 86
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 191
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 9
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 4
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 44491
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 58
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 17
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 676
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 11,
+   "unit_level": "county",
+   "registered": 75355,
+   "rejected": 114,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 346
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 198
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 6
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 14
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 19160
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 9
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 16
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 382
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 12,
+   "unit_level": "county",
+   "registered": 702776,
+   "rejected": 1326,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 874
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 577
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 242
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 397
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 440630
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 254
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 360
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 3038
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 13,
+   "unit_level": "county",
+   "registered": 213156,
+   "rejected": 328,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 215
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 121
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 75
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 131
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 142187
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 67
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 123
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 749
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 14,
+   "unit_level": "county",
+   "registered": 309731,
+   "rejected": 901,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 307
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 153
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 96
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 177
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 215518
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 109
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 407
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1153
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 15,
+   "unit_level": "county",
+   "registered": 474563,
+   "rejected": 425,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 212
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 93
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 57
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 287
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 46300
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 102
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 101
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 3218
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 16,
+   "unit_level": "county",
+   "registered": 620363,
+   "rejected": 710,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 300
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 216
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 48
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 222
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 63669
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 63
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 124
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2476
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 17,
+   "unit_level": "county",
+   "registered": 423434,
+   "rejected": 224,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 90
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 61
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 17
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 85
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 18146
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 19
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 58
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 933
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 18,
+   "unit_level": "county",
+   "registered": 335696,
+   "rejected": 380,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 158
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 80
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 39
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 146
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 280055
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 81
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 82
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 316
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 19,
+   "unit_level": "county",
+   "registered": 457197,
+   "rejected": 580,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 286
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 191
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 74
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 900
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 382213
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 109
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 131
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 596
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 20,
+   "unit_level": "county",
+   "registered": 349970,
+   "rejected": 624,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 218
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 118
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 65
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 179
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 293373
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 87
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 155
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 424
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 21,
+   "unit_level": "county",
+   "registered": 587222,
+   "rejected": 1109,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 311
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 166
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 90
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 730
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 496567
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 168
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 177
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 846
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 22,
+   "unit_level": "county",
+   "registered": 1181076,
+   "rejected": 3997,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 1940
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 1552
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 381
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 758
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 915878
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 1151
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 464
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 4704
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 23,
+   "unit_level": "county",
+   "registered": 191435,
+   "rejected": 93,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 660
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 13
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 7
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 17
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 42208
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 10
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 44
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2456
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 24,
+   "unit_level": "county",
+   "registered": 180241,
+   "rejected": 138,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 138
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 51
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 15
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 51
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 76804
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 276
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 92
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1868
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 25,
+   "unit_level": "county",
+   "registered": 82794,
+   "rejected": 58,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 604
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 32
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 110
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 10
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 26299
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 8
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 46
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2009
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 26,
+   "unit_level": "county",
+   "registered": 339715,
+   "rejected": 646,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 433
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 121
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 69
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 99
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 93775
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 82
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 121
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1565
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 27,
+   "unit_level": "county",
+   "registered": 450159,
+   "rejected": 1753,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 935
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 551
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 181
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 239
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 263098
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 125
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 205
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2036
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 28,
+   "unit_level": "county",
+   "registered": 180679,
+   "rejected": 627,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 182
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 95
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 30
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 97
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 126667
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 51
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 40
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 461
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 29,
+   "unit_level": "county",
+   "registered": 346102,
+   "rejected": 1168,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 523
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 302
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 135
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 179
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 227979
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 124
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 169
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1178
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 30,
+   "unit_level": "county",
+   "registered": 232311,
+   "rejected": 657,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 583
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 199
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 36
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 96
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 150432
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 67
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 68
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 837
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 31,
+   "unit_level": "county",
+   "registered": 246693,
+   "rejected": 571,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 754
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 188
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 39
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 93
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 170615
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 546
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 61
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 827
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 32,
+   "unit_level": "county",
+   "registered": 949971,
+   "rejected": 6749,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 3118
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 1813
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 513
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 699
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 638721
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 411
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 428
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 5314
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 33,
+   "unit_level": "county",
+   "registered": 341761,
+   "rejected": 413,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 320
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 146
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 44
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 116
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 126930
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 90
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 93
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1257
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 34,
+   "unit_level": "county",
+   "registered": 411267,
+   "rejected": 669,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 573
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 370
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 48
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 114
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 168299
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 57
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 73
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1825
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 35,
+   "unit_level": "county",
+   "registered": 375691,
+   "rejected": 986,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 644
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 373
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 121
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 221
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 270927
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 133
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 170
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1312
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 36,
+   "unit_level": "county",
+   "registered": 322024,
+   "rejected": 786,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 614
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 357
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 112
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 232
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 223097
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 128
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 182
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2024
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 37,
+   "unit_level": "county",
+   "registered": 743929,
+   "rejected": 755,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 210
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 139
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 159
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 76
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 41003
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 68
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 115
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2166
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 38,
+   "unit_level": "county",
+   "registered": 272415,
+   "rejected": 248,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 80
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 42
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 38
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 35
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 9847
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 25
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 40
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 477
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 39,
+   "unit_level": "county",
+   "registered": 559866,
+   "rejected": 853,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 403
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 188
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 157
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 167
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 95835
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 128
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 183
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 3776
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 40,
+   "unit_level": "county",
+   "registered": 351087,
+   "rejected": 250,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 71
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 43
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 28
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 116
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 22592
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 19
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 49
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 636
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 41,
+   "unit_level": "county",
+   "registered": 457957,
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 0
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 0
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 0
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 0
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 0
+    }
+   ],
+   "no_poll": true
+  },
+  {
+   "unit_code": 42,
+   "unit_level": "county",
+   "registered": 539597,
+   "rejected": 5,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 2
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 1
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 0
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 886
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 3
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 7
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 43,
+   "unit_level": "county",
+   "registered": 476932,
+   "rejected": 0,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 0
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 0
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 0
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 0
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 0
+    }
+   ],
+   "no_poll": true
+  },
+  {
+   "unit_code": 44,
+   "unit_level": "county",
+   "registered": 388696,
+   "rejected": 184,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 85
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 44
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 24
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 30
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 32741
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 16
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 54
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 396
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 45,
+   "unit_level": "county",
+   "registered": 546682,
+   "rejected": 1247,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 648
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 297
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 173
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 270
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 138817
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 159
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 281
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 2985
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 46,
+   "unit_level": "county",
+   "registered": 278853,
+   "rejected": 641,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 384
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 152
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 100
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 148
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 86284
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 98
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 172
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 1528
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 47,
+   "unit_level": "county",
+   "registered": 2251929,
+   "rejected": 5380,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 3190
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 2714
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 317
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 654
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 779299
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 675
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 353
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 6579
+    }
+   ],
+   "no_poll": null
+  },
+  {
+   "unit_code": 0,
+   "unit_level": "diaspora",
+   "registered": 4393,
+   "rejected": 11,
+   "candidates": [
+    {
+     "person": "John Ekuru Longoggy Aukot",
+     "party": "THIRDWAY",
+     "votes": 19
+    },
+    {
+     "person": "Mohamed Abduba Dida",
+     "party": "ARK",
+     "votes": 11
+    },
+    {
+     "person": "Shakhalaga Khwa Jirongo",
+     "party": "UDP",
+     "votes": 0
+    },
+    {
+     "person": "Japheth Kavinga Kaluyu",
+     "party": "IND",
+     "votes": 0
+    },
+    {
+     "person": "Uhuru Kenyatta",
+     "party": "JP",
+     "votes": 1298
+    },
+    {
+     "person": "Michael Wainaina Mwaura",
+     "party": "IND",
+     "votes": 2
+    },
+    {
+     "person": "Joseph William Nthiga Nyagah",
+     "party": "IND",
+     "votes": 1
+    },
+    {
+     "person": "Raila Odinga",
+     "party": "ODM",
+     "votes": 20
+    }
+   ],
+   "no_poll": null
+  }
+ ]
+}

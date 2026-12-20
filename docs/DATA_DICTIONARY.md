@@ -1,0 +1,200 @@
+# Data dictionary
+
+Every table is in `data/gold/` as CSV (UTF-8, comma separated, header row) and Parquet.
+Row counts and SHA-256 checksums are in `data/gold/manifest.json`.
+
+## elections
+
+One row per election held in the data. 8 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | Key used in every other table: date and type, for example 2017-08-08-general. |
+| `election_date` | Polling day. |
+| `election_type` | general or fresh presidential. |
+| `offices_held` | Offices with results in this repository, separated by semicolons. |
+| `status` | final, disputed, or president nullified. |
+| `note` | What a reader must know before using the figures. |
+
+## counties
+
+The 47 counties, from the 2022 certified register (Gazette Notice 7290). 47 rows.
+
+| Column | Meaning |
+|---|---|
+| `county_code` | IEBC county code, 1 to 47. |
+| `county_name` | Usual spelling (Nairobi, Tharaka-Nithi, Elgeyo-Marakwet, Taita-Taveta). |
+| `county_name_as_printed` | Spelling in Gazette Notice 7290. |
+
+## constituencies
+
+The 290 constituencies of the 2012 boundaries, used in 2013, 2017 and 2022. 290 rows.
+
+| Column | Meaning |
+|---|---|
+| `constituency_code` | IEBC constituency code, 1 to 290. |
+| `constituency_name` | Name as printed in Gazette Notice 7290. |
+| `county_code` | County the constituency is in. |
+
+## wards
+
+The 1,450 county assembly wards of 2022. 1,450 rows.
+
+| Column | Meaning |
+|---|---|
+| `ward_code` | IEBC ward code, 1 to 1450. |
+| `ward_name` | Name as printed in Gazette Notice 7290. |
+| `constituency_code` | Constituency the ward is in. |
+| `county_code` | County the ward is in. |
+
+## constituencies_1997_2007
+
+The 210 constituencies used from 1997 to 2007. Their codes and boundaries do not match today's. 210 rows.
+
+| Column | Meaning |
+|---|---|
+| `constituency_code` | ECK code, 1 to 210. |
+| `name_1997` | Name as printed in the ECK 1997 report. |
+| `province` | Province, from the ECK's own grouping of codes. |
+| `name_2007` | Name as printed on the ECK 2007 results sheets. |
+
+## register_2022
+
+Registered voters for the 2022 election at every level printed in Gazette Notice 7290. 1,920 rows.
+
+| Column | Meaning |
+|---|---|
+| `unit_level` | county, constituency, ward, prison_polling_station or diaspora_polling_station. |
+| `unit_code` | Code of the unit (polling station codes are 15 digits). |
+| `unit_name` | Name as printed; for diaspora stations, the country. |
+| `county_code` | County, where the unit is in one. |
+| `constituency_code` | Constituency, for wards. |
+| `registered` | Registered voters. |
+| `source_id` | Document in sources/sources.json. |
+| `source_page` | PDF page. |
+
+## results
+
+Votes for every candidate in every unit: one row per candidate per unit per office per election. 15,794 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | See elections. |
+| `office` | president, governor, senator, woman_rep or mp. |
+| `unit_level` | county, constituency, province, constituency_1997_2007 or diaspora. |
+| `unit_code` | County or constituency code at that level; province code 1 to 8; 0 for the diaspora. |
+| `unit_name` | Name of the unit. |
+| `county_code` | County, where the unit is in one (2013 onwards). |
+| `candidate` | Cleaned name. Presidential candidates use the full name from the candidate list. |
+| `candidate_as_printed` | Name exactly as extracted, where cleaning changed or could change it. |
+| `party` | Cleaned party label: the abbreviation where the source gives one, else the full name. Empty when it could not be resolved. |
+| `party_as_printed` | Party exactly as extracted. |
+| `party_rule` | Which cleaning rule set the party (see party_aliases). |
+| `votes` | Votes as printed. |
+| `source_id` | Document in sources/sources.json. |
+| `source_page` | Page or section in that document. |
+| `quality_flags` | Every cleaning rule applied to this row. |
+
+## result_units
+
+One row per unit per office per election: totals and whether the source adds up. 1,966 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | See elections. |
+| `office` | See results. |
+| `unit_level` | See results. |
+| `unit_code` | See results. |
+| `unit_name` | See results. |
+| `county_code` | See results. |
+| `registered` | Registered voters as printed with the results (empty where the source prints none). |
+| `votes_cast` | Votes cast as printed, or valid plus rejected where the source prints those two. |
+| `rejected` | Rejected ballots as printed. |
+| `valid_printed` | Valid votes as printed. |
+| `valid_sum_of_candidates` | Sum of the candidates' votes in results. |
+| `status` | adds up; form does not add up; sheet does not add up; votes only; no poll held; blank on the form; blank sheet; no page in the ECK file. |
+| `source_id` | Document in sources/sources.json. |
+| `source_page` | Page or section. |
+| `note` | Anything specific to this unit. |
+
+## winners
+
+Who was elected in each county and constituency: governors, senators, woman reps and MPs in 2013, 2017 and 2022. 1,292 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | See elections. |
+| `office` | governor, senator, woman_rep or mp. |
+| `unit_level` | county or constituency. |
+| `unit_code` | Code. |
+| `unit_name` | Name. |
+| `county_code` | County. |
+| `winner` | Name. 2022: as printed in the gazette, surname first; for governors the governor's and deputy's names together. 2013 MPs: full name from Gazette Notice 3159. |
+| `party` | Cleaned party label. |
+| `party_as_printed` | Party as printed. |
+| `votes` | Winner's votes. |
+| `declared` | 2022 only: when declared. |
+| `elected_unopposed` | True where there was one candidate. |
+| `method` | How the winner is known: a gazette notice, or most votes in the results table. |
+| `source_id` | Document in sources/sources.json. |
+| `line_as_printed` | 2022 only: the gazette line, unchanged. |
+| `quality_flags` | Cleaning rules applied. |
+| `winner_in_results_table` | 2013 MPs only: the name as extracted from the results table. |
+
+## national_president
+
+National presidential results, 1992 to 2022, each with the basis of the figure. 61 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | See elections. |
+| `candidate` | Name. |
+| `party` | Party label. |
+| `votes` | Votes. |
+| `share_pct` | Share of valid votes, percent, two decimals. |
+| `valid` | Valid votes. |
+| `rejected` | Rejected ballots. |
+| `votes_cast` | Votes cast. |
+| `registered` | Registered voters. |
+| `basis` | printed national total; sum of constituency rows; declared, as quoted by IREC; sum of the ECK constituency sheets; winner as declared in the Kenya Gazette. |
+| `source_id` | Document in sources/sources.json. |
+| `source_page` | Page or section. |
+| `note` | Context. |
+
+## seats_by_party
+
+Seats won by each party. 183 rows.
+
+| Column | Meaning |
+|---|---|
+| `election_id` | See elections. |
+| `office` | Office. |
+| `scope` | national, or a province for 1997. |
+| `party` | Party label. |
+| `method` | printed table, or counted from winners. |
+| `seats` | Seats. |
+| `source_id` | Document(s). |
+| `source_page` | Page or table, for printed tables. |
+
+## party_aliases
+
+The party-label cleaning rules: every printed label that was changed, and what it became. 48 rows.
+
+| Column | Meaning |
+|---|---|
+| `party_as_printed` | Label as printed. |
+| `party` | Label used (empty: left unresolved). |
+| `rule` | Why. |
+
+## quality_flags
+
+Every known defect in the sources and every cleaning step, one row each. 335 rows.
+
+| Column | Meaning |
+|---|---|
+| `table` | Gold table the issue concerns. |
+| `election_id` | Election. |
+| `record` | Which record. |
+| `issue` | What is wrong or was changed. |
+| `handling` | What this repository does about it. |
+| `source_id` | Document. |

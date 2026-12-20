@@ -1,0 +1,211 @@
+constituency_code,name_1997,province,name_2007
+1,Makadara,Nairobi,Makadara
+2,Kamukunji,Nairobi,Kamukunji
+3,Starehe,Nairobi,Starehe
+4,Langata,Nairobi,Langata
+5,Dagoretti,Nairobi,Dagoretti
+6,Westlands,Nairobi,Westlands
+7,Kasarani,Nairobi,Kasarani
+8,Embakasi,Nairobi,Embakasi
+9,Changamwe,Coast,Changamwe
+10,Kisauni,Coast,Kisauni
+11,Likoni,Coast,Likoni
+12,Mvita,Coast,Mvita
+13,Msambweni,Coast,Msambweni
+14,Matuga,Coast,Matuga
+15,Kinango,Coast,Kinango
+16,Bahari,Coast,Bahari
+17,Kaloleni,Coast,Kaloleni
+18,Ganze,Coast,Ganze
+19,Malindi,Coast,Malindi
+20,Magarini,Coast,Magarini
+21,Garsen,Coast,Garsen
+22,Galole,Coast,Galole
+23,Bura,Coast,Bura
+24,Lamu East,Coast,Lamu East
+25,Lamu West,Coast,Lamu West
+26,Taveta,Coast,Taveta
+27,Wundanyi,Coast,Wundanyi
+28,Mwatate,Coast,Mwatate
+29,Voi,Coast,Voi
+30,Dujis,North Eastern,Dujis
+31,Lagdera,North Eastern,Lagdera
+32,Fafi,North Eastern,Fafi
+33,Ijara,North Eastern,Ijara
+34,Wajir North,North Eastern,Wajir North
+35,Wajir West,North Eastern,Wajir West
+36,Wajir East,North Eastern,Wajir East
+37,Wajir South,North Eastern,Wajir South
+38,Mandera West,North Eastern,Mandera West
+39,Mandera Central,North Eastern,Mandera Central
+40,Mandera East,North Eastern,Mandera East
+41,Moyale,Eastern,Moyale
+42,North Horr,Eastern,North Horr
+43,Saku,Eastern,Saku
+44,Laisamis,Eastern,Laisamis
+45,Isiolo North,Eastern,Isiolo North
+46,Isiolo South,Eastern,Isiolo South
+47,Igembe,Eastern,Igembe South
+48,Ntonyiri,Eastern,Igembe North
+49,Tigania West,Eastern,Tigania West
+50,Tigania East,Eastern,Tigania East
+51,North Imenti,Eastern,North Imenti
+52,Central Imenti,Eastern,Central Imenti
+53,South Imenti,Eastern,South Imenti
+54,Nithi,Eastern,Nithi
+55,Tharaka,Eastern,Tharaka
+56,Manyatta,Eastern,Manyatta
+57,Runyenjes,Eastern,Runyenjes
+58,Gachoka,Eastern,Gachoka
+59,Siakago,Eastern,Siakago
+60,Mwingi North,Eastern,Mwingi North
+61,Mwingi South,Eastern,Mwingi South
+62,Kitui West,Eastern,Kitui West
+63,Kitui Central,Eastern,Kitui Central
+64,Mutito,Eastern,Mutito
+65,Kitu! South,Eastern,Kitui South
+66,Masinga,Eastern,Masinga
+67,Yatta,Eastern,Yatta
+68,Kangundo,Eastern,Kangundo
+69,Kathiani,Eastern,Kathiani
+70,Machakos Town,Eastern,Machakos Town
+71,Mwala,Eastern,Mwala
+72,Mbooni,Eastern,Mbooni
+73,Kilome,Eastern,Kilome
+74,Kaiti,Eastern,Kaiti
+75,Makueni,Eastern,Makueni
+76,Kibwezi,Eastern,Kibwezi
+77,Kinangop,Central,Kinangop
+78,Kipipiri,Central,Kipipiri
+79,Ol Kalou,Central,Ol Kalou
+80,Ndaragwa,Central,Ndaragwa
+81,Tetu,Central,Tetu
+82,Kieni,Central,Kieni
+83,Mathira,Central,Mathira
+84,Othaya,Central,Othaya
+85,Mukurweini,Central,Mukurweini
+86,Nyeri Town,Central,Nyeri Town
+87,Mwea,Central,Mwea
+88,Gichugu,Central,Gichugu
+89,Ndia,Central,Ndia
+90,Kerugoya/Kutus,Central,Kirinyaga Central
+91,Kangema,Central,Kangema
+92,Mathioya,Central,Mathioya
+93,Kiharu,Central,Kiharu
+94,Kigumo,Central,Kigumo
+95,Maragwa,Central,Maragwa
+96,Kandara,Central,Kandara
+97,Gatanga,Central,Gatanga
+98,Gatundu South,Central,Gatundu South
+99,Gatundu North,Central,Gatundu North
+100,Juja,Central,Juja
+101,Githunguri,Central,Githunguri
+102,Kiambaa,Central,Kiambaa
+103,Kabete,Central,Kikuyu
+104,Limuru,Central,Limuru
+105,Lari,Central,Lari
+106,Turkana North,Rift Valley,Turkana North
+107,Turkana Central,Rift Valley,Turkana Central
+108,Turkana South,Rift Valley,Turkana South
+109,Kacheliba,Rift Valley,Kacheliba
+110,Kapenguria,Rift Valley,Kapenguria
+111,Sigor,Rift Valley,Sigor
+112,Samburu West,Rift Valley,Samburu West
+113,Samburu East,Rift Valley,Samburu East
+114,Kwanza,Rift Valley,Kwanza
+115,Saboti,Rift Valley,Saboti
+116,Cherangany,Rift Valley,Cherangany
+117,Eldoret North,Rift Valley,Eldoret North
+118,Eldoret East,Rift Valley,Eldoret East
+119,Eldoret South,Rift Valley,Eldoret South
+120,Marakwet East,Rift Valley,Marakwet East
+121,Marakwet West,Rift Valley,Marakwet West
+122,Keiyo North,Rift Valley,Keiyo North
+123,Keiyo South,Rift Valley,Keiyo South
+124,Mosop,Rift Valley,Mosop
+125,Aldai,Rift Valley,Aldai
+126,Emgwen,Rift Valley,Emgwen
+127,Tinderet,Rift Valley,Tinderet
+128,Baringo East,Rift Valley,Baringo East
+129,Baringo North,Rift Valley,Baringo North
+130,Baringo Central,Rift Valley,Baringo Central
+131,Mogotio,Rift Valley,Mogotio
+132,Eldama Ravine,Rift Valley,Eldama Ravine
+133,Laikipia West,Rift Valley,Laikipia West
+134,Laikipia East,Rift Valley,Laikipia East
+135,Naivasha,Rift Valley,Naivasha
+136,Nakuru Town,Rift Valley,Nakuru Town
+137,Kuresoi,Rift Valley,Kuresoi
+138,Molo,Rift Valley,Molo
+139,Rongai,Rift Valley,Rongai
+140,Subukia,Rift Valley,Subukia
+141,Kilgoris,Rift Valley,Kilgoris
+142,Narok North,Rift Valley,Narok North
+143,Narok South,Rift Valley,Narok South
+144,Kajiado North,Rift Valley,Kajiado North
+145,Kajiado Central,Rift Valley,Kajiado Central
+146,Kajiado South,Rift Valley,Loitokitok
+147,Bomet,Rift Valley,Bomet
+148,Chepalungu,Rift Valley,Chepalungu
+149,Sotik,Rift Valley,Sotik
+150,Konoin,Rift Valley,Konoin
+151,Bureti,Rift Valley,Buret
+152,Belgut,Rift Valley,Belgut
+153,Ainamoi,Rift Valley,Ainamoi
+154,Kipkelion,Rift Valley,Kipkelion
+155,Malava,Western,Malava
+156,Lugari,Western,Lugari
+157,Mumias,Western,Mumias
+158,Matungu,Western,Matungu
+159,Lurambi,Western,Lurambi
+160,Shinyalu,Western,Shinyalu
+161,Ikolomani,Western,Ikolomani
+162,Butere,Western,Butere
+163,Khwisero,Western,Khwisero
+164,Emuhaya,Western,Emuhaya
+165,Sabatia,Western,Sabatia
+166,Vihiga,Western,Vihiga
+167,Hamisi,Western,Hamisi
+168,Mt. Elgon,Western,Mt. Elgon
+169,Kimilili,Western,Kimilili
+170,Webuye,Western,Webuye
+171,Sirisia,Western,Sirisia
+172,Kanouyi,Western,Kanduyi
+173,Bumula,Western,Bumula
+174,Amagoro,Western,Amagoro
+175,Nambale,Western,Nambale
+176,Butula,Western,Butula
+177,Funyula,Western,Funyula
+178,Budalangi,Western,Budalangi
+179,Ugenya,Nyanza,Ugenya
+180,Alego,Nyanza,Alego
+181,Gem,Nyanza,Gem
+182,Bondo,Nyanza,Bondo
+183,Rarieda,Nyanza,Rarieda
+184,Kisumu Town East,Nyanza,Kisumu Town East
+185,Kisumu Town West,Nyanza,Kisumu Town West
+186,Kisumu Rural,Nyanza,Kisumu Rural
+187,Nyando,Nyanza,Nyando
+188,Muhoroni,Nyanza,Muhoroni
+189,Nyakach,Nyanza,Nyakach
+190,Kasipul-Kabondo,Nyanza,Kasipul-Kabondo
+191,Karachuonyo,Nyanza,Karachuonyo
+192,Rangwe,Nyanza,Rangwe
+193,Ndhiwa,Nyanza,Ndhiwa
+194,Rongo,Nyanza,Rongo
+195,Migori,Nyanza,Migori
+196,Uriri,Nyanza,Uriri
+197,Nyatike,Nyanza,Nyatike
+198,Mbita,Nyanza,Mbita
+199,Gwasi,Nyanza,Gwassi
+200,Kuria,Nyanza,Kuria
+201,Bonchari,Nyanza,Bonchari
+202,South Mugirango,Nyanza,South Mugirango
+203,Bomachoge,Nyanza,Bomachoge
+204,Bobasi,Nyanza,Bobasi
+205,Nyaribari Masaba,Nyanza,Nyaribari Masaba
+206,Nyaribari Chache,Nyanza,Nyaribari Chache
+207,Kitutu Chache,Nyanza,Kitutu Chache
+208,Kitutu Masaba,Nyanza,Kitutu Masaba
+209,West Mugirango,Nyanza,West Mugirango
+210,North Mugirango,Nyanza,North Mugirango

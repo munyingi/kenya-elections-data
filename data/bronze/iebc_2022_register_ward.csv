@@ -1,0 +1,1451 @@
+source_id,page,county_code,county_name,constituency_code,constituency_name,ward_code,ward_name,registered
+iebc-2022-register-gazette,1,001,Mombasa,001,Changamwe,0001,Port Reitz,17817
+iebc-2022-register-gazette,1,001,Mombasa,001,Changamwe,0002,Kipevu,16132
+iebc-2022-register-gazette,1,001,Mombasa,001,Changamwe,0003,Airport,18557
+iebc-2022-register-gazette,1,001,Mombasa,001,Changamwe,0004,Changamwe,18182
+iebc-2022-register-gazette,1,001,Mombasa,001,Changamwe,0005,Chaani,22873
+iebc-2022-register-gazette,1,001,Mombasa,002,Jomvu,0006,Jomvu Kuu,24243
+iebc-2022-register-gazette,1,001,Mombasa,002,Jomvu,0007,Miritini,18048
+iebc-2022-register-gazette,1,001,Mombasa,002,Jomvu,0008,Mikindani,32794
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0009,Mjambere,22692
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0010,Junda,25602
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0011,Bamburi,20470
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0012,Mwakirunge,6423
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0013,Mtopanga,19474
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0014,Magogoni,15105
+iebc-2022-register-gazette,1,001,Mombasa,003,Kisauni,0015,Shanzu,25510
+iebc-2022-register-gazette,1,001,Mombasa,004,Nyali,0016,Frere Town,24849
+iebc-2022-register-gazette,1,001,Mombasa,004,Nyali,0017,Ziwa la Ng’ombe,23296
+iebc-2022-register-gazette,1,001,Mombasa,004,Nyali,0018,Mkomani,24154
+iebc-2022-register-gazette,1,001,Mombasa,004,Nyali,0019,Kongowea,28846
+iebc-2022-register-gazette,1,001,Mombasa,004,Nyali,0020,Kadzandani,23108
+iebc-2022-register-gazette,2,001,Mombasa,005,Likoni,0021,Mtongwe,13937
+iebc-2022-register-gazette,2,001,Mombasa,005,Likoni,0022,Shika Adabu,15437
+iebc-2022-register-gazette,2,001,Mombasa,005,Likoni,0023,Bofu,18188
+iebc-2022-register-gazette,2,001,Mombasa,005,Likoni,0024,Likoni,13273
+iebc-2022-register-gazette,2,001,Mombasa,005,Likoni,0025,Timbwani,33929
+iebc-2022-register-gazette,2,001,Mombasa,006,Mvita,0026,Mji Wa Kale/Makadara,22341
+iebc-2022-register-gazette,2,001,Mombasa,006,Mvita,0027,Tudor,22926
+iebc-2022-register-gazette,2,001,Mombasa,006,Mvita,0028,Tononoka,23379
+iebc-2022-register-gazette,2,001,Mombasa,006,Mvita,0029,Shimanzi/Ganjoni,18556
+iebc-2022-register-gazette,2,001,Mombasa,006,Mvita,0030,Majengo,31772
+iebc-2022-register-gazette,2,002,Kwale,007,Msambweni,0031,Gombato Bongwe,20551
+iebc-2022-register-gazette,2,002,Kwale,007,Msambweni,0032,Ukunda,24331
+iebc-2022-register-gazette,2,002,Kwale,007,Msambweni,0033,Kinondo,13463
+iebc-2022-register-gazette,2,002,Kwale,007,Msambweni,0034,Ramisi,23916
+iebc-2022-register-gazette,2,002,Kwale,008,Lungalunga,0035,Pongwe/Kikoneni,18833
+iebc-2022-register-gazette,2,002,Kwale,008,Lungalunga,0036,Dzombo,14688
+iebc-2022-register-gazette,2,002,Kwale,008,Lungalunga,0037,Mwereni,15589
+iebc-2022-register-gazette,2,002,Kwale,008,Lungalunga,0038,Vanga,15744
+iebc-2022-register-gazette,2,002,Kwale,009,Matuga,0039,Tsimba Golini,20453
+iebc-2022-register-gazette,2,002,Kwale,009,Matuga,0040,Waa,20681
+iebc-2022-register-gazette,2,002,Kwale,009,Matuga,0041,Tiwi,11016
+iebc-2022-register-gazette,2,002,Kwale,009,Matuga,0042,Kubo South,12087
+iebc-2022-register-gazette,2,002,Kwale,009,Matuga,0043,Mkongani,18778
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0044,Ndavaya,12743
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0045,Puma,9844
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0046,Kinango,15597
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0047,Mackinnon Road,14214
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0048,Chengoni/Samburu,15037
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0049,Mwavumbo,16243
+iebc-2022-register-gazette,2,002,Kwale,010,Kinango,0050,Kasemeni,14445
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0051,Tezo,14830
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0052,Sokoni,23955
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0053,Kibarani,15655
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0054,Dabaso,13717
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0055,Matsangoni,15168
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0056,Watamu,15341
+iebc-2022-register-gazette,2,003,Kilifi,011,Kilifi North,0057,Mnarani,18076
+iebc-2022-register-gazette,2,003,Kilifi,012,Kilifi South,0058,Junju,15747
+iebc-2022-register-gazette,2,003,Kilifi,012,Kilifi South,0059,Mwarakaya,12714
+iebc-2022-register-gazette,2,003,Kilifi,012,Kilifi South,0060,Shimo La Tewa,32052
+iebc-2022-register-gazette,2,003,Kilifi,012,Kilifi South,0061,Chasimba,14090
+iebc-2022-register-gazette,2,003,Kilifi,012,Kilifi South,0062,Mtepeni,23093
+iebc-2022-register-gazette,2,003,Kilifi,013,Kaloleni,0063,Mariakani,21332
+iebc-2022-register-gazette,2,003,Kilifi,013,Kaloleni,0064,Kayafungo,14897
+iebc-2022-register-gazette,2,003,Kilifi,013,Kaloleni,0065,Kaloleni,25995
+iebc-2022-register-gazette,2,003,Kilifi,013,Kaloleni,0066,Mwanamwinga,10785
+iebc-2022-register-gazette,2,003,Kilifi,014,Rabai,0067,Mwawesa,8793
+iebc-2022-register-gazette,2,003,Kilifi,014,Rabai,0068,Ruruma,12058
+iebc-2022-register-gazette,2,003,Kilifi,014,Rabai,0069,Kambe/Ribe,11119
+iebc-2022-register-gazette,2,003,Kilifi,014,Rabai,0070,Rabai/Kisurutini,27195
+iebc-2022-register-gazette,2,003,Kilifi,015,Ganze,0071,Ganze,16586
+iebc-2022-register-gazette,2,003,Kilifi,015,Ganze,0072,Bamba,18599
+iebc-2022-register-gazette,2,003,Kilifi,015,Ganze,0073,Jaribuni,12782
+iebc-2022-register-gazette,2,003,Kilifi,015,Ganze,0074,Sokoke,19290
+iebc-2022-register-gazette,2,003,Kilifi,016,Malindi,0075,Jilore,10464
+iebc-2022-register-gazette,2,003,Kilifi,016,Malindi,0076,Kakuyuni,8750
+iebc-2022-register-gazette,2,003,Kilifi,016,Malindi,0077,Ganda,18566
+iebc-2022-register-gazette,2,003,Kilifi,016,Malindi,0078,Malindi Town,30570
+iebc-2022-register-gazette,2,003,Kilifi,016,Malindi,0079,Shella,26255
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0080,Marafa,9026
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0081,Magarini,17099
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0082,Gongoni,17685
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0083,Adu,16263
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0084,Garashi,10466
+iebc-2022-register-gazette,2,003,Kilifi,017,Magarini,0085,Sabaki,9589
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0086,Kipini East,7898
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0087,Garsen South,9990
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0088,Kipini West,9180
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0089,Garsen Central,8256
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0090,Garsen West,10999
+iebc-2022-register-gazette,2,004,Tana River,018,Garsen,0091,Garsen North,9130
+iebc-2022-register-gazette,2,004,Tana River,019,Galole,0092,Kinakomba,8318
+iebc-2022-register-gazette,2,004,Tana River,019,Galole,0093,Mikinduni,7570
+iebc-2022-register-gazette,3,004,Tana River,019,Galole,0094,Chewani,14333
+iebc-2022-register-gazette,3,004,Tana River,019,Galole,0095,Wayu,9744
+iebc-2022-register-gazette,3,004,Tana River,020,Bura,0096,Chewele,8109
+iebc-2022-register-gazette,3,004,Tana River,020,Bura,0097,Hirimani,10750
+iebc-2022-register-gazette,3,004,Tana River,020,Bura,0098,Bangale,10129
+iebc-2022-register-gazette,3,004,Tana River,020,Bura,0099,Sala,8806
+iebc-2022-register-gazette,3,004,Tana River,020,Bura,0100,Madogo,7884
+iebc-2022-register-gazette,3,005,Lamu,021,Lamu East,0101,Faza,16515
+iebc-2022-register-gazette,3,005,Lamu,021,Lamu East,0102,Kiunga,4583
+iebc-2022-register-gazette,3,005,Lamu,021,Lamu East,0103,Basuba,949
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0104,Shella,3632
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0105,Mkomani,12571
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0106,Hindi,8533
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0107,Mkunumbi,8866
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0108,Hongwe,5071
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0109,Witu,9697
+iebc-2022-register-gazette,3,005,Lamu,022,Lamu West,0110,Bahari,11036
+iebc-2022-register-gazette,3,006,Taita Taveta,023,Taveta,0111,Chala,9682
+iebc-2022-register-gazette,3,006,Taita Taveta,023,Taveta,0112,Mahoo,6817
+iebc-2022-register-gazette,3,006,Taita Taveta,023,Taveta,0113,Bomani,10441
+iebc-2022-register-gazette,3,006,Taita Taveta,023,Taveta,0114,Mboghoni,8103
+iebc-2022-register-gazette,3,006,Taita Taveta,023,Taveta,0115,Mata,5988
+iebc-2022-register-gazette,3,006,Taita Taveta,024,Wundanyi,0116,Wundanyi/Mbale,12988
+iebc-2022-register-gazette,3,006,Taita Taveta,024,Wundanyi,0117,Werugha,6085
+iebc-2022-register-gazette,3,006,Taita Taveta,024,Wundanyi,0118,Wumingu/Kishushe,8007
+iebc-2022-register-gazette,3,006,Taita Taveta,024,Wundanyi,0119,Mwanda/Mgange,7928
+iebc-2022-register-gazette,3,006,Taita Taveta,025,Mwatate,0120,Rong'e,7080
+iebc-2022-register-gazette,3,006,Taita Taveta,025,Mwatate,0121,Mwatate,10082
+iebc-2022-register-gazette,3,006,Taita Taveta,025,Mwatate,0122,Bura,9937
+iebc-2022-register-gazette,3,006,Taita Taveta,025,Mwatate,0123,Chawia,9208
+iebc-2022-register-gazette,3,006,Taita Taveta,025,Mwatate,0124,Wusi/Kishamba,8104
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0125,Mbololo,15880
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0126,Sagalla,7067
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0127,Kaloleni,17547
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0128,Marungu,6681
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0129,Kasigau,7829
+iebc-2022-register-gazette,3,006,Taita Taveta,026,Voi,0130,Ngolia,6373
+iebc-2022-register-gazette,3,007,Garissa,027,Garissa Township,0131,Waberi,11657
+iebc-2022-register-gazette,3,007,Garissa,027,Garissa Township,0132,Galbet,16698
+iebc-2022-register-gazette,3,007,Garissa,027,Garissa Township,0133,Township,13419
+iebc-2022-register-gazette,3,007,Garissa,027,Garissa Township,0134,Iftin,11479
+iebc-2022-register-gazette,3,007,Garissa,028,Balambala,0135,Balambala,4414
+iebc-2022-register-gazette,3,007,Garissa,028,Balambala,0136,Danyere,3924
+iebc-2022-register-gazette,3,007,Garissa,028,Balambala,0137,Jara Jara,2729
+iebc-2022-register-gazette,3,007,Garissa,028,Balambala,0138,Saka,5413
+iebc-2022-register-gazette,3,007,Garissa,028,Balambala,0139,Sankuri,9605
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0140,Modogashe,6388
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0141,Benane,4463
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0142,Goreale,2438
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0143,Maalimin,5091
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0144,Sabena,3394
+iebc-2022-register-gazette,3,007,Garissa,029,Lagdera,0145,Baraki,5175
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0146,Dertu,3744
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0147,Dadaab,5657
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0148,Labasigale,4331
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0149,Damajale,9760
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0150,Liboi,5362
+iebc-2022-register-gazette,3,007,Garissa,030,Dadaab,0151,Abakaile,9331
+iebc-2022-register-gazette,3,007,Garissa,031,Fafi,0152,Bura,5272
+iebc-2022-register-gazette,3,007,Garissa,031,Fafi,0153,Dekaharia,4740
+iebc-2022-register-gazette,3,007,Garissa,031,Fafi,0154,Jarajila,3123
+iebc-2022-register-gazette,3,007,Garissa,031,Fafi,0155,Fafi,7050
+iebc-2022-register-gazette,3,007,Garissa,031,Fafi,0156,Nanighi,7150
+iebc-2022-register-gazette,3,007,Garissa,032,Ijara,0157,Hulugho,6266
+iebc-2022-register-gazette,3,007,Garissa,032,Ijara,0158,Sangailu,4919
+iebc-2022-register-gazette,3,007,Garissa,032,Ijara,0159,Ijara,7383
+iebc-2022-register-gazette,3,007,Garissa,032,Ijara,0160,Masalani,11098
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0161,Gurar,3885
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0162,Bute,3786
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0163,Korondile,5317
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0164,Malkagufu,4031
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0165,Batalu,6364
+iebc-2022-register-gazette,3,008,Wajir,033,Wajir North,0166,Danaba,7376
+iebc-2022-register-gazette,4,008,Wajir,033,Wajir North,0167,Godoma,3168
+iebc-2022-register-gazette,4,008,Wajir,034,Wajir East,0168,Wagberi,7353
+iebc-2022-register-gazette,4,008,Wajir,034,Wajir East,0169,Township,10065
+iebc-2022-register-gazette,4,008,Wajir,034,Wajir East,0170,Barwago,10302
+iebc-2022-register-gazette,4,008,Wajir,034,Wajir East,0171,Khorof/Harar,8074
+iebc-2022-register-gazette,4,008,Wajir,035,Tarbaj,0172,Elben,3562
+iebc-2022-register-gazette,4,008,Wajir,035,Tarbaj,0173,Sarman,7416
+iebc-2022-register-gazette,4,008,Wajir,035,Tarbaj,0174,Tarbaj,9869
+iebc-2022-register-gazette,4,008,Wajir,035,Tarbaj,0175,Wargadud,4420
+iebc-2022-register-gazette,4,008,Wajir,036,Wajir West,0176,Arbajahan,8593
+iebc-2022-register-gazette,4,008,Wajir,036,Wajir West,0177,Hadado/Athibohol,7818
+iebc-2022-register-gazette,4,008,Wajir,036,Wajir West,0178,Adamasajide,6541
+iebc-2022-register-gazette,4,008,Wajir,036,Wajir West,0179,Ganyure/Wagalla,8382
+iebc-2022-register-gazette,4,008,Wajir,037,Eldas,0180,Eldas,4630
+iebc-2022-register-gazette,4,008,Wajir,037,Eldas,0181,Della,6188
+iebc-2022-register-gazette,4,008,Wajir,037,Eldas,0182,Lakoley South/Basir,3443
+iebc-2022-register-gazette,4,008,Wajir,037,Eldas,0183,Elnur/Tula Tula,9098
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0184,Benane,11797
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0185,Burder,4863
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0186,Dadaja Bulla,5389
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0187,Habasswein,11026
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0188,Lagboghol South,7541
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0189,Ibrahim Ure,6179
+iebc-2022-register-gazette,4,008,Wajir,038,Wajir South,0190,Diif,11282
+iebc-2022-register-gazette,4,009,Mandera,039,Mandera West,0191,Takaba South,6742
+iebc-2022-register-gazette,4,009,Mandera,039,Mandera West,0192,Takaba,5683
+iebc-2022-register-gazette,4,009,Mandera,039,Mandera West,0193,Lagsure,6746
+iebc-2022-register-gazette,4,009,Mandera,039,Mandera West,0194,Dandu,9544
+iebc-2022-register-gazette,4,009,Mandera,039,Mandera West,0195,Gither,8922
+iebc-2022-register-gazette,4,009,Mandera,040,Banissa,0196,Banissa,9898
+iebc-2022-register-gazette,4,009,Mandera,040,Banissa,0197,Derkhale,7068
+iebc-2022-register-gazette,4,009,Mandera,040,Banissa,0198,Guba,1539
+iebc-2022-register-gazette,4,009,Mandera,040,Banissa,0199,Malkamari,6440
+iebc-2022-register-gazette,4,009,Mandera,040,Banissa,0200,Kiliwehiri,7758
+iebc-2022-register-gazette,4,009,Mandera,041,Mandera North,0201,Ashabito,7806
+iebc-2022-register-gazette,4,009,Mandera,041,Mandera North,0202,Guticha,10038
+iebc-2022-register-gazette,4,009,Mandera,041,Mandera North,0203,Morothile,2777
+iebc-2022-register-gazette,4,009,Mandera,041,Mandera North,0204,Rhamu,15408
+iebc-2022-register-gazette,4,009,Mandera,041,Mandera North,0205,Rhamu-Dimtu,9187
+iebc-2022-register-gazette,4,009,Mandera,042,Mandera South,0206,Wargadud,7341
+iebc-2022-register-gazette,4,009,Mandera,042,Mandera South,0207,Kutulo,7123
+iebc-2022-register-gazette,4,009,Mandera,042,Mandera South,0208,Elwak South,6095
+iebc-2022-register-gazette,4,009,Mandera,042,Mandera South,0209,Elwak North,6279
+iebc-2022-register-gazette,4,009,Mandera,042,Mandera South,0210,Shimbir Fatuma,7853
+iebc-2022-register-gazette,4,009,Mandera,043,Mandera East,0211,Arabia,4187
+iebc-2022-register-gazette,4,009,Mandera,043,Mandera East,0212,Township,14790
+iebc-2022-register-gazette,4,009,Mandera,043,Mandera East,0213,Neboi,11840
+iebc-2022-register-gazette,4,009,Mandera,043,Mandera East,0214,Khalalio,11106
+iebc-2022-register-gazette,4,009,Mandera,043,Mandera East,0215,Libehia,6296
+iebc-2022-register-gazette,4,009,Mandera,044,Lafey,0216,Sala,2412
+iebc-2022-register-gazette,4,009,Mandera,044,Lafey,0217,Fino,2786
+iebc-2022-register-gazette,4,009,Mandera,044,Lafey,0218,Lafey,4932
+iebc-2022-register-gazette,4,009,Mandera,044,Lafey,0219,Waranqara,3956
+iebc-2022-register-gazette,4,009,Mandera,044,Lafey,0220,Alango Gof,4478
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0221,Butiye,9614
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0222,Sololo,8376
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0223,Heillu/Manyatta,10431
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0224,Golbo,15692
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0225,Moyale Township,10237
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0226,Uran,7932
+iebc-2022-register-gazette,4,010,Marsabit,045,Moyale,0227,Obbu,4120
+iebc-2022-register-gazette,4,010,Marsabit,046,North Horr,0228,Dukana,8075
+iebc-2022-register-gazette,4,010,Marsabit,046,North Horr,0229,Maikona,9865
+iebc-2022-register-gazette,4,010,Marsabit,046,North Horr,0230,Turbi,6677
+iebc-2022-register-gazette,4,010,Marsabit,046,North Horr,0231,North Horr,8547
+iebc-2022-register-gazette,4,010,Marsabit,046,North Horr,0232,Illeret,3691
+iebc-2022-register-gazette,4,010,Marsabit,047,Saku,0233,Sagante/Jaldesa,9027
+iebc-2022-register-gazette,4,010,Marsabit,047,Saku,0234,Karare,4723
+iebc-2022-register-gazette,4,010,Marsabit,047,Saku,0235,Marsabit Central,16459
+iebc-2022-register-gazette,4,010,Marsabit,048,Laisamis,0236,Loiyangalani,7669
+iebc-2022-register-gazette,4,010,Marsabit,048,Laisamis,0237,Kargi/South Horr,5327
+iebc-2022-register-gazette,4,010,Marsabit,048,Laisamis,0238,Korr/Ngurunit,9392
+iebc-2022-register-gazette,4,010,Marsabit,048,Laisamis,0239,Logo Logo,4133
+iebc-2022-register-gazette,5,010,Marsabit,048,Laisamis,0240,Laisamis,6925
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0241,Wabera,15034
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0242,Bulla Pesa,15125
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0243,Chari,4486
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0244,Cherab,8065
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0245,Ngare Mara,5434
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0246,Burat,13195
+iebc-2022-register-gazette,5,011,Isiolo,049,Isiolo North,0247,Oldo/Nyiro,5984
+iebc-2022-register-gazette,5,011,Isiolo,050,Isiolo South,0248,Garbatulla,7238
+iebc-2022-register-gazette,5,011,Isiolo,050,Isiolo South,0249,Kinna,8885
+iebc-2022-register-gazette,5,011,Isiolo,050,Isiolo South,0250,Sericho,6058
+iebc-2022-register-gazette,5,012,Meru,051,Igembe South,0251,Maua,17213
+iebc-2022-register-gazette,5,012,Meru,051,Igembe South,0252,Kiegoi/Antubochiu,16514
+iebc-2022-register-gazette,5,012,Meru,051,Igembe South,0253,Athiru Gaiti,14443
+iebc-2022-register-gazette,5,012,Meru,051,Igembe South,0254,Akachiu,14371
+iebc-2022-register-gazette,5,012,Meru,051,Igembe South,0255,Kanuni,14585
+iebc-2022-register-gazette,5,012,Meru,052,Igembe Central,0256,Akirang'ondu,15637
+iebc-2022-register-gazette,5,012,Meru,052,Igembe Central,0257,Athiru Ruujine,19920
+iebc-2022-register-gazette,5,012,Meru,052,Igembe Central,0258,Igembe East,19964
+iebc-2022-register-gazette,5,012,Meru,052,Igembe Central,0259,Njia,21810
+iebc-2022-register-gazette,5,012,Meru,052,Igembe Central,0260,Kangeta,16103
+iebc-2022-register-gazette,5,012,Meru,053,Igembe North,0261,Antuambui,17113
+iebc-2022-register-gazette,5,012,Meru,053,Igembe North,0262,Ntunene,11829
+iebc-2022-register-gazette,5,012,Meru,053,Igembe North,0263,Antubetwe Kiongo,15108
+iebc-2022-register-gazette,5,012,Meru,053,Igembe North,0264,Naathu,13879
+iebc-2022-register-gazette,5,012,Meru,053,Igembe North,0265,Amwathi,19121
+iebc-2022-register-gazette,5,012,Meru,054,Tigania West,0266,Athwana,9123
+iebc-2022-register-gazette,5,012,Meru,054,Tigania West,0267,Akithii,16709
+iebc-2022-register-gazette,5,012,Meru,054,Tigania West,0268,Kianjai,21037
+iebc-2022-register-gazette,5,012,Meru,054,Tigania West,0269,Nkomo,13030
+iebc-2022-register-gazette,5,012,Meru,054,Tigania West,0270,Mbeu,10384
+iebc-2022-register-gazette,5,012,Meru,055,Tigania East,0271,Thangatha,21025
+iebc-2022-register-gazette,5,012,Meru,055,Tigania East,0272,Mikinduri,18246
+iebc-2022-register-gazette,5,012,Meru,055,Tigania East,0273,Kiguchwa,11544
+iebc-2022-register-gazette,5,012,Meru,055,Tigania East,0274,Muthara,19902
+iebc-2022-register-gazette,5,012,Meru,055,Tigania East,0275,Karama,12810
+iebc-2022-register-gazette,5,012,Meru,056,North Imenti,0276,Municipality,23655
+iebc-2022-register-gazette,5,012,Meru,056,North Imenti,0277,Ntima East,14904
+iebc-2022-register-gazette,5,012,Meru,056,North Imenti,0278,Ntima West,19161
+iebc-2022-register-gazette,5,012,Meru,056,North Imenti,0279,Nyaki West,21192
+iebc-2022-register-gazette,5,012,Meru,056,North Imenti,0280,Nyaki East,17329
+iebc-2022-register-gazette,5,012,Meru,057,Buuri,0281,Timau,22215
+iebc-2022-register-gazette,5,012,Meru,057,Buuri,0282,Kisima,18075
+iebc-2022-register-gazette,5,012,Meru,057,Buuri,0283,Kiirua/Naari,15690
+iebc-2022-register-gazette,5,012,Meru,057,Buuri,0284,Ruiri/Rwarera,11521
+iebc-2022-register-gazette,5,012,Meru,057,Buuri,0289,Kibirichia,14840
+iebc-2022-register-gazette,5,012,Meru,058,Central Imenti,0285,Mwanganthia,15057
+iebc-2022-register-gazette,5,012,Meru,058,Central Imenti,0286,Abothuguchi Central,24397
+iebc-2022-register-gazette,5,012,Meru,058,Central Imenti,0287,Abothuguchi West,24723
+iebc-2022-register-gazette,5,012,Meru,058,Central Imenti,0288,Kiagu,12318
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0290,Mitunguu,14078
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0291,Igoji East,18203
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0292,Igoji West,12496
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0293,Abogeta East,21169
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0294,Abogeta West,19074
+iebc-2022-register-gazette,5,012,Meru,059,South Imenti,0295,Nkuene,30622
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,060,Maara,0296,Mitheru,10862
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,060,Maara,0297,Muthambi,12753
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,060,Maara,0298,Mwimbi,15145
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,060,Maara,0299,Ganga,12691
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,060,Maara,0300,Chogoria,21797
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,061,Chuka/Igambang'ombe,0301,Mariani,10573
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,061,Chuka/Igambang'ombe,0302,Karingani,19043
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,061,Chuka/Igambang'ombe,0303,Magumoni,22846
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,061,Chuka/Igambang'ombe,0304,Mugwe,15913
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,061,Chuka/Igambang'ombe,0305,Igambang'ombe,16299
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,062,Tharaka,0306,Gatunga,13891
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,062,Tharaka,0307,Mukothima,13297
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,062,Tharaka,0308,Nkondi,9543
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,062,Tharaka,0309,Chiakariga,18715
+iebc-2022-register-gazette,5,013,Tharaka - Nithi,062,Tharaka,0310,Marimanti,18564
+iebc-2022-register-gazette,5,014,Embu,063,Manyatta,0311,Ruguru/Ngandori,18449
+iebc-2022-register-gazette,5,014,Embu,063,Manyatta,0312,Kithimu,11824
+iebc-2022-register-gazette,6,014,Embu,063,Manyatta,0313,Nginda,18342
+iebc-2022-register-gazette,6,014,Embu,063,Manyatta,0314,Mbeti North,17844
+iebc-2022-register-gazette,6,014,Embu,063,Manyatta,0315,Kirimari,29617
+iebc-2022-register-gazette,6,014,Embu,063,Manyatta,0316,Gaturi South,10512
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0317,Gaturi North,14872
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0318,Kagaari South,13564
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0319,Central Ward,17035
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0320,Kagaari North,17286
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0321,Kyeni North,15314
+iebc-2022-register-gazette,6,014,Embu,064,Runyenjes,0322,Kyeni South,17255
+iebc-2022-register-gazette,6,014,Embu,065,Mbeere South,0323,Mwea,17232
+iebc-2022-register-gazette,6,014,Embu,065,Mbeere South,0324,Makima,11753
+iebc-2022-register-gazette,6,014,Embu,065,Mbeere South,0325,Mbeti South,19083
+iebc-2022-register-gazette,6,014,Embu,065,Mbeere South,0326,Mavuria,20627
+iebc-2022-register-gazette,6,014,Embu,065,Mbeere South,0327,Kiambere,8569
+iebc-2022-register-gazette,6,014,Embu,066,Mbeere North,0328,Nthawa,18882
+iebc-2022-register-gazette,6,014,Embu,066,Mbeere North,0329,Muminji,9849
+iebc-2022-register-gazette,6,014,Embu,066,Mbeere North,0330,Evurore,26393
+iebc-2022-register-gazette,6,015,Kitui,067,Mwingi North,0331,Ngomeni,9131
+iebc-2022-register-gazette,6,015,Kitui,067,Mwingi North,0332,Kyuso,19921
+iebc-2022-register-gazette,6,015,Kitui,067,Mwingi North,0333,Mumoni,15877
+iebc-2022-register-gazette,6,015,Kitui,067,Mwingi North,0334,Tseikuru,16471
+iebc-2022-register-gazette,6,015,Kitui,067,Mwingi North,0335,Tharaka,7429
+iebc-2022-register-gazette,6,015,Kitui,068,Mwingi West,0336,Kyome/Thaana,14979
+iebc-2022-register-gazette,6,015,Kitui,068,Mwingi West,0337,Nguutani,15121
+iebc-2022-register-gazette,6,015,Kitui,068,Mwingi West,0338,Migwani,14678
+iebc-2022-register-gazette,6,015,Kitui,068,Mwingi West,0339,Kiomo/Kyethani,12360
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0340,Central,14525
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0341,Kivou,12301
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0342,Nguni,13165
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0343,Nuu,12729
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0344,Mui,11039
+iebc-2022-register-gazette,6,015,Kitui,069,Mwingi Central,0345,Waita,10472
+iebc-2022-register-gazette,6,015,Kitui,070,Kitui West,0346,Mutonguni,17979
+iebc-2022-register-gazette,6,015,Kitui,070,Kitui West,0347,Kauwi,15767
+iebc-2022-register-gazette,6,015,Kitui,070,Kitui West,0348,Matinyani,14279
+iebc-2022-register-gazette,6,015,Kitui,070,Kitui West,0349,Kwa Mutonga/Kithumula,11022
+iebc-2022-register-gazette,6,015,Kitui,071,Kitui Rural,0350,Kisasi,13840
+iebc-2022-register-gazette,6,015,Kitui,071,Kitui Rural,0351,Mbitini,12048
+iebc-2022-register-gazette,6,015,Kitui,071,Kitui Rural,0352,Kwavonza/Yatta,18020
+iebc-2022-register-gazette,6,015,Kitui,071,Kitui Rural,0353,Kanyangi,11092
+iebc-2022-register-gazette,6,015,Kitui,072,Kitui Central,0354,Miambani,11759
+iebc-2022-register-gazette,6,015,Kitui,072,Kitui Central,0355,Township,19538
+iebc-2022-register-gazette,6,015,Kitui,072,Kitui Central,0356,Kyangwithya West,15931
+iebc-2022-register-gazette,6,015,Kitui,072,Kitui Central,0357,Mulango,15135
+iebc-2022-register-gazette,6,015,Kitui,072,Kitui Central,0358,Kyangwithya East,15401
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0359,Zombe/Mwitika,13152
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0360,Nzambani,11723
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0361,Chuluni,12622
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0362,Voo/Kyamatu,10003
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0363,Endau/Malalani,7897
+iebc-2022-register-gazette,6,015,Kitui,073,Kitui East,0364,Mutito/Kaliku,9980
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0365,Ikanga/Kyatune,15384
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0366,Mutomo,12637
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0367,Mutha,11039
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0368,Ikutha,12066
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0369,Kanziko,8403
+iebc-2022-register-gazette,6,015,Kitui,074,Kitui South,0370,Athi,15843
+iebc-2022-register-gazette,6,016,Machakos,075,Masinga,0371,Kivaa,18277
+iebc-2022-register-gazette,6,016,Machakos,075,Masinga,0372,Masinga Central,18410
+iebc-2022-register-gazette,6,016,Machakos,075,Masinga,0373,Ekalakala,11265
+iebc-2022-register-gazette,6,016,Machakos,075,Masinga,0374,Muthesya,8874
+iebc-2022-register-gazette,6,016,Machakos,075,Masinga,0375,Ndithini,12053
+iebc-2022-register-gazette,6,016,Machakos,076,Yatta,0376,Ndalani,16093
+iebc-2022-register-gazette,6,016,Machakos,076,Yatta,0377,Matuu,16826
+iebc-2022-register-gazette,6,016,Machakos,076,Yatta,0378,Kithimani,19497
+iebc-2022-register-gazette,6,016,Machakos,076,Yatta,0379,Ikombe,18283
+iebc-2022-register-gazette,6,016,Machakos,076,Yatta,0380,Katangi,11698
+iebc-2022-register-gazette,6,016,Machakos,077,Kangundo,0381,Kangundo North,14938
+iebc-2022-register-gazette,6,016,Machakos,077,Kangundo,0382,Kangundo Central,16502
+iebc-2022-register-gazette,6,016,Machakos,077,Kangundo,0383,Kangundo East,13340
+iebc-2022-register-gazette,6,016,Machakos,077,Kangundo,0384,Kangundo West,16016
+iebc-2022-register-gazette,6,016,Machakos,078,Matungulu,0385,Tala,18614
+iebc-2022-register-gazette,7,016,Machakos,078,Matungulu,0386,Matungulu North,12504
+iebc-2022-register-gazette,7,016,Machakos,078,Matungulu,0387,Matungulu East,12826
+iebc-2022-register-gazette,7,016,Machakos,078,Matungulu,0388,Matungulu West,22817
+iebc-2022-register-gazette,7,016,Machakos,078,Matungulu,0389,Kyeleni,9080
+iebc-2022-register-gazette,7,016,Machakos,079,Kathiani,0390,Mitaboni,16756
+iebc-2022-register-gazette,7,016,Machakos,079,Kathiani,0391,Kathiani Central,15070
+iebc-2022-register-gazette,7,016,Machakos,079,Kathiani,0392,Upper Kaewa/Iveti,14314
+iebc-2022-register-gazette,7,016,Machakos,079,Kathiani,0393,Lower Kaewa/Kaani,14084
+iebc-2022-register-gazette,7,016,Machakos,080,Mavoko,0394,Athi River,44603
+iebc-2022-register-gazette,7,016,Machakos,080,Mavoko,0395,Kinanie,14831
+iebc-2022-register-gazette,7,016,Machakos,080,Mavoko,0396,Muthwani,24402
+iebc-2022-register-gazette,7,016,Machakos,080,Mavoko,0397,Syokimau/Mulolongo,48327
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0398,Kalama,17173
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0399,Mua,15242
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0400,Mutituni,14486
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0401,Machakos Central,28309
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0402,Mumbuni North,13778
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0403,Muvuti/Kiima-Kimwe,17404
+iebc-2022-register-gazette,7,016,Machakos,081,Machakos Town,0404,Kola,10975
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0405,Mbiuni,16671
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0406,Makutano/ Mwala,17815
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0407,Masii,18523
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0408,Muthetheni,12571
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0409,Wamunyu,14342
+iebc-2022-register-gazette,7,016,Machakos,082,Mwala,0410,Kibauni,9976
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0411,Tulimani,18803
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0412,Mbooni,16441
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0413,Kithungo/Kitundu,13472
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0414,Kiteta/Kisau,20020
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0415,Waia-Kako,13127
+iebc-2022-register-gazette,7,017,Makueni,083,Mbooni,0416,Kalawa,14166
+iebc-2022-register-gazette,7,017,Makueni,084,Kilome,0417,Kasikeu,23435
+iebc-2022-register-gazette,7,017,Makueni,084,Kilome,0418,Mukaa,14484
+iebc-2022-register-gazette,7,017,Makueni,084,Kilome,0419,Kiima Kiu/Kalanzoni,21259
+iebc-2022-register-gazette,7,017,Makueni,085,Kaiti,0420,Ukia,22344
+iebc-2022-register-gazette,7,017,Makueni,085,Kaiti,0421,Kee,12212
+iebc-2022-register-gazette,7,017,Makueni,085,Kaiti,0422,Kilungu,16858
+iebc-2022-register-gazette,7,017,Makueni,085,Kaiti,0423,Ilima,13774
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0424,Wote,19472
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0425,Muvau/Kikuumini,13583
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0426,Mavindini,11154
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0427,Kitise/Kithuki,11691
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0428,Kathonzweni,14661
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0429,Nzaui/Kilili/Kalamba,18381
+iebc-2022-register-gazette,7,017,Makueni,086,Makueni,0430,Mbitini,13770
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0431,Makindu,22953
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0432,Nguumo,14185
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0433,Kikumbulyu North,9889
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0434,Kikumbulyu South,14056
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0435,Nguu/Masumba,13747
+iebc-2022-register-gazette,7,017,Makueni,087,Kibwezi West,0436,Emali/Mulala,16724
+iebc-2022-register-gazette,7,017,Makueni,088,Kibwezi East,0437,Masongaleni,14271
+iebc-2022-register-gazette,7,017,Makueni,088,Kibwezi East,0438,Mtito Andei,17622
+iebc-2022-register-gazette,7,017,Makueni,088,Kibwezi East,0439,Thange,17020
+iebc-2022-register-gazette,7,017,Makueni,088,Kibwezi East,0440,Ivingoni/Nzambani,15827
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0441,Engineer,16199
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0442,Gathara,18144
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0443,North Kinangop,11265
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0444,Murungaru,15669
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0445,Njabini\Kiburu,12793
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0446,Nyakio,15177
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0447,Githabai,11473
+iebc-2022-register-gazette,7,018,Nyandarua,089,Kinangop,0448,Magumu,14827
+iebc-2022-register-gazette,7,018,Nyandarua,090,Kipipiri,0449,Wanjohi,17474
+iebc-2022-register-gazette,7,018,Nyandarua,090,Kipipiri,0450,Kipipiri,14364
+iebc-2022-register-gazette,7,018,Nyandarua,090,Kipipiri,0451,Geta,11098
+iebc-2022-register-gazette,7,018,Nyandarua,090,Kipipiri,0452,Githioro,11692
+iebc-2022-register-gazette,7,018,Nyandarua,091,Ol Kalou,0453,Karau,13594
+iebc-2022-register-gazette,7,018,Nyandarua,091,Ol Kalou,0454,Kanjuiri Range,15596
+iebc-2022-register-gazette,7,018,Nyandarua,091,Ol Kalou,0455,Mirangine,14695
+iebc-2022-register-gazette,7,018,Nyandarua,091,Ol Kalou,0456,Kaimbaga,13540
+iebc-2022-register-gazette,7,018,Nyandarua,091,Ol Kalou,0457,Rurii,15572
+iebc-2022-register-gazette,7,018,Nyandarua,092,Ol Jorok,0458,Gathanji,12792
+iebc-2022-register-gazette,8,018,Nyandarua,092,Ol Jorok,0459,Gatimu,14875
+iebc-2022-register-gazette,8,018,Nyandarua,092,Ol Jorok,0460,Weru,18548
+iebc-2022-register-gazette,8,018,Nyandarua,092,Ol Jorok,0461,Charagita,13932
+iebc-2022-register-gazette,8,018,Nyandarua,093,Ndaragwa,0462,Leshau/Pondo,13842
+iebc-2022-register-gazette,8,018,Nyandarua,093,Ndaragwa,0463,Kiriita,12977
+iebc-2022-register-gazette,8,018,Nyandarua,093,Ndaragwa,0464,Central,18113
+iebc-2022-register-gazette,8,018,Nyandarua,093,Ndaragwa,0465,Shamata,12914
+iebc-2022-register-gazette,8,019,Nyeri,094,Tetu,0466,Dedan Kimanthi,14401
+iebc-2022-register-gazette,8,019,Nyeri,094,Tetu,0467,Wamagana,22275
+iebc-2022-register-gazette,8,019,Nyeri,094,Tetu,0468,Aguthi-Gaaki,18310
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0469,Mweiga,12064
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0470,Naromoru Kiamathaga,17731
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0471,Mwiyogo/Endarasha,12691
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0472,Mugunda,16080
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0473,Gatarakwa,12086
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0474,Thegu River,16778
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0475,Kabaru,13280
+iebc-2022-register-gazette,8,019,Nyeri,095,Kieni,0476,Gakawa,13863
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0477,Ruguru,14670
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0478,Magutu,13383
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0479,Iriaini,18020
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0480,Konyu,13428
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0481,Kirimukuyu,18171
+iebc-2022-register-gazette,8,019,Nyeri,096,Mathira,0482,Karatina Town,26820
+iebc-2022-register-gazette,8,019,Nyeri,097,Othaya,0483,Mahiga,15138
+iebc-2022-register-gazette,8,019,Nyeri,097,Othaya,0484,Iria-Ini,19309
+iebc-2022-register-gazette,8,019,Nyeri,097,Othaya,0485,Chinga,15143
+iebc-2022-register-gazette,8,019,Nyeri,097,Othaya,0486,Karima,12289
+iebc-2022-register-gazette,8,019,Nyeri,098,Mukurweini,0487,Gikondi,12644
+iebc-2022-register-gazette,8,019,Nyeri,098,Mukurweini,0488,Rugi,13959
+iebc-2022-register-gazette,8,019,Nyeri,098,Mukurweini,0489,Mukurwe-Ini West,12801
+iebc-2022-register-gazette,8,019,Nyeri,098,Mukurweini,0490,Mukurwe-Ini Central,19130
+iebc-2022-register-gazette,8,019,Nyeri,099,Nyeri Town,0491,Kiganjo/Mathari,15985
+iebc-2022-register-gazette,8,019,Nyeri,099,Nyeri Town,0492,Rware,29246
+iebc-2022-register-gazette,8,019,Nyeri,099,Nyeri Town,0493,Gatitu/Muruguru,11363
+iebc-2022-register-gazette,8,019,Nyeri,099,Nyeri Town,0494,Ruring'u,13780
+iebc-2022-register-gazette,8,019,Nyeri,099,Nyeri Town,0495,Kamakwa/Mukaro,16794
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0496,Mutithi,19226
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0497,Kangai,12568
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0498,Thiba,15157
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0499,Wamumu,12249
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0500,Nyangati,17095
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0501,Murinduko,18935
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0502,Gathigiriri,11993
+iebc-2022-register-gazette,8,020,Kirinyaga,100,Mwea,0503,Tebere,24491
+iebc-2022-register-gazette,8,020,Kirinyaga,101,Gichugu,0504,Kabare,27559
+iebc-2022-register-gazette,8,020,Kirinyaga,101,Gichugu,0505,Baragwi,16311
+iebc-2022-register-gazette,8,020,Kirinyaga,101,Gichugu,0506,Njukiini,16338
+iebc-2022-register-gazette,8,020,Kirinyaga,101,Gichugu,0507,Ngariama,13976
+iebc-2022-register-gazette,8,020,Kirinyaga,101,Gichugu,0508,Karumandi,18311
+iebc-2022-register-gazette,8,020,Kirinyaga,102,Ndia,0509,Mukure,22087
+iebc-2022-register-gazette,8,020,Kirinyaga,102,Ndia,0510,Kiine,27843
+iebc-2022-register-gazette,8,020,Kirinyaga,102,Ndia,0511,Kariti,19813
+iebc-2022-register-gazette,8,020,Kirinyaga,103,Kirinyaga Central,0512,Mutira,18169
+iebc-2022-register-gazette,8,020,Kirinyaga,103,Kirinyaga Central,0513,Kanyekini,21863
+iebc-2022-register-gazette,8,020,Kirinyaga,103,Kirinyaga Central,0514,Kerugoya,24745
+iebc-2022-register-gazette,8,020,Kirinyaga,103,Kirinyaga Central,0515,Inoi,17272
+iebc-2022-register-gazette,8,021,Murang'a,104,Kangema,0516,Kanyenya-Ini,15567
+iebc-2022-register-gazette,8,021,Murang'a,104,Kangema,0517,Muguru,23583
+iebc-2022-register-gazette,8,021,Murang'a,104,Kangema,0518,Rwathia,12852
+iebc-2022-register-gazette,8,021,Murang'a,105,Mathioya,0519,Gitugi,20421
+iebc-2022-register-gazette,8,021,Murang'a,105,Mathioya,0520,Kiru,22212
+iebc-2022-register-gazette,8,021,Murang'a,105,Mathioya,0521,Kamacharia,15469
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0522,Wangu,17355
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0523,Mugoiri,19001
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0524,Mbiri,20473
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0525,Township,24462
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0526,Murarandia,17998
+iebc-2022-register-gazette,8,021,Murang'a,106,Kiharu,0527,Gaturi,20100
+iebc-2022-register-gazette,8,021,Murang'a,107,Kigumo,0528,Kahumbu,11652
+iebc-2022-register-gazette,8,021,Murang'a,107,Kigumo,0529,Muthithi,14559
+iebc-2022-register-gazette,8,021,Murang'a,107,Kigumo,0530,Kigumo,15527
+iebc-2022-register-gazette,8,021,Murang'a,107,Kigumo,0531,Kangari,22170
+iebc-2022-register-gazette,9,021,Murang'a,107,Kigumo,0532,Kinyona,18701
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0533,Kimorori/Wempa,26433
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0534,Makuyu,16588
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0535,Kambiti,13186
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0536,Kamahuha,16236
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0537,Ichagaki,13524
+iebc-2022-register-gazette,9,021,Murang'a,108,Maragwa,0538,Nginda,16416
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0539,Ng'araria,13776
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0540,Muruka,16240
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0541,Kagundu-Ini,19129
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0542,Gaichanjiru,16280
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0543,Ithiru,18335
+iebc-2022-register-gazette,9,021,Murang'a,109,Kandara,0544,Ruchu,21388
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0545,Ithanga,11310
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0546,Kakuzi/Mitubiri,15291
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0547,Mugumo-Ini,14252
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0548,Kihumbu-Ini,17142
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0549,Gatanga,16842
+iebc-2022-register-gazette,9,021,Murang'a,110,Gatanga,0550,Kariara,26459
+iebc-2022-register-gazette,9,022,Kiambu,111,Gatundu South,0551,Kiamwangi,13808
+iebc-2022-register-gazette,9,022,Kiambu,111,Gatundu South,0552,Kiganjo,19067
+iebc-2022-register-gazette,9,022,Kiambu,111,Gatundu South,0553,Ndarugu,14486
+iebc-2022-register-gazette,9,022,Kiambu,111,Gatundu South,0554,Ngenda,32499
+iebc-2022-register-gazette,9,022,Kiambu,112,Gatundu North,0555,Gituamba,19246
+iebc-2022-register-gazette,9,022,Kiambu,112,Gatundu North,0556,Githobokoni,15208
+iebc-2022-register-gazette,9,022,Kiambu,112,Gatundu North,0557,Chania,18324
+iebc-2022-register-gazette,9,022,Kiambu,112,Gatundu North,0558,Mang'u,19032
+iebc-2022-register-gazette,9,022,Kiambu,113,Juja,0559,Murera,18075
+iebc-2022-register-gazette,9,022,Kiambu,113,Juja,0560,Theta,31397
+iebc-2022-register-gazette,9,022,Kiambu,113,Juja,0561,Juja,36666
+iebc-2022-register-gazette,9,022,Kiambu,113,Juja,0562,Witeithie,25933
+iebc-2022-register-gazette,9,022,Kiambu,113,Juja,0563,Kalimoni,22567
+iebc-2022-register-gazette,9,022,Kiambu,114,Thika Town,0564,Township,44623
+iebc-2022-register-gazette,9,022,Kiambu,114,Thika Town,0565,Kamenu,55315
+iebc-2022-register-gazette,9,022,Kiambu,114,Thika Town,0566,Hospital,33423
+iebc-2022-register-gazette,9,022,Kiambu,114,Thika Town,0567,Gatuanyaga,12555
+iebc-2022-register-gazette,9,022,Kiambu,114,Thika Town,0568,Ngoliba,10102
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0569,Gitothua,16154
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0570,Biashara,38706
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0571,Gatongora,15760
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0572,Kahawa Sukari,11697
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0573,Kahawa Wendani,17183
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0574,Kiuu,25920
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0575,Mwiki,32582
+iebc-2022-register-gazette,9,022,Kiambu,115,Ruiru,0576,Mwihoko,14086
+iebc-2022-register-gazette,9,022,Kiambu,116,Githunguri,0577,Githunguri,27596
+iebc-2022-register-gazette,9,022,Kiambu,116,Githunguri,0578,Githiga,20616
+iebc-2022-register-gazette,9,022,Kiambu,116,Githunguri,0579,Ikinu,17450
+iebc-2022-register-gazette,9,022,Kiambu,116,Githunguri,0580,Ngewa,18876
+iebc-2022-register-gazette,9,022,Kiambu,116,Githunguri,0581,Komothai,20054
+iebc-2022-register-gazette,9,022,Kiambu,117,Kiambu,0582,Ting'ang'a,14457
+iebc-2022-register-gazette,9,022,Kiambu,117,Kiambu,0583,Ndumberi,22095
+iebc-2022-register-gazette,9,022,Kiambu,117,Kiambu,0584,Riabai,15896
+iebc-2022-register-gazette,9,022,Kiambu,117,Kiambu,0585,Township,34538
+iebc-2022-register-gazette,9,022,Kiambu,118,Kiambaa,0586,Cianda,12842
+iebc-2022-register-gazette,9,022,Kiambu,118,Kiambaa,0587,Karuri,23677
+iebc-2022-register-gazette,9,022,Kiambu,118,Kiambaa,0588,Ndenderu,28523
+iebc-2022-register-gazette,9,022,Kiambu,118,Kiambaa,0589,Muchatha,19412
+iebc-2022-register-gazette,9,022,Kiambu,118,Kiambaa,0590,Kihara,19814
+iebc-2022-register-gazette,9,022,Kiambu,119,Kabete,0591,Gitaru,18481
+iebc-2022-register-gazette,9,022,Kiambu,119,Kabete,0592,Muguga,19681
+iebc-2022-register-gazette,9,022,Kiambu,119,Kabete,0593,Nyadhuna,21701
+iebc-2022-register-gazette,9,022,Kiambu,119,Kabete,0594,Kabete,20571
+iebc-2022-register-gazette,9,022,Kiambu,119,Kabete,0595,Uthiru,11341
+iebc-2022-register-gazette,9,022,Kiambu,120,Kikuyu,0596,Karai,15710
+iebc-2022-register-gazette,9,022,Kiambu,120,Kikuyu,0597,Nachu,14044
+iebc-2022-register-gazette,9,022,Kiambu,120,Kikuyu,0598,Sigona,19571
+iebc-2022-register-gazette,9,022,Kiambu,120,Kikuyu,0599,Kikuyu,30130
+iebc-2022-register-gazette,9,022,Kiambu,120,Kikuyu,0600,Kinoo,19303
+iebc-2022-register-gazette,9,022,Kiambu,121,Limuru,0601,Bibirioni,14044
+iebc-2022-register-gazette,9,022,Kiambu,121,Limuru,0602,Limuru Central,26587
+iebc-2022-register-gazette,9,022,Kiambu,121,Limuru,0603,Ndeiya,17035
+iebc-2022-register-gazette,9,022,Kiambu,121,Limuru,0604,Limuru East,17375
+iebc-2022-register-gazette,10,022,Kiambu,121,Limuru,0605,Ngecha Tigoni,17978
+iebc-2022-register-gazette,10,022,Kiambu,122,Lari,0606,Kinale,16503
+iebc-2022-register-gazette,10,022,Kiambu,122,Lari,0607,Kijabe,19124
+iebc-2022-register-gazette,10,022,Kiambu,122,Lari,0608,Nyanduma,14572
+iebc-2022-register-gazette,10,022,Kiambu,122,Lari,0609,Kamburu,12018
+iebc-2022-register-gazette,10,022,Kiambu,122,Lari,0610,Lari/Kirenga,18979
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0611,Kaeris,6586
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0612,Lake Zone,10896
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0613,Lapur,7188
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0614,Kaaleng/Kaikor,8148
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0615,Kibish,3684
+iebc-2022-register-gazette,10,023,Turkana,123,Turkana North,0616,Nakalale,6435
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0617,Kakuma,12153
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0618,Lopur,5697
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0619,Letea,5348
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0620,Songot,4733
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0621,Kalobeyei,5099
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0622,Lokichoggio,5490
+iebc-2022-register-gazette,10,023,Turkana,124,Turkana West,0623,Nanaam,4153
+iebc-2022-register-gazette,10,023,Turkana,125,Turkana Central,0624,Kerio Delta,10672
+iebc-2022-register-gazette,10,023,Turkana,125,Turkana Central,0625,Kang'atotha,7625
+iebc-2022-register-gazette,10,023,Turkana,125,Turkana Central,0626,Kalokol,9179
+iebc-2022-register-gazette,10,023,Turkana,125,Turkana Central,0627,Lodwar Township,17273
+iebc-2022-register-gazette,10,023,Turkana,125,Turkana Central,0628,Kanamkemer,11222
+iebc-2022-register-gazette,10,023,Turkana,126,Loima,0629,Kotaruk/Lobei,8174
+iebc-2022-register-gazette,10,023,Turkana,126,Loima,0630,Turkwel,19528
+iebc-2022-register-gazette,10,023,Turkana,126,Loima,0631,Loima,3978
+iebc-2022-register-gazette,10,023,Turkana,126,Loima,0632,Lokiriama/Lorengippi,4835
+iebc-2022-register-gazette,10,023,Turkana,127,Turkana South,0633,Kaputir,4123
+iebc-2022-register-gazette,10,023,Turkana,127,Turkana South,0634,Katilu,13254
+iebc-2022-register-gazette,10,023,Turkana,127,Turkana South,0635,Lobokat,4259
+iebc-2022-register-gazette,10,023,Turkana,127,Turkana South,0636,Kalapata,4329
+iebc-2022-register-gazette,10,023,Turkana,127,Turkana South,0637,Lokichar,14467
+iebc-2022-register-gazette,10,023,Turkana,128,Turkana East,0638,Kapedo/Napeitom,3721
+iebc-2022-register-gazette,10,023,Turkana,128,Turkana East,0639,Katilia,6357
+iebc-2022-register-gazette,10,023,Turkana,128,Turkana East,0640,Lokori/Kochodin,9922
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0641,Riwo,13552
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0642,Kapenguria,12074
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0643,Mnagei,18201
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0644,Siyoi,8279
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0645,Endugh,8360
+iebc-2022-register-gazette,10,024,West Pokot,129,Kapenguria,0646,Sook,6074
+iebc-2022-register-gazette,10,024,West Pokot,130,Sigor,0647,Sekerr,9432
+iebc-2022-register-gazette,10,024,West Pokot,130,Sigor,0648,Masool,8187
+iebc-2022-register-gazette,10,024,West Pokot,130,Sigor,0649,Lomut,12395
+iebc-2022-register-gazette,10,024,West Pokot,130,Sigor,0650,Weiwei,13920
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0651,Suam,8262
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0652,Kodich,8354
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0653,Kasei,7384
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0654,Kapchok,7416
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0655,Kiwawa,8658
+iebc-2022-register-gazette,10,024,West Pokot,131,Kacheliba,0656,Alale,11072
+iebc-2022-register-gazette,10,024,West Pokot,132,Pokot South,0657,Chepareria,18494
+iebc-2022-register-gazette,10,024,West Pokot,132,Pokot South,0658,Batei,13075
+iebc-2022-register-gazette,10,024,West Pokot,132,Pokot South,0659,Lelan,15095
+iebc-2022-register-gazette,10,024,West Pokot,132,Pokot South,0660,Tapach,11742
+iebc-2022-register-gazette,10,025,Samburu,133,Samburu West,0661,Lodokejek,7458
+iebc-2022-register-gazette,10,025,Samburu,133,Samburu West,0662,Suguta Marmar,7199
+iebc-2022-register-gazette,10,025,Samburu,133,Samburu West,0663,Maralal,17580
+iebc-2022-register-gazette,10,025,Samburu,133,Samburu West,0664,Loosuk,5280
+iebc-2022-register-gazette,10,025,Samburu,133,Samburu West,0665,Poro,5873
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0666,El-Barta,5678
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0667,Nachola,3194
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0668,Ndoto,6088
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0669,Nyiro,5779
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0670,Angata Nanyokie,4204
+iebc-2022-register-gazette,10,025,Samburu,134,Samburu North,0671,Baawa,4887
+iebc-2022-register-gazette,10,025,Samburu,135,Samburu East,0672,Waso,6707
+iebc-2022-register-gazette,10,025,Samburu,135,Samburu East,0673,Wamba West,6816
+iebc-2022-register-gazette,10,025,Samburu,135,Samburu East,0674,Wamba East,8017
+iebc-2022-register-gazette,10,025,Samburu,135,Samburu East,0675,Wamba North,5254
+iebc-2022-register-gazette,10,026,Trans Nzoia,136,Kwanza,0676,Kapomboi,21873
+iebc-2022-register-gazette,10,026,Trans Nzoia,136,Kwanza,0677,Kwanza,21487
+iebc-2022-register-gazette,11,026,Trans Nzoia,136,Kwanza,0678,Keiyo,14969
+iebc-2022-register-gazette,11,026,Trans Nzoia,136,Kwanza,0679,Bidii,17510
+iebc-2022-register-gazette,11,026,Trans Nzoia,137,Endebess,0680,Chepchoina,19068
+iebc-2022-register-gazette,11,026,Trans Nzoia,137,Endebess,0681,Endebess,15467
+iebc-2022-register-gazette,11,026,Trans Nzoia,137,Endebess,0682,Matumbei,16153
+iebc-2022-register-gazette,11,026,Trans Nzoia,138,Saboti,0683,Kinyoro,17994
+iebc-2022-register-gazette,11,026,Trans Nzoia,138,Saboti,0684,Matisi,26038
+iebc-2022-register-gazette,11,026,Trans Nzoia,138,Saboti,0685,Tuwani,20232
+iebc-2022-register-gazette,11,026,Trans Nzoia,138,Saboti,0686,Saboti,14202
+iebc-2022-register-gazette,11,026,Trans Nzoia,138,Saboti,0687,Machewa,8918
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0688,Kiminini,17302
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0689,Waitaluk,18759
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0690,Sirende,12311
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0691,Hospital,14565
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0692,Sikhendu,11573
+iebc-2022-register-gazette,11,026,Trans Nzoia,139,Kiminini,0693,Nabiswa,18730
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0694,Sinyerere,11603
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0695,Makutano,9318
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0696,Kaplamai,13319
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0697,Motosiet,15528
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0698,Cherangany/Suwerwa,16734
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0699,Chepsiro/Kiptoror,11725
+iebc-2022-register-gazette,11,026,Trans Nzoia,140,Cherangany,0700,Sitatunga,13603
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0701,Moi's Bridge,12754
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0702,Kapkures,9020
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0703,Ziwa,17523
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0704,Segero/Barsombe,13972
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0705,Kipsomba,9928
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0706,Soy,11500
+iebc-2022-register-gazette,11,027,Uasin Gishu,141,Soy,0707,Kuinet/Kapsuswa,18005
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0708,Ngenyilel,13131
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0709,Tapsagoi,16483
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0710,Kamagut,16462
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0711,Kiplombe,26347
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0712,Kapsaos,16119
+iebc-2022-register-gazette,11,027,Uasin Gishu,142,Turbo,0713,Huruma,31660
+iebc-2022-register-gazette,11,027,Uasin Gishu,143,Moiben,0714,Tembelio,15237
+iebc-2022-register-gazette,11,027,Uasin Gishu,143,Moiben,0715,Sergoit,10267
+iebc-2022-register-gazette,11,027,Uasin Gishu,143,Moiben,0716,Karuna/Meibeki,12979
+iebc-2022-register-gazette,11,027,Uasin Gishu,143,Moiben,0717,Moiben,14350
+iebc-2022-register-gazette,11,027,Uasin Gishu,143,Moiben,0718,Kimumu,25044
+iebc-2022-register-gazette,11,027,Uasin Gishu,144,Ainabkoi,0719,Kapsoya,23578
+iebc-2022-register-gazette,11,027,Uasin Gishu,144,Ainabkoi,0720,Kaptagat,19923
+iebc-2022-register-gazette,11,027,Uasin Gishu,144,Ainabkoi,0721,Ainabkoi/Olare,19105
+iebc-2022-register-gazette,11,027,Uasin Gishu,145,Kapseret,0722,Simat/Kapseret,15275
+iebc-2022-register-gazette,11,027,Uasin Gishu,145,Kapseret,0723,Kipkenyo,15509
+iebc-2022-register-gazette,11,027,Uasin Gishu,145,Kapseret,0724,Ngeria,11103
+iebc-2022-register-gazette,11,027,Uasin Gishu,145,Kapseret,0725,Megun,8159
+iebc-2022-register-gazette,11,027,Uasin Gishu,145,Kapseret,0726,Langas,24763
+iebc-2022-register-gazette,11,027,Uasin Gishu,146,Kesses,0727,Racecourse,20872
+iebc-2022-register-gazette,11,027,Uasin Gishu,146,Kesses,0728,Cheptiret/Kipchamo,16723
+iebc-2022-register-gazette,11,027,Uasin Gishu,146,Kesses,0729,Tulwet/Chuiyat,20134
+iebc-2022-register-gazette,11,027,Uasin Gishu,146,Kesses,0730,Tarakwa,20213
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,147,Marakwet East,0731,Kapyego,8415
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,147,Marakwet East,0732,Sambirir,13394
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,147,Marakwet East,0733,Endo,14238
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,147,Marakwet East,0734,Embobut / Embulot,7625
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0735,Lelan,10081
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0736,Sengwer,9603
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0737,Cherang'any/Chebororwa,9679
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0738,Moiben/Kuserwo,10775
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0739,Kapsowar,13187
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,148,Marakwet West,0740,Arror,5243
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,149,Keiyo North,0741,Emsoo,6461
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,149,Keiyo North,0742,Kamariny,17416
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,149,Keiyo North,0743,Kapchemutwa,15672
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,149,Keiyo North,0744,Tambach,9698
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0745,Kaptarakwa,10426
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0746,Chepkorio,14294
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0747,Soy North,9194
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0748,Soy South,10367
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0749,Kabiemit,10136
+iebc-2022-register-gazette,11,028,Elgeyo/Marakwet,150,Keiyo South,0750,Metkei,7980
+iebc-2022-register-gazette,12,029,Nandi,151,Tinderet,0751,Songhor/Soba,19275
+iebc-2022-register-gazette,12,029,Nandi,151,Tinderet,0752,Tindiret,14259
+iebc-2022-register-gazette,12,029,Nandi,151,Tinderet,0753,Chemelil/Chemase,8377
+iebc-2022-register-gazette,12,029,Nandi,151,Tinderet,0754,Kapsimotwo,9535
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0755,Kabwareng,11616
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0756,Terik,8867
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0757,Kemeloi-Maraba,16371
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0758,Kobujoi,14495
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0759,Kaptumo-Kaboi,14355
+iebc-2022-register-gazette,12,029,Nandi,152,Aldai,0760,Koyo-Ndurio,12301
+iebc-2022-register-gazette,12,029,Nandi,153,Nandi Hills,0761,Nandi Hills,18328
+iebc-2022-register-gazette,12,029,Nandi,153,Nandi Hills,0762,Chepkunyuk,19848
+iebc-2022-register-gazette,12,029,Nandi,153,Nandi Hills,0763,Ol'lessos,11254
+iebc-2022-register-gazette,12,029,Nandi,153,Nandi Hills,0764,Kapchorua,8480
+iebc-2022-register-gazette,12,029,Nandi,154,Chesumei,0765,Chemundu/Kapng'etuny,14254
+iebc-2022-register-gazette,12,029,Nandi,154,Chesumei,0766,Kosirai,15667
+iebc-2022-register-gazette,12,029,Nandi,154,Chesumei,0767,Lelmokwo/Ngechek,14831
+iebc-2022-register-gazette,12,029,Nandi,154,Chesumei,0768,Kaptel/Kamoiywo,18935
+iebc-2022-register-gazette,12,029,Nandi,154,Chesumei,0769,Kiptuya,10514
+iebc-2022-register-gazette,12,029,Nandi,155,Emgwen,0770,Chepkumia,9736
+iebc-2022-register-gazette,12,029,Nandi,155,Emgwen,0771,Kapkangani,9571
+iebc-2022-register-gazette,12,029,Nandi,155,Emgwen,0772,Kapsabet,19374
+iebc-2022-register-gazette,12,029,Nandi,155,Emgwen,0773,Kilibwoni,28259
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0774,Chepterwai,9837
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0775,Kipkaren,11748
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0776,Kurgung/Surungai,10626
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0777,Kabiyet,12249
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0778,Ndalat,11127
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0779,Kabisaga,11750
+iebc-2022-register-gazette,12,029,Nandi,156,Mosop,0780,Sangalo/Kebulonik,10449
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0781,Tirioko,5764
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0782,Kolowa,6769
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0783,Ribkwo,5583
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0784,Silale,3744
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0785,Loiyamorock,4137
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0786,Tangulbei/Korossi,6818
+iebc-2022-register-gazette,12,030,Baringo,157,Tiaty,0787,Churo/Amaya,6244
+iebc-2022-register-gazette,12,030,Baringo,158,Baringo North,0788,Barwessa,12693
+iebc-2022-register-gazette,12,030,Baringo,158,Baringo North,0789,Kabartonjo,11270
+iebc-2022-register-gazette,12,030,Baringo,158,Baringo North,0790,Saimo/Kipsaraman,11657
+iebc-2022-register-gazette,12,030,Baringo,158,Baringo North,0791,Saimo/Soi,8284
+iebc-2022-register-gazette,12,030,Baringo,158,Baringo North,0792,Bartabwa,6383
+iebc-2022-register-gazette,12,030,Baringo,159,Baringo Central,0793,Kabarnet,15204
+iebc-2022-register-gazette,12,030,Baringo,159,Baringo Central,0794,Sacho,6205
+iebc-2022-register-gazette,12,030,Baringo,159,Baringo Central,0795,Tenges,6020
+iebc-2022-register-gazette,12,030,Baringo,159,Baringo Central,0796,Ewalel/Chapchap,9551
+iebc-2022-register-gazette,12,030,Baringo,159,Baringo Central,0797,Kapropita,8940
+iebc-2022-register-gazette,12,030,Baringo,160,Baringo South,0798,Marigat,15859
+iebc-2022-register-gazette,12,030,Baringo,160,Baringo South,0799,Ilchamus,8722
+iebc-2022-register-gazette,12,030,Baringo,160,Baringo South,0800,Mochongoi,12938
+iebc-2022-register-gazette,12,030,Baringo,160,Baringo South,0801,Mukutani,5272
+iebc-2022-register-gazette,12,030,Baringo,161,Mogotio,0802,Mogotio,17642
+iebc-2022-register-gazette,12,030,Baringo,161,Mogotio,0803,Emining,10844
+iebc-2022-register-gazette,12,030,Baringo,161,Mogotio,0804,Kisanana,10436
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0805,Lembus,12471
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0806,Lembus Kwen,10757
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0807,Ravine,11047
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0808,Mumberes/Maji Mazuri,11165
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0809,Lembus/Perkerra,10871
+iebc-2022-register-gazette,12,030,Baringo,162,Eldama Ravine,0810,Koibatek,7763
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0811,Ol-Moran,10012
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0812,Rumuruti Township,13241
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0813,Githiga,16143
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0814,Marmanet,26627
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0815,Igwamiti,43194
+iebc-2022-register-gazette,12,031,Laikipia,163,Laikipia West,0816,Salama,9648
+iebc-2022-register-gazette,12,031,Laikipia,164,Laikipia East,0817,Ngobit,17999
+iebc-2022-register-gazette,12,031,Laikipia,164,Laikipia East,0818,Tigithi,18269
+iebc-2022-register-gazette,12,031,Laikipia,164,Laikipia East,0819,Thingithu,18893
+iebc-2022-register-gazette,12,031,Laikipia,164,Laikipia East,0820,Nanyuki,29014
+iebc-2022-register-gazette,12,031,Laikipia,164,Laikipia East,0821,Umande,12220
+iebc-2022-register-gazette,12,031,Laikipia,165,Laikipia North,0822,Sosian,18167
+iebc-2022-register-gazette,12,031,Laikipia,165,Laikipia North,0823,Segera,11570
+iebc-2022-register-gazette,13,031,Laikipia,165,Laikipia North,0824,Mugogodo West,6436
+iebc-2022-register-gazette,13,031,Laikipia,165,Laikipia North,0825,Mugogodo East,11579
+iebc-2022-register-gazette,13,032,Nakuru,166,Molo,0826,Mariashoni,9669
+iebc-2022-register-gazette,13,032,Nakuru,166,Molo,0827,Elburgon,24416
+iebc-2022-register-gazette,13,032,Nakuru,166,Molo,0828,Turi,15172
+iebc-2022-register-gazette,13,032,Nakuru,166,Molo,0829,Molo,27770
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0830,Mau Narok,22346
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0831,Mauche,17605
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0832,Kihingo,10237
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0833,Nessuit,9692
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0834,Lare,15498
+iebc-2022-register-gazette,13,032,Nakuru,167,Njoro,0835,Njoro,37896
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0836,Biashara,11915
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0837,Hells Gate,27303
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0838,Lake View,21194
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0839,Mai Mahiu,21934
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0840,Maiella,15666
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0841,Olkaria,14768
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0842,Naivasha East,15448
+iebc-2022-register-gazette,13,032,Nakuru,168,Naivasha,0843,Viwandani,28900
+iebc-2022-register-gazette,13,032,Nakuru,169,Gilgil,0844,Gilgil,29198
+iebc-2022-register-gazette,13,032,Nakuru,169,Gilgil,0845,Elementaita,15370
+iebc-2022-register-gazette,13,032,Nakuru,169,Gilgil,0846,Mbaruk/Eburu,21710
+iebc-2022-register-gazette,13,032,Nakuru,169,Gilgil,0847,Malewa West,15009
+iebc-2022-register-gazette,13,032,Nakuru,169,Gilgil,0848,Murindati,14367
+iebc-2022-register-gazette,13,032,Nakuru,170,Kuresoi South,0849,Amalo,13110
+iebc-2022-register-gazette,13,032,Nakuru,170,Kuresoi South,0850,Keringet,20736
+iebc-2022-register-gazette,13,032,Nakuru,170,Kuresoi South,0851,Kiptagich,15226
+iebc-2022-register-gazette,13,032,Nakuru,170,Kuresoi South,0852,Tinet,17096
+iebc-2022-register-gazette,13,032,Nakuru,171,Kuresoi North,0853,Kiptororo,17603
+iebc-2022-register-gazette,13,032,Nakuru,171,Kuresoi North,0854,Nyota,23206
+iebc-2022-register-gazette,13,032,Nakuru,171,Kuresoi North,0855,Sirikwa,12828
+iebc-2022-register-gazette,13,032,Nakuru,171,Kuresoi North,0856,Kamara,17026
+iebc-2022-register-gazette,13,032,Nakuru,172,Subukia,0857,Subukia,19402
+iebc-2022-register-gazette,13,032,Nakuru,172,Subukia,0858,Waseges,15666
+iebc-2022-register-gazette,13,032,Nakuru,172,Subukia,0859,Kabazi,20531
+iebc-2022-register-gazette,13,032,Nakuru,173,Rongai,0860,Menengai West,19389
+iebc-2022-register-gazette,13,032,Nakuru,173,Rongai,0861,Soin,14523
+iebc-2022-register-gazette,13,032,Nakuru,173,Rongai,0862,Visoi,20555
+iebc-2022-register-gazette,13,032,Nakuru,173,Rongai,0863,Mosop,19670
+iebc-2022-register-gazette,13,032,Nakuru,173,Rongai,0864,Solai,10488
+iebc-2022-register-gazette,13,032,Nakuru,174,Bahati,0865,Dundori,15238
+iebc-2022-register-gazette,13,032,Nakuru,174,Bahati,0866,Kabatini,13154
+iebc-2022-register-gazette,13,032,Nakuru,174,Bahati,0867,Kiamaina,28983
+iebc-2022-register-gazette,13,032,Nakuru,174,Bahati,0868,Lanet/Umoja,19251
+iebc-2022-register-gazette,13,032,Nakuru,174,Bahati,0869,Bahati,20414
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0870,Barut,6699
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0871,London,22421
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0872,Kaptembwo,37748
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0873,Kapkures,10590
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0874,Rhoda,14108
+iebc-2022-register-gazette,13,032,Nakuru,175,Nakuru Town West,0875,Shaabab,20561
+iebc-2022-register-gazette,13,032,Nakuru,176,Nakuru Town East,0876,Biashara,33057
+iebc-2022-register-gazette,13,032,Nakuru,176,Nakuru Town East,0877,Kivumbini,14199
+iebc-2022-register-gazette,13,032,Nakuru,176,Nakuru Town East,0878,Flamingo,21919
+iebc-2022-register-gazette,13,032,Nakuru,176,Nakuru Town East,0879,Menengai,23804
+iebc-2022-register-gazette,13,032,Nakuru,176,Nakuru Town East,0880,Nakuru East,32572
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0881,Kilgoris Central,18433
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0882,Keyian,10241
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0883,Angata Barikoi,10634
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0884,Shankoe,12740
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0885,Kimintet,10401
+iebc-2022-register-gazette,13,033,Narok,177,Kilgoris,0886,Lolgorian,14434
+iebc-2022-register-gazette,13,033,Narok,178,Emurua Dikirr,0887,Ilkerin,13509
+iebc-2022-register-gazette,13,033,Narok,178,Emurua Dikirr,0888,Ololmasani,12560
+iebc-2022-register-gazette,13,033,Narok,178,Emurua Dikirr,0889,Mogondo,8019
+iebc-2022-register-gazette,13,033,Narok,178,Emurua Dikirr,0890,Kapsasian,9952
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0891,Olpusimoru,9260
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0892,Olokurto,11038
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0893,Narok Town,29452
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0894,Nkareta,9611
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0895,Olorropil,13829
+iebc-2022-register-gazette,13,033,Narok,179,Narok North,0896,Melili,15475
+iebc-2022-register-gazette,14,033,Narok,180,Narok East,0897,Mosiro,14164
+iebc-2022-register-gazette,14,033,Narok,180,Narok East,0898,Ildamat,10070
+iebc-2022-register-gazette,14,033,Narok,180,Narok East,0899,Keekonyokie,11121
+iebc-2022-register-gazette,14,033,Narok,180,Narok East,0900,Suswa,11180
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0901,Majimoto/Naroosura,19825
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0902,Ololulung'a,15922
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0903,Melelo,11373
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0904,Loita,11350
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0905,Sogoo,10072
+iebc-2022-register-gazette,14,033,Narok,181,Narok South,0906,Sagamian,7523
+iebc-2022-register-gazette,14,033,Narok,182,Narok West,0907,Ilmotiok,19176
+iebc-2022-register-gazette,14,033,Narok,182,Narok West,0908,Mara,16597
+iebc-2022-register-gazette,14,033,Narok,182,Narok West,0909,Siana,17882
+iebc-2022-register-gazette,14,033,Narok,182,Narok West,0910,Naikarra,12941
+iebc-2022-register-gazette,14,034,Kajiado,183,Kajiado North,0911,Olkeri,31549
+iebc-2022-register-gazette,14,034,Kajiado,183,Kajiado North,0912,Ongata Rongai,27576
+iebc-2022-register-gazette,14,034,Kajiado,183,Kajiado North,0913,Nkaimurunya,33207
+iebc-2022-register-gazette,14,034,Kajiado,183,Kajiado North,0914,Oloolua,19810
+iebc-2022-register-gazette,14,034,Kajiado,183,Kajiado North,0915,Ngong,22738
+iebc-2022-register-gazette,14,034,Kajiado,184,Kajiado Central,0916,Purko,4848
+iebc-2022-register-gazette,14,034,Kajiado,184,Kajiado Central,0917,Ildamat,9535
+iebc-2022-register-gazette,14,034,Kajiado,184,Kajiado Central,0918,Dalalekutuk,17734
+iebc-2022-register-gazette,14,034,Kajiado,184,Kajiado Central,0919,Matapato North,16776
+iebc-2022-register-gazette,14,034,Kajiado,184,Kajiado Central,0920,Matapato South,16930
+iebc-2022-register-gazette,14,034,Kajiado,185,Kajiado East,0921,Kaputiei North,21660
+iebc-2022-register-gazette,14,034,Kajiado,185,Kajiado East,0922,Kitengela,38746
+iebc-2022-register-gazette,14,034,Kajiado,185,Kajiado East,0923,Oloosirkon/Sholinke,33748
+iebc-2022-register-gazette,14,034,Kajiado,185,Kajiado East,0924,Kenyawa-Poka,12782
+iebc-2022-register-gazette,14,034,Kajiado,185,Kajiado East,0925,Imaroro,9400
+iebc-2022-register-gazette,14,034,Kajiado,186,Kajiado West,0926,Keekonyokie,33307
+iebc-2022-register-gazette,14,034,Kajiado,186,Kajiado West,0927,Iloodokilani,9476
+iebc-2022-register-gazette,14,034,Kajiado,186,Kajiado West,0928,Magadi,11204
+iebc-2022-register-gazette,14,034,Kajiado,186,Kajiado West,0929,Ewuaso Oonkidong'i,16972
+iebc-2022-register-gazette,14,034,Kajiado,186,Kajiado West,0930,Mosiro,4214
+iebc-2022-register-gazette,14,034,Kajiado,187,Kajiado South,0931,Entonet/Lenkisim,12775
+iebc-2022-register-gazette,14,034,Kajiado,187,Kajiado South,0932,Mbirikani/Eselenkei,10725
+iebc-2022-register-gazette,14,034,Kajiado,187,Kajiado South,0933,Kuku,18515
+iebc-2022-register-gazette,14,034,Kajiado,187,Kajiado South,0934,Rombo,17467
+iebc-2022-register-gazette,14,034,Kajiado,187,Kajiado South,0935,Kimana,11579
+iebc-2022-register-gazette,14,035,Kericho,188,Kipkelion East,0936,Londiani,14597
+iebc-2022-register-gazette,14,035,Kericho,188,Kipkelion East,0937,Kedowa/Kimugul,21798
+iebc-2022-register-gazette,14,035,Kericho,188,Kipkelion East,0938,Chepseon,18219
+iebc-2022-register-gazette,14,035,Kericho,188,Kipkelion East,0939,Tendeno/Sorget,9065
+iebc-2022-register-gazette,14,035,Kericho,189,Kipkelion West,0940,Kunyak,8876
+iebc-2022-register-gazette,14,035,Kericho,189,Kipkelion West,0941,Kamasian,11827
+iebc-2022-register-gazette,14,035,Kericho,189,Kipkelion West,0942,Kipkelion,15140
+iebc-2022-register-gazette,14,035,Kericho,189,Kipkelion West,0943,Chilchila,17117
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0944,Kapsoit,16117
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0945,Ainamoi,10473
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0946,Kapkugerwet,17635
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0947,Kipchebor,16520
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0948,Kipchimchim,7969
+iebc-2022-register-gazette,14,035,Kericho,190,Ainamoi,0949,Kapsaos,16310
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0950,Kisiara,12486
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0951,Tebesonik,11471
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0952,Cheboin,13297
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0953,Chemosot,16344
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0954,Litein,15858
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0955,Cheplanget,13560
+iebc-2022-register-gazette,14,035,Kericho,191,Bureti,0956,Kapkatet,12304
+iebc-2022-register-gazette,14,035,Kericho,192,Belgut,0957,Waldai,20119
+iebc-2022-register-gazette,14,035,Kericho,192,Belgut,0958,Kabianga,21052
+iebc-2022-register-gazette,14,035,Kericho,192,Belgut,0959,Cheptororiet/Seretut,11964
+iebc-2022-register-gazette,14,035,Kericho,192,Belgut,0960,Chaik,10584
+iebc-2022-register-gazette,14,035,Kericho,192,Belgut,0961,Kapsuser,11456
+iebc-2022-register-gazette,14,035,Kericho,193,Sigowet/Soin,0962,Sigowet,18986
+iebc-2022-register-gazette,14,035,Kericho,193,Sigowet/Soin,0963,Kaplelartet,16262
+iebc-2022-register-gazette,14,035,Kericho,193,Sigowet/Soin,0964,Soliat,9682
+iebc-2022-register-gazette,14,035,Kericho,193,Sigowet/Soin,0965,Soin,10979
+iebc-2022-register-gazette,14,036,Bomet,194,Sotik,0966,Ndanai/Abosi,17049
+iebc-2022-register-gazette,14,036,Bomet,194,Sotik,0967,Chemagel,18870
+iebc-2022-register-gazette,14,036,Bomet,194,Sotik,0968,Kipsonoi,17736
+iebc-2022-register-gazette,14,036,Bomet,194,Sotik,0969,Kapletundo,20992
+iebc-2022-register-gazette,15,036,Bomet,194,Sotik,0970,Rongena/Manaret,12034
+iebc-2022-register-gazette,15,036,Bomet,195,Chepalungu,0971,Kong'asis,14005
+iebc-2022-register-gazette,15,036,Bomet,195,Chepalungu,0972,Nyangores,19286
+iebc-2022-register-gazette,15,036,Bomet,195,Chepalungu,0973,Sigor,15849
+iebc-2022-register-gazette,15,036,Bomet,195,Chepalungu,0974,Chebunyo,15982
+iebc-2022-register-gazette,15,036,Bomet,195,Chepalungu,0975,Siongiroi,15018
+iebc-2022-register-gazette,15,036,Bomet,196,Bomet East,0976,Merigi,14673
+iebc-2022-register-gazette,15,036,Bomet,196,Bomet East,0977,Kembu,12901
+iebc-2022-register-gazette,15,036,Bomet,196,Bomet East,0978,Longisa,14576
+iebc-2022-register-gazette,15,036,Bomet,196,Bomet East,0979,Kipreres,12101
+iebc-2022-register-gazette,15,036,Bomet,196,Bomet East,0980,Chemaner,9389
+iebc-2022-register-gazette,15,036,Bomet,197,Bomet Central,0981,Silibwet Township,17882
+iebc-2022-register-gazette,15,036,Bomet,197,Bomet Central,0982,Ndaraweta,12233
+iebc-2022-register-gazette,15,036,Bomet,197,Bomet Central,0983,Singorwet,12483
+iebc-2022-register-gazette,15,036,Bomet,197,Bomet Central,0984,Chesoen,17516
+iebc-2022-register-gazette,15,036,Bomet,197,Bomet Central,0985,Mutarakwa,11295
+iebc-2022-register-gazette,15,036,Bomet,198,Konoin,0986,Chepchabas,9316
+iebc-2022-register-gazette,15,036,Bomet,198,Konoin,0987,Kimulot,12321
+iebc-2022-register-gazette,15,036,Bomet,198,Konoin,0988,Mogogosiek,18069
+iebc-2022-register-gazette,15,036,Bomet,198,Konoin,0989,Boito,17019
+iebc-2022-register-gazette,15,036,Bomet,198,Konoin,0990,Embomos,18390
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0991,Mautuma,13465
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0992,Lugari,15331
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0993,Lumakanda,17655
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0994,Chekalini,11992
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0995,Chevaywa,14821
+iebc-2022-register-gazette,15,037,Kakamega,199,Lugari,0996,Lwandeti,13644
+iebc-2022-register-gazette,15,037,Kakamega,200,Likuyani,0997,Likuyani,16545
+iebc-2022-register-gazette,15,037,Kakamega,200,Likuyani,0998,Sango,12022
+iebc-2022-register-gazette,15,037,Kakamega,200,Likuyani,0999,Kongoni,14564
+iebc-2022-register-gazette,15,037,Kakamega,200,Likuyani,1000,Nzoia,16973
+iebc-2022-register-gazette,15,037,Kakamega,200,Likuyani,1001,Sinoko,12345
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1002,West Kabras,11699
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1003,Chemuche,14139
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1004,East Kabras,9995
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1005,Butali/Chegulo,15146
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1006,Manda-Shivanga,14677
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1007,Shirugu-Mugai,12238
+iebc-2022-register-gazette,15,037,Kakamega,201,Malava,1008,South Kabras,16523
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1009,Butsotso East,11165
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1010,Butsotso South,9094
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1011,Butsotso Central,13902
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1012,Sheywe,30312
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1013,Mahiakalo,9750
+iebc-2022-register-gazette,15,037,Kakamega,202,Lurambi,1014,Shirere,15404
+iebc-2022-register-gazette,15,037,Kakamega,203,Navakholo,1015,Ingostse-Mathia,10171
+iebc-2022-register-gazette,15,037,Kakamega,203,Navakholo,1016,Shinoyi-Shikomari-Esumeyia,11689
+iebc-2022-register-gazette,15,037,Kakamega,203,Navakholo,1017,Bunyala West,15946
+iebc-2022-register-gazette,15,037,Kakamega,203,Navakholo,1018,Bunyala East,11126
+iebc-2022-register-gazette,15,037,Kakamega,203,Navakholo,1019,Bunyala Central,15811
+iebc-2022-register-gazette,15,037,Kakamega,204,Mumias West,1020,Mumias Central,16551
+iebc-2022-register-gazette,15,037,Kakamega,204,Mumias West,1021,Mumias North,9113
+iebc-2022-register-gazette,15,037,Kakamega,204,Mumias West,1022,Etenje,13017
+iebc-2022-register-gazette,15,037,Kakamega,204,Mumias West,1023,Musanda,14636
+iebc-2022-register-gazette,15,037,Kakamega,205,Mumias East,1024,Lusheya/Lubinu,16731
+iebc-2022-register-gazette,15,037,Kakamega,205,Mumias East,1025,Malaha/Isongo/Makunga,14885
+iebc-2022-register-gazette,15,037,Kakamega,205,Mumias East,1026,East Wanga,18952
+iebc-2022-register-gazette,15,037,Kakamega,206,Matungu,1027,Koyonzo,19476
+iebc-2022-register-gazette,15,037,Kakamega,206,Matungu,1028,Kholera,14513
+iebc-2022-register-gazette,15,037,Kakamega,206,Matungu,1029,Khalaba,9414
+iebc-2022-register-gazette,15,037,Kakamega,206,Matungu,1030,Mayoni,15352
+iebc-2022-register-gazette,15,037,Kakamega,206,Matungu,1031,Namamali,15175
+iebc-2022-register-gazette,15,037,Kakamega,207,Butere,1032,Marama West,16581
+iebc-2022-register-gazette,15,037,Kakamega,207,Butere,1033,Marama Central,20328
+iebc-2022-register-gazette,15,037,Kakamega,207,Butere,1034,Marenyo - Shianda,10996
+iebc-2022-register-gazette,15,037,Kakamega,207,Butere,1035,Marama North,10961
+iebc-2022-register-gazette,15,037,Kakamega,207,Butere,1036,Marama South,11358
+iebc-2022-register-gazette,15,037,Kakamega,208,Khwisero,1037,Kisa North,10810
+iebc-2022-register-gazette,15,037,Kakamega,208,Khwisero,1038,Kisa East,10385
+iebc-2022-register-gazette,15,037,Kakamega,208,Khwisero,1039,Kisa West,10815
+iebc-2022-register-gazette,15,037,Kakamega,208,Khwisero,1040,Kisa Central,23081
+iebc-2022-register-gazette,15,037,Kakamega,209,Shinyalu,1041,Isukha North,11965
+iebc-2022-register-gazette,15,037,Kakamega,209,Shinyalu,1042,Murhanda,12994
+iebc-2022-register-gazette,16,037,Kakamega,209,Shinyalu,1043,Isukha Central,16111
+iebc-2022-register-gazette,16,037,Kakamega,209,Shinyalu,1044,Isukha South,16003
+iebc-2022-register-gazette,16,037,Kakamega,209,Shinyalu,1045,Isukha East,9724
+iebc-2022-register-gazette,16,037,Kakamega,209,Shinyalu,1046,Isukha West,10181
+iebc-2022-register-gazette,16,037,Kakamega,210,Ikolomani,1047,Idakho South,10404
+iebc-2022-register-gazette,16,037,Kakamega,210,Ikolomani,1048,Idakho East,15195
+iebc-2022-register-gazette,16,037,Kakamega,210,Ikolomani,1049,Idakho North,13605
+iebc-2022-register-gazette,16,037,Kakamega,210,Ikolomani,1050,Idakho Central,17095
+iebc-2022-register-gazette,16,038,Vihiga,211,Vihiga,1051,Lugaga-Wamuluma,17381
+iebc-2022-register-gazette,16,038,Vihiga,211,Vihiga,1052,South Maragoli,11192
+iebc-2022-register-gazette,16,038,Vihiga,211,Vihiga,1053,Central Maragoli,13114
+iebc-2022-register-gazette,16,038,Vihiga,211,Vihiga,1054,Mungoma,10602
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1055,Lyaduywa/Izava,14899
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1056,West Sabatia,11930
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1057,Chavakali,10564
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1058,North Maragoli,10314
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1059,Wodanga,11351
+iebc-2022-register-gazette,16,038,Vihiga,212,Sabatia,1060,Busali,11817
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1061,Shiru,12686
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1062,Gisambai,10216
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1063,Shamakhokho,14503
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1064,Banja,11950
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1065,Muhudu,9183
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1066,Tambua,10913
+iebc-2022-register-gazette,16,038,Vihiga,213,Hamisi,1067,Jepkoyai,10933
+iebc-2022-register-gazette,16,038,Vihiga,214,Luanda,1068,Luanda Township,10486
+iebc-2022-register-gazette,16,038,Vihiga,214,Luanda,1069,Wemilabi,11618
+iebc-2022-register-gazette,16,038,Vihiga,214,Luanda,1070,Mwibona,10132
+iebc-2022-register-gazette,16,038,Vihiga,214,Luanda,1071,Luanda South,11484
+iebc-2022-register-gazette,16,038,Vihiga,214,Luanda,1072,Emabungo,12590
+iebc-2022-register-gazette,16,038,Vihiga,215,Emuhaya,1073,North East Bunyore,16648
+iebc-2022-register-gazette,16,038,Vihiga,215,Emuhaya,1074,Central Bunyore,16731
+iebc-2022-register-gazette,16,038,Vihiga,215,Emuhaya,1075,West Bunyore,16806
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1076,Cheptais,13342
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1077,Chesikaki,11375
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1078,Chepyuk,11075
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1079,Kapkateny,12141
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1080,Kaptama,13714
+iebc-2022-register-gazette,16,039,Bungoma,216,Mt. Elgon,1081,Elgon,14512
+iebc-2022-register-gazette,16,039,Bungoma,217,Sirisia,1082,Namwela,13686
+iebc-2022-register-gazette,16,039,Bungoma,217,Sirisia,1083,Malakisi/South Kulisiru,17728
+iebc-2022-register-gazette,16,039,Bungoma,217,Sirisia,1084,Lwandanyi,17303
+iebc-2022-register-gazette,16,039,Bungoma,218,Kabuchai,1085,Kabuchai/Chwele,18288
+iebc-2022-register-gazette,16,039,Bungoma,218,Kabuchai,1086,West Nalondo,16198
+iebc-2022-register-gazette,16,039,Bungoma,218,Kabuchai,1087,Bwake/Luuya,15366
+iebc-2022-register-gazette,16,039,Bungoma,218,Kabuchai,1088,Mukuyuni,17369
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1089,South Bukusu,11587
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1090,Bumula,13425
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1091,Khasoko,9270
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1092,Kabula,9817
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1093,Kimaeti,15546
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1094,West Bukusu,9769
+iebc-2022-register-gazette,16,039,Bungoma,219,Bumula,1095,Siboti,12633
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1096,Bukembe West,10831
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1097,Bukembe East,13035
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1098,Township,17919
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1099,Khalaba,14167
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1100,Musikoma,15826
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1101,East Sang'alo,15555
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1102,Marakaru/Tuuti,16191
+iebc-2022-register-gazette,16,039,Bungoma,220,Kanduyi,1103,West Sang'alo,14809
+iebc-2022-register-gazette,16,039,Bungoma,221,Webuye East,1104,Mihuu,17438
+iebc-2022-register-gazette,16,039,Bungoma,221,Webuye East,1105,Ndivisi,17755
+iebc-2022-register-gazette,16,039,Bungoma,221,Webuye East,1106,Maraka,13757
+iebc-2022-register-gazette,16,039,Bungoma,222,Webuye West,1107,Misikhu,14118
+iebc-2022-register-gazette,16,039,Bungoma,222,Webuye West,1108,Sitikho,12540
+iebc-2022-register-gazette,16,039,Bungoma,222,Webuye West,1109,Matulo,16304
+iebc-2022-register-gazette,16,039,Bungoma,222,Webuye West,1110,Bokoli,15670
+iebc-2022-register-gazette,16,039,Bungoma,223,Kimilili,1111,Kibingei,15664
+iebc-2022-register-gazette,16,039,Bungoma,223,Kimilili,1112,Kimilili,19062
+iebc-2022-register-gazette,16,039,Bungoma,223,Kimilili,1113,Maeni,11452
+iebc-2022-register-gazette,16,039,Bungoma,223,Kimilili,1114,Kamukuywa,15409
+iebc-2022-register-gazette,16,039,Bungoma,224,Tongaren,1115,Mbakalo,13311
+iebc-2022-register-gazette,17,039,Bungoma,224,Tongaren,1116,Naitiri/Kabuyefwe,16232
+iebc-2022-register-gazette,17,039,Bungoma,224,Tongaren,1117,Milima,15700
+iebc-2022-register-gazette,17,039,Bungoma,224,Tongaren,1118,Ndalu/ Tabani,11250
+iebc-2022-register-gazette,17,039,Bungoma,224,Tongaren,1119,Tongaren,15124
+iebc-2022-register-gazette,17,039,Bungoma,224,Tongaren,1120,Soysambu/ Mitua,13335
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1121,Malaba Central,13248
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1122,Malaba North,8401
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1123,Ang'urai South,9821
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1124,Ang'urai North,10148
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1125,Ang'urai East,7764
+iebc-2022-register-gazette,17,040,Busia,225,Teso North,1126,Malaba South,10413
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1127,Ang'orom,13730
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1128,Chakol South,15351
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1129,Chakol North,9450
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1130,Amukura West,8862
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1131,Amukura East,11549
+iebc-2022-register-gazette,17,040,Busia,226,Teso South,1132,Amukura Central,12326
+iebc-2022-register-gazette,17,040,Busia,227,Nambale,1133,Nambale Township,17638
+iebc-2022-register-gazette,17,040,Busia,227,Nambale,1134,Bukhayo North/Waltsi,10945
+iebc-2022-register-gazette,17,040,Busia,227,Nambale,1135,Bukhayo East,11614
+iebc-2022-register-gazette,17,040,Busia,227,Nambale,1136,Bukhayo Central,10348
+iebc-2022-register-gazette,17,040,Busia,228,Matayos,1137,Bukhayo West,17548
+iebc-2022-register-gazette,17,040,Busia,228,Matayos,1138,Mayenje,8184
+iebc-2022-register-gazette,17,040,Busia,228,Matayos,1139,Matayos South,15980
+iebc-2022-register-gazette,17,040,Busia,228,Matayos,1140,Busibwabo,6500
+iebc-2022-register-gazette,17,040,Busia,228,Matayos,1141,Burumba,19496
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1142,Marachi West,11575
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1143,Kingandole,9906
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1144,Marachi Central,11685
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1145,Marachi East,11105
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1146,Marachi North,12937
+iebc-2022-register-gazette,17,040,Busia,229,Butula,1147,Elugulu,10169
+iebc-2022-register-gazette,17,040,Busia,230,Funyula,1148,Namboboto Nambuku,15900
+iebc-2022-register-gazette,17,040,Busia,230,Funyula,1149,Nangina,12527
+iebc-2022-register-gazette,17,040,Busia,230,Funyula,1150,Ageng'a Nanguba,14284
+iebc-2022-register-gazette,17,040,Busia,230,Funyula,1151,Bwiri,11320
+iebc-2022-register-gazette,17,040,Busia,231,Budalangi,1152,Bunyala Central,7725
+iebc-2022-register-gazette,17,040,Busia,231,Budalangi,1153,Bunyala North,13637
+iebc-2022-register-gazette,17,040,Busia,231,Budalangi,1154,Bunyala West,14863
+iebc-2022-register-gazette,17,040,Busia,231,Budalangi,1155,Bunyala South,9807
+iebc-2022-register-gazette,17,041,Siaya,232,Ugenya,1156,West Ugenya,18973
+iebc-2022-register-gazette,17,041,Siaya,232,Ugenya,1157,Ukwala,14870
+iebc-2022-register-gazette,17,041,Siaya,232,Ugenya,1158,North Ugenya,16987
+iebc-2022-register-gazette,17,041,Siaya,232,Ugenya,1159,East Ugenya,18197
+iebc-2022-register-gazette,17,041,Siaya,233,Ugunja,1160,Sidindi,14980
+iebc-2022-register-gazette,17,041,Siaya,233,Ugunja,1161,Sigomere,18052
+iebc-2022-register-gazette,17,041,Siaya,233,Ugunja,1162,Ugunja,27082
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1163,Usonga,9273
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1164,West Alego,19154
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1165,Central Alego,18893
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1166,Siaya Township,26832
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1167,North Alego,19005
+iebc-2022-register-gazette,17,041,Siaya,234,Alego Usonga,1168,South East Alego,28845
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1169,North Gem,19321
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1170,West Gem,14228
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1171,Central Gem,13633
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1172,Yala Township,13874
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1173,East Gem,13952
+iebc-2022-register-gazette,17,041,Siaya,235,Gem,1174,South Gem,18560
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1175,West Yimbo,15638
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1176,Central Sakwa,13782
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1177,South Sakwa,14827
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1178,Yimbo East,17008
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1179,West Sakwa,21323
+iebc-2022-register-gazette,17,041,Siaya,236,Bondo,1180,North Sakwa,21457
+iebc-2022-register-gazette,17,041,Siaya,237,Rarieda,1181,East Asembo,21741
+iebc-2022-register-gazette,17,041,Siaya,237,Rarieda,1182,West Asembo,21599
+iebc-2022-register-gazette,17,041,Siaya,237,Rarieda,1183,North Uyoma,13158
+iebc-2022-register-gazette,17,041,Siaya,237,Rarieda,1184,South Uyoma,11140
+iebc-2022-register-gazette,17,041,Siaya,237,Rarieda,1185,West Uyoma,17211
+iebc-2022-register-gazette,17,042,Kisumu,238,Kisumu East,1186,Kajulu,26717
+iebc-2022-register-gazette,17,042,Kisumu,238,Kisumu East,1187,Kolwa East,15294
+iebc-2022-register-gazette,17,042,Kisumu,238,Kisumu East,1188,Manyatta 'B',15095
+iebc-2022-register-gazette,18,042,Kisumu,238,Kisumu East,1189,Nyalenda 'A',13765
+iebc-2022-register-gazette,18,042,Kisumu,238,Kisumu East,1190,Kolwa Central,22306
+iebc-2022-register-gazette,18,042,Kisumu,239,Kisumu West,1191,South West Kisumu,15592
+iebc-2022-register-gazette,18,042,Kisumu,239,Kisumu West,1192,Central Kisumu,21829
+iebc-2022-register-gazette,18,042,Kisumu,239,Kisumu West,1193,Kisumu North,17599
+iebc-2022-register-gazette,18,042,Kisumu,239,Kisumu West,1194,West Kisumu,13932
+iebc-2022-register-gazette,18,042,Kisumu,239,Kisumu West,1195,North West Kisumu,13975
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1196,Railways,25365
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1197,Migosi,18193
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1198,Shaurimoyo Kaloleni,17675
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1199,Market Milimani,29278
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1200,Kondele,23019
+iebc-2022-register-gazette,18,042,Kisumu,240,Kisumu Central,1201,Nyalenda B,16619
+iebc-2022-register-gazette,18,042,Kisumu,241,Seme,1202,West Seme,17896
+iebc-2022-register-gazette,18,042,Kisumu,241,Seme,1203,Central Seme,14995
+iebc-2022-register-gazette,18,042,Kisumu,241,Seme,1204,East Seme,13920
+iebc-2022-register-gazette,18,042,Kisumu,241,Seme,1205,North Seme,15234
+iebc-2022-register-gazette,18,042,Kisumu,242,Nyando,1206,East Kano/Wawidhi,10146
+iebc-2022-register-gazette,18,042,Kisumu,242,Nyando,1207,Awasi/Onjiko,18448
+iebc-2022-register-gazette,18,042,Kisumu,242,Nyando,1208,Ahero,18131
+iebc-2022-register-gazette,18,042,Kisumu,242,Nyando,1209,Kabonyo/Kanyagwal,13012
+iebc-2022-register-gazette,18,042,Kisumu,242,Nyando,1210,Kobura,21020
+iebc-2022-register-gazette,18,042,Kisumu,243,Muhoroni,1211,Miwani,10846
+iebc-2022-register-gazette,18,042,Kisumu,243,Muhoroni,1212,Ombeyi,13969
+iebc-2022-register-gazette,18,042,Kisumu,243,Muhoroni,1213,Masogo/Nyang'oma,18629
+iebc-2022-register-gazette,18,042,Kisumu,243,Muhoroni,1214,Chemelil,16933
+iebc-2022-register-gazette,18,042,Kisumu,243,Muhoroni,1215,Muhoroni/Koru,19388
+iebc-2022-register-gazette,18,042,Kisumu,244,Nyakach,1216,South West Nyakach,10003
+iebc-2022-register-gazette,18,042,Kisumu,244,Nyakach,1217,North Nyakach,21438
+iebc-2022-register-gazette,18,042,Kisumu,244,Nyakach,1218,Central Nyakach,14199
+iebc-2022-register-gazette,18,042,Kisumu,244,Nyakach,1219,West Nyakach,14900
+iebc-2022-register-gazette,18,042,Kisumu,244,Nyakach,1220,South East Nyakach,17394
+iebc-2022-register-gazette,18,043,Homa Bay,245,Kasipul,1221,West Kasipul,14303
+iebc-2022-register-gazette,18,043,Homa Bay,245,Kasipul,1222,South Kasipul,14318
+iebc-2022-register-gazette,18,043,Homa Bay,245,Kasipul,1223,Central Kasipul,15476
+iebc-2022-register-gazette,18,043,Homa Bay,245,Kasipul,1224,East Kamagak,9074
+iebc-2022-register-gazette,18,043,Homa Bay,245,Kasipul,1225,West Kamagak,14342
+iebc-2022-register-gazette,18,043,Homa Bay,246,Kabondo Kasipul,1226,Kabondo East,17062
+iebc-2022-register-gazette,18,043,Homa Bay,246,Kabondo Kasipul,1227,Kabondo West,16927
+iebc-2022-register-gazette,18,043,Homa Bay,246,Kabondo Kasipul,1228,Kokwanyo/Kakelo,15402
+iebc-2022-register-gazette,18,043,Homa Bay,246,Kabondo Kasipul,1229,Kojwach,10519
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1230,West Karachuonyo,11870
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1231,North Karachuonyo,13731
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1232,Central,12560
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1233,Kanyaluo,11255
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1234,Kibiri,12053
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1235,Wangchieng,19362
+iebc-2022-register-gazette,18,043,Homa Bay,247,Karachuonyo,1236,Kendu Bay Town,13350
+iebc-2022-register-gazette,18,043,Homa Bay,248,Rangwe,1237,West Gem,12456
+iebc-2022-register-gazette,18,043,Homa Bay,248,Rangwe,1238,East Gem,13448
+iebc-2022-register-gazette,18,043,Homa Bay,248,Rangwe,1239,Kagan,16000
+iebc-2022-register-gazette,18,043,Homa Bay,248,Rangwe,1240,Kochia,16982
+iebc-2022-register-gazette,18,043,Homa Bay,249,Homa Bay Town,1241,Homa Bay Central,21119
+iebc-2022-register-gazette,18,043,Homa Bay,249,Homa Bay Town,1242,Homa Bay Arujo,13283
+iebc-2022-register-gazette,18,043,Homa Bay,249,Homa Bay Town,1243,Homa Bay West,8283
+iebc-2022-register-gazette,18,043,Homa Bay,249,Homa Bay Town,1244,Homa Bay East,15650
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1245,Kwabwai,16085
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1246,Kanyadoto,9315
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1247,Kanyikela,5350
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1248,Kabuoch North,19358
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1249,Kabuoch South/Pala,13741
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1250,Kanyamwa Kologi,13399
+iebc-2022-register-gazette,18,043,Homa Bay,250,Ndhiwa,1251,Kanyamwa Kosewe,19486
+iebc-2022-register-gazette,18,043,Homa Bay,251,Suba North,1252,Mfangano Island,10569
+iebc-2022-register-gazette,18,043,Homa Bay,251,Suba North,1253,Rusinga Island,14320
+iebc-2022-register-gazette,18,043,Homa Bay,251,Suba North,1254,Kasgunga,12876
+iebc-2022-register-gazette,18,043,Homa Bay,251,Suba North,1255,Gembe,9941
+iebc-2022-register-gazette,18,043,Homa Bay,251,Suba North,1256,Lambwe,12968
+iebc-2022-register-gazette,18,043,Homa Bay,252,Suba South,1257,Gwassi South,18433
+iebc-2022-register-gazette,18,043,Homa Bay,252,Suba South,1258,Gwassi North,15405
+iebc-2022-register-gazette,18,043,Homa Bay,252,Suba South,1259,Kaksingri West,13960
+iebc-2022-register-gazette,18,043,Homa Bay,252,Suba South,1260,Ruma-Kaksingri,7040
+iebc-2022-register-gazette,18,044,Migori,253,Rongo,1261,North Kamagambo,10426
+iebc-2022-register-gazette,19,044,Migori,253,Rongo,1262,Central Kamagambo,19077
+iebc-2022-register-gazette,19,044,Migori,253,Rongo,1263,East Kamagambo,16141
+iebc-2022-register-gazette,19,044,Migori,253,Rongo,1264,South Kamagambo,13537
+iebc-2022-register-gazette,19,044,Migori,254,Awendo,1265,North Sakwa,11768
+iebc-2022-register-gazette,19,044,Migori,254,Awendo,1266,South Sakwa,17750
+iebc-2022-register-gazette,19,044,Migori,254,Awendo,1267,West Sakwa,11831
+iebc-2022-register-gazette,19,044,Migori,254,Awendo,1268,Central Sakwa,14623
+iebc-2022-register-gazette,19,044,Migori,255,Suna East,1269,God Jope,10344
+iebc-2022-register-gazette,19,044,Migori,255,Suna East,1270,Suna Central,18244
+iebc-2022-register-gazette,19,044,Migori,255,Suna East,1271,Kakrao,16948
+iebc-2022-register-gazette,19,044,Migori,255,Suna East,1272,Kwa,8929
+iebc-2022-register-gazette,19,044,Migori,256,Suna West,1273,Wiga,13692
+iebc-2022-register-gazette,19,044,Migori,256,Suna West,1274,Wasweta Ii,12007
+iebc-2022-register-gazette,19,044,Migori,256,Suna West,1275,Ragana-Oruba,20216
+iebc-2022-register-gazette,19,044,Migori,256,Suna West,1276,Wasimbete,10771
+iebc-2022-register-gazette,19,044,Migori,257,Uriri,1277,West Kanyamkago,14886
+iebc-2022-register-gazette,19,044,Migori,257,Uriri,1278,North Kanyamkago,16336
+iebc-2022-register-gazette,19,044,Migori,257,Uriri,1279,Central Kanyamkago,10295
+iebc-2022-register-gazette,19,044,Migori,257,Uriri,1280,South Kanyamkago,16057
+iebc-2022-register-gazette,19,044,Migori,257,Uriri,1281,East Kanyamkago,7489
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1282,Kachien'g,10551
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1283,Kanyasa,7748
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1284,North Kadem,15113
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1285,Macalder/Kanyarwanda,13187
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1286,Kaler,5727
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1287,Got Kachola,10923
+iebc-2022-register-gazette,19,044,Migori,258,Nyatike,1288,Muhuru,10183
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1289,Bukira East,8957
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1290,Bukira Centrl/Ikerege,7865
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1291,Isibania,9169
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1292,Makerero,6056
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1293,Masaba,9214
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1294,Tagare,9780
+iebc-2022-register-gazette,19,044,Migori,259,Kuria West,1295,Nyamosense/Komosoko,11203
+iebc-2022-register-gazette,19,044,Migori,260,Kuria East,1296,Gokeharaka/Getambwega,7962
+iebc-2022-register-gazette,19,044,Migori,260,Kuria East,1297,Ntimaru West,8628
+iebc-2022-register-gazette,19,044,Migori,260,Kuria East,1298,Ntimaru East,5591
+iebc-2022-register-gazette,19,044,Migori,260,Kuria East,1299,Nyabasi East,8930
+iebc-2022-register-gazette,19,044,Migori,260,Kuria East,1300,Nyabasi West,10865
+iebc-2022-register-gazette,19,045,Kisii,261,Bonchari,1301,Bomariba,11167
+iebc-2022-register-gazette,19,045,Kisii,261,Bonchari,1302,Bogiakumu,17744
+iebc-2022-register-gazette,19,045,Kisii,261,Bonchari,1303,Bomorenda,17363
+iebc-2022-register-gazette,19,045,Kisii,261,Bonchari,1304,Riana,18356
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1305,Tabaka,16395
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1306,Boikang'a,10127
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1307,Bogetenga,14408
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1308,Borabu / Chitago,17760
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1309,Moticho,12699
+iebc-2022-register-gazette,19,045,Kisii,262,South Mugirango,1310,Getenga,7615
+iebc-2022-register-gazette,19,045,Kisii,263,Bomachoge Borabu,1311,Bombaba Borabu,12474
+iebc-2022-register-gazette,19,045,Kisii,263,Bomachoge Borabu,1312,Boochi Borabu,8650
+iebc-2022-register-gazette,19,045,Kisii,263,Bomachoge Borabu,1313,Bokimonge,18795
+iebc-2022-register-gazette,19,045,Kisii,263,Bomachoge Borabu,1314,Magenche,17072
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1315,Masige West,12614
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1316,Masige East,11667
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1317,Basi Central,13122
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1318,Nyacheki,16988
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1319,Basi Bogetaorio,16319
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1320,Bobasi Chache,12997
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1321,Sameta/Mokwerero,11884
+iebc-2022-register-gazette,19,045,Kisii,264,Bobasi,1322,Bobasi Boitangare,10469
+iebc-2022-register-gazette,19,045,Kisii,265,Bomachoge Chache,1323,Majoge Basi,13016
+iebc-2022-register-gazette,19,045,Kisii,265,Bomachoge Chache,1324,Boochi/Tendere,17987
+iebc-2022-register-gazette,19,045,Kisii,265,Bomachoge Chache,1325,Bosoti/Sengera,18298
+iebc-2022-register-gazette,19,045,Kisii,266,Nyaribari Masaba,1326,Ichuni,15662
+iebc-2022-register-gazette,19,045,Kisii,266,Nyaribari Masaba,1327,Nyamasibi,11782
+iebc-2022-register-gazette,19,045,Kisii,266,Nyaribari Masaba,1328,Masimba,14188
+iebc-2022-register-gazette,19,045,Kisii,266,Nyaribari Masaba,1329,Gesusu,14569
+iebc-2022-register-gazette,19,045,Kisii,266,Nyaribari Masaba,1330,Kiamokama,12392
+iebc-2022-register-gazette,19,045,Kisii,267,Nyaribari Chache,1331,Bobaracho,19235
+iebc-2022-register-gazette,19,045,Kisii,267,Nyaribari Chache,1332,Kisii Central,24550
+iebc-2022-register-gazette,19,045,Kisii,267,Nyaribari Chache,1333,Keumbu,10022
+iebc-2022-register-gazette,19,045,Kisii,267,Nyaribari Chache,1334,Kiogoro,10510
+iebc-2022-register-gazette,20,045,Kisii,267,Nyaribari Chache,1335,Birongo,11320
+iebc-2022-register-gazette,20,045,Kisii,267,Nyaribari Chache,1336,Ibeno,12916
+iebc-2022-register-gazette,20,045,Kisii,268,Kitutu Chache North,1337,Monyerero,15350
+iebc-2022-register-gazette,20,045,Kisii,268,Kitutu Chache North,1338,Sensi,15165
+iebc-2022-register-gazette,20,045,Kisii,268,Kitutu Chache North,1339,Marani,15466
+iebc-2022-register-gazette,20,045,Kisii,268,Kitutu Chache North,1340,Kegogi,10989
+iebc-2022-register-gazette,20,045,Kisii,269,Kitutu Chache South,1341,Bogusero,12271
+iebc-2022-register-gazette,20,045,Kisii,269,Kitutu Chache South,1342,Bogeka,7774
+iebc-2022-register-gazette,20,045,Kisii,269,Kitutu Chache South,1343,Nyakoe,12178
+iebc-2022-register-gazette,20,045,Kisii,269,Kitutu Chache South,1344,Kitutu Central,24345
+iebc-2022-register-gazette,20,045,Kisii,269,Kitutu Chache South,1345,Nyatieko,10340
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1346,Rigoma,19808
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1347,Gachuba,16245
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1348,Kemera,18264
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1349,Magombo,13683
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1350,Manga,19212
+iebc-2022-register-gazette,20,046,Nyamira,270,Kitutu Masaba,1351,Gesima,19057
+iebc-2022-register-gazette,20,046,Nyamira,271,West Mugirango,1352,Nyamaiya,16431
+iebc-2022-register-gazette,20,046,Nyamira,271,West Mugirango,1353,Bogichora,21267
+iebc-2022-register-gazette,20,046,Nyamira,271,West Mugirango,1354,Bosamaro,20028
+iebc-2022-register-gazette,20,046,Nyamira,271,West Mugirango,1355,Bonyamatuta,15455
+iebc-2022-register-gazette,20,046,Nyamira,271,West Mugirango,1356,Township,15018
+iebc-2022-register-gazette,20,046,Nyamira,272,North Mugirango,1357,Itibo,13950
+iebc-2022-register-gazette,20,046,Nyamira,272,North Mugirango,1358,Bomwagamo,10152
+iebc-2022-register-gazette,20,046,Nyamira,272,North Mugirango,1359,Bokeira,13595
+iebc-2022-register-gazette,20,046,Nyamira,272,North Mugirango,1360,Magwagwa,12780
+iebc-2022-register-gazette,20,046,Nyamira,272,North Mugirango,1361,Ekerenyo,14273
+iebc-2022-register-gazette,20,046,Nyamira,273,Borabu,1362,Mekenene,10730
+iebc-2022-register-gazette,20,046,Nyamira,273,Borabu,1363,Kiabonyoru,22625
+iebc-2022-register-gazette,20,046,Nyamira,273,Borabu,1364,Nyansiongo,16050
+iebc-2022-register-gazette,20,046,Nyamira,273,Borabu,1365,Esise,14660
+iebc-2022-register-gazette,20,047,Nairobi City,274,Westlands,1366,Kitisuru,29237
+iebc-2022-register-gazette,20,047,Nairobi City,274,Westlands,1367,Parklands/Highridge,37144
+iebc-2022-register-gazette,20,047,Nairobi City,274,Westlands,1368,Karura,29548
+iebc-2022-register-gazette,20,047,Nairobi City,274,Westlands,1369,Kangemi,32551
+iebc-2022-register-gazette,20,047,Nairobi City,274,Westlands,1370,Mountain View,32259
+iebc-2022-register-gazette,20,047,Nairobi City,275,Dagoretti North,1371,Kilimani,38927
+iebc-2022-register-gazette,20,047,Nairobi City,275,Dagoretti North,1372,Kawangware,28468
+iebc-2022-register-gazette,20,047,Nairobi City,275,Dagoretti North,1373,Gatina,34831
+iebc-2022-register-gazette,20,047,Nairobi City,275,Dagoretti North,1374,Kileleshwa,26343
+iebc-2022-register-gazette,20,047,Nairobi City,275,Dagoretti North,1375,Kabiro,29090
+iebc-2022-register-gazette,20,047,Nairobi City,276,Dagoretti South,1376,Mutu-Ini,13484
+iebc-2022-register-gazette,20,047,Nairobi City,276,Dagoretti South,1377,Ngando,24892
+iebc-2022-register-gazette,20,047,Nairobi City,276,Dagoretti South,1378,Riruta,37766
+iebc-2022-register-gazette,20,047,Nairobi City,276,Dagoretti South,1379,Uthiru/Ruthimitu,19657
+iebc-2022-register-gazette,20,047,Nairobi City,276,Dagoretti South,1380,Waithaka,19131
+iebc-2022-register-gazette,20,047,Nairobi City,277,Langata,1381,Karen,34450
+iebc-2022-register-gazette,20,047,Nairobi City,277,Langata,1382,Nairobi West,18386
+iebc-2022-register-gazette,20,047,Nairobi City,277,Langata,1383,Mugumu-Ini,37864
+iebc-2022-register-gazette,20,047,Nairobi City,277,Langata,1384,South C,33149
+iebc-2022-register-gazette,20,047,Nairobi City,277,Langata,1385,Nyayo Highrise,21800
+iebc-2022-register-gazette,20,047,Nairobi City,278,Kibra,1386,Laini Saba,19378
+iebc-2022-register-gazette,20,047,Nairobi City,278,Kibra,1387,Lindi,19082
+iebc-2022-register-gazette,20,047,Nairobi City,278,Kibra,1388,Makina,28408
+iebc-2022-register-gazette,20,047,Nairobi City,278,Kibra,1389,Woodley/Kenyatta Golf Course,28972
+iebc-2022-register-gazette,20,047,Nairobi City,278,Kibra,1390,Sarangombe,32442
+iebc-2022-register-gazette,20,047,Nairobi City,279,Roysambu,1391,Githurai,35899
+iebc-2022-register-gazette,20,047,Nairobi City,279,Roysambu,1392,Kahawa West,38586
+iebc-2022-register-gazette,20,047,Nairobi City,279,Roysambu,1393,Zimmerman,30701
+iebc-2022-register-gazette,20,047,Nairobi City,279,Roysambu,1394,Roysambu,31158
+iebc-2022-register-gazette,20,047,Nairobi City,279,Roysambu,1395,Kahawa,17428
+iebc-2022-register-gazette,20,047,Nairobi City,280,Kasarani,1396,Clay City,34387
+iebc-2022-register-gazette,20,047,Nairobi City,280,Kasarani,1397,Mwiki,27837
+iebc-2022-register-gazette,20,047,Nairobi City,280,Kasarani,1398,Kasarani,27525
+iebc-2022-register-gazette,20,047,Nairobi City,280,Kasarani,1399,Njiru,28140
+iebc-2022-register-gazette,20,047,Nairobi City,280,Kasarani,1400,Ruai,37361
+iebc-2022-register-gazette,20,047,Nairobi City,281,Ruaraka,1401,Baba Dogo,29419
+iebc-2022-register-gazette,20,047,Nairobi City,281,Ruaraka,1402,Utalii,27599
+iebc-2022-register-gazette,20,047,Nairobi City,281,Ruaraka,1403,Mathare North,29334
+iebc-2022-register-gazette,20,047,Nairobi City,281,Ruaraka,1404,Lucky Summer,20690
+iebc-2022-register-gazette,20,047,Nairobi City,281,Ruaraka,1405,Korogocho,17440
+iebc-2022-register-gazette,20,047,Nairobi City,282,Embakasi South,1406,Imara Daima,38096
+iebc-2022-register-gazette,20,047,Nairobi City,282,Embakasi South,1407,Kwa Njenga,28554
+iebc-2022-register-gazette,21,047,Nairobi City,282,Embakasi South,1408,Kwa Reuben,33591
+iebc-2022-register-gazette,21,047,Nairobi City,282,Embakasi South,1409,Pipeline,37900
+iebc-2022-register-gazette,21,047,Nairobi City,282,Embakasi South,1410,Kware,29812
+iebc-2022-register-gazette,21,047,Nairobi City,283,Embakasi North,1411,Kariobangi North,24500
+iebc-2022-register-gazette,21,047,Nairobi City,283,Embakasi North,1412,Dandora Area I,20543
+iebc-2022-register-gazette,21,047,Nairobi City,283,Embakasi North,1413,Dandora Area Ii,19761
+iebc-2022-register-gazette,21,047,Nairobi City,283,Embakasi North,1414,Dandora Area Iii,21247
+iebc-2022-register-gazette,21,047,Nairobi City,283,Embakasi North,1415,Dandora Area Iv,27293
+iebc-2022-register-gazette,21,047,Nairobi City,284,Embakasi Central,1416,Kayole North,25563
+iebc-2022-register-gazette,21,047,Nairobi City,284,Embakasi Central,1417,Kayole Central,26855
+iebc-2022-register-gazette,21,047,Nairobi City,284,Embakasi Central,1418,Kayole South,41154
+iebc-2022-register-gazette,21,047,Nairobi City,284,Embakasi Central,1419,Komarock,33127
+iebc-2022-register-gazette,21,047,Nairobi City,284,Embakasi Central,1420,Matopeni/Spring Valley,19193
+iebc-2022-register-gazette,21,047,Nairobi City,285,Embakasi East,1421,Upper Savannah,28928
+iebc-2022-register-gazette,21,047,Nairobi City,285,Embakasi East,1422,Lower Savannah,30104
+iebc-2022-register-gazette,21,047,Nairobi City,285,Embakasi East,1423,Embakasi,46291
+iebc-2022-register-gazette,21,047,Nairobi City,285,Embakasi East,1424,Utawala,25707
+iebc-2022-register-gazette,21,047,Nairobi City,285,Embakasi East,1425,Mihango,23569
+iebc-2022-register-gazette,21,047,Nairobi City,286,Embakasi West,1426,Umoja I,40554
+iebc-2022-register-gazette,21,047,Nairobi City,286,Embakasi West,1427,Umoja Ii,39562
+iebc-2022-register-gazette,21,047,Nairobi City,286,Embakasi West,1428,Mowlem,23423
+iebc-2022-register-gazette,21,047,Nairobi City,286,Embakasi West,1429,Kariobangi South,38339
+iebc-2022-register-gazette,21,047,Nairobi City,287,Makadara,1430,Maringo/Hamza,39821
+iebc-2022-register-gazette,21,047,Nairobi City,287,Makadara,1431,Viwandani,24650
+iebc-2022-register-gazette,21,047,Nairobi City,287,Makadara,1432,Harambee,36498
+iebc-2022-register-gazette,21,047,Nairobi City,287,Makadara,1433,Makongeni,28658
+iebc-2022-register-gazette,21,047,Nairobi City,288,Kamukunji,1434,Pumwani,39130
+iebc-2022-register-gazette,21,047,Nairobi City,288,Kamukunji,1435,Eastleigh North,27523
+iebc-2022-register-gazette,21,047,Nairobi City,288,Kamukunji,1436,Eastleigh South,28019
+iebc-2022-register-gazette,21,047,Nairobi City,288,Kamukunji,1437,Airbase,16352
+iebc-2022-register-gazette,21,047,Nairobi City,288,Kamukunji,1438,California,17492
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1439,Nairobi Central,52186
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1440,Ngara,27816
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1441,Pangani,18494
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1442,Ziwani/Kariokor,16790
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1443,Landimawe,20436
+iebc-2022-register-gazette,21,047,Nairobi City,289,Starehe,1444,Nairobi South,33853
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1445,Hospital,12512
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1446,Mabatini,20976
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1447,Huruma,23018
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1448,Ngei,24699
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1449,Mlango Kubwa,22765
+iebc-2022-register-gazette,21,047,Nairobi City,290,Mathare,1450,Kiamaiko,19193
