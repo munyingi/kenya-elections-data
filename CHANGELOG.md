@@ -4,9 +4,35 @@ Every change to a published figure is listed here, newest first. This file will 
 
 ## Unreleased
 
+- Corrected 2017 governor, senator, woman rep and MP candidate names. The extractor gave every wrapped name line to
+  the row below it, so a name could lose its last part and the next candidate could gain it ("Migudo Peter Nyong'o"
+  for Peter Anyang' Nyong'o; "Omar Hassan Ali Joho" for Hassan Ali Joho). Each wrapped line now goes to its own row,
+  and letter-spaced surname endings are joined ("Lonyang'ap" plus "U O" is Lonyang'apuo). Winner names changed: 42
+  governors, 18 senators, 15 woman reps, 1 MP. No vote figure changed; every party seat count still matches Tables 4
+  to 7.
+- Completed 136 2013 county assembly winners' names where the schedule row wraps: words of the ward name had run into
+  the name ("Kaloleni Priscah Auma Misachi") or first names had been lost ("Omondi Kadede"). The full name is taken
+  from the same report's section 11 results, only when exactly one candidate there contains every printed name; each
+  change is listed in `quality_flags`.
+
 - Added County Assembly (MCA) elections: every 2017 candidate in 1,447 wards (IEBC 2017 Data Report, section 5.7) in
   `results` and `result_units`, and winners for 2013 (gazette schedule in IEBC 2013 Election Data) and 2017 in `winners`.
   Four checks compare them with the seat tables the two reports print.
+- Added 2013 MCA results for every candidate (9,793 in 1,441 wards) from section 11 of the IEBC 2013 Election Data,
+  checked against the ward totals it prints; the gazetted 2013 winners are compared with them.
+- `nominated_members`: added the 32 members nominated to Parliament in 2017 (Gazette Notice 8379); added `status` and
+  `category_group` columns; kept 3 county seats the 2022 notices left unfilled (Lamu, Kitui) as "not allocated".
+- Fixed `nominated_members` 2022: two Lamu rows where the notice prints an ID number in the gender column (the number is no
+  longer carried into the name; sex recorded as Female with a note); the parties of the two Senate members for persons with
+  disabilities; a Turkana row renumbered by Gazette Notice 11259; stray characters in two categories. Rows a notice numbers
+  twice are now noted.
+- Added `nominated_members`: the 758 members nominated from party lists after the 2022 election (Gazette Notices
+  10537, 10710, 10712 and 11259). The truncated ID numbers the notices print are not included.
+- Added 2022 MCA winners for all 1,450 wards from Gazette Notices 9956, 10535 and 15569, with two checks.
+- 2017 MCA winners now come from Gazette Notice 8240 (with its corrigenda and Notice 11488) and are checked against the
+  report's ward results; this gives a winner for 10 wards the results could not decide.
+- 2013 MCA winners: ward names that had run into 93 winners' names removed; 10 names that had not been read recovered;
+  3 wards the schedule prints as postponed no longer carry a winner.
 - Added `register_2026`: registered voters at 8 December 2026 by county and constituency, age band and sex (IEBC
   PR050/151226), with four checks.
 - Added `registration_drive_2026`: new voters, transfers and changes of particulars by county, 30 March to 28 April 2026

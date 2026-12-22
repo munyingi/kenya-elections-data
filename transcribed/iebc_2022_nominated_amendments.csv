@@ -1,0 +1,17 @@
+source_id,page_reference,house,county_code,list,no,action,name,gender,category,party,new_no,note
+iebc-2022-nominated-parliament-corrigenda,"Gazette Notice 10710; First Schedule, page 7022, row 8",national_assembly,,National Assembly,12,fill,Abubakar Ahmed Talib,Male,Ethnic Minority,Wiper Democratic Movement,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7074, row 4, no. 3",county_assembly,40,marginalised,3,fill,Said Jelle Ali,Female,Youth,Democratic Action Party- Kenya,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7074, row 2, no. 3",county_assembly,39,marginalised,3,fill,Allan Nyongesa Wanyama,Male,Youth,Democratic Action Party- Kenya,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7068, row 5, no. 4, column 3",county_assembly,1,marginalised,4,gender,,Male,,,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7068, row 4, no. 3, column 3",county_assembly,5,marginalised,3,gender,,Male,,,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7074, row 3, no. 2",county_assembly,41,marginalised,2,fill,Fredrick Odhiambo Oloo,Male,,Orange Democratic Movement,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7071, row 3, no. 2",county_assembly,21,marginalised,2,fill,Esther Nyawira Kamindo,Female,,United Democratic Alliance,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7073, row 3, no. 2",county_assembly,34,marginalised,2,fill,Betty Mula Taany,Female,,United Democratic Alliance,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7079, row 7, no. 6 (printed under the marginalised list heading; no. 6 is on the gender top-up list)",county_assembly,17,gender_top_up,6,replace,Fiametta Mwikali Ndunda,Female,,Wiper Democratic Movement,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7085, row 10, no. 9",county_assembly,40,gender_top_up,9,fill,Rose Amoit,Female,,Democratic Action Party- Kenya,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7085, row 11, no. 10",county_assembly,40,gender_top_up,10,fill,Rachael Joy Wanga,Female,,Democratic Action Party- Kenya,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7081, row 9, no. 8",county_assembly,23,gender_top_up,8,fill,Rebecca Asinyon Esekon,Female,,United Democratic Alliance,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7081, row 14, no. 13",county_assembly,23,gender_top_up,13,fill,Sarah Abdi Abdillahi,Female,,Mabadiliko Party of Kenya,,
+iebc-2022-nominated-county-assemblies-addendum,"Gazette Notice 11259; page 7081, row 13, no. 11 (delete the number 11, replace with 12)",county_assembly,23,gender_top_up,11,renumber,Martha Namii Longor,,,,12,
+iebc-2022-nominated-county-assemblies-gazette,"Gazette Notice 10712; Lamu gender top-up list, no. 5",county_assembly,5,gender_top_up,5,sex_not_printed,Beatrice Wamaitha Munge,Female,,,,"sex not printed: the notice prints an ID number in the gender column; recorded as Female, like every other member of this gender top-up list"
+iebc-2022-nominated-county-assemblies-gazette,"Gazette Notice 10712; Lamu gender top-up list, no. 6",county_assembly,5,gender_top_up,6,sex_not_printed,Mercy Wangeci Nyambura,Female,,,,"sex not printed: the notice prints an ID number in the gender column; recorded as Female, like every other member of this gender top-up list"

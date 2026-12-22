@@ -14,7 +14,7 @@
    "bytes": 27249078,
    "pages": 775,
    "sha256": "73c4f6ae9ebe917fed4e3bed67221a10328383ba79ced3ea5f172c1dc1716a98",
-   "used_for": "2013 results for all five offices; 2013 elected MPs (Gazette Notice 3159 as reproduced)"
+   "used_for": "2013 results for all five offices; 2013 elected MPs (Gazette Notice 3159 as reproduced); 2013 MCA results for every candidate (section 11) and elected MCAs (gazette schedule)"
   },
   {
    "id": "iebc-2017-data-report",
@@ -120,7 +120,7 @@
    "bytes": 1333309,
    "pages": 39,
    "sha256": "eafe12d9e632fa70229f00acd6638b3fec3ca95368a5124d2f6960228db23e2a",
-   "used_for": "2022 senators elected"
+   "used_for": "2022 senators elected; 2022 elected MCAs with party and votes (Gazette Notice 9956)"
   },
   {
    "id": "iebc-2022-postponed-results-gazette",
@@ -135,7 +135,7 @@
    "bytes": 141375,
    "pages": 2,
    "sha256": "d7003952fc1e561383d9865eef1e09f54a46d517e5d918c7c76c251f94686d7c",
-   "used_for": "2022 winners of the polls postponed to 29 August"
+   "used_for": "2022 winners of the polls postponed to 29 August; MCAs elected in the two wards whose polls were postponed (Gazette Notice 10535, Third Schedule)"
   },
   {
    "id": "eck-1997-report",
@@ -241,6 +241,126 @@
    "pages": 11,
    "sha256": "2652925a959e7b898548c8bee3de6cb00619446821292d67dce9df144d91a7a7",
    "used_for": "New voters, transfers and changes of particulars by county, 30 March to 28 April 2026"
+  },
+  {
+   "id": "iebc-2017-elected-mps-and-mcas-gazette",
+   "year": 2017,
+   "title": "Kenya Gazette Vol. CXIX No. 121, 22 August 2017: Gazette Notices 8239 (Members of the National Assembly) and 8240 (Members of the County Assemblies)",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/QtsJ82ENhg.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/QtsJ82ENhg.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2017-elected-mps-and-mcas-gazette.pdf",
+   "bytes": 1341167,
+   "pages": 44,
+   "sha256": "ae39bec4182fc01faba36b26079d000573bbb57486d45d5aff2e75b8a875f970",
+   "used_for": "2017 elected MCAs with party and votes (Gazette Notice 8240)"
+  },
+  {
+   "id": "iebc-2017-mca-corrigenda-gazette",
+   "year": 2017,
+   "title": "Kenya Gazette Vol. CXIX No. 123, 25 August 2017: corrigenda to Gazette Notice 8240 (Members of the County Assemblies) and Gazette Notice 8379 (nominated members of Parliament)",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/5UhuyoOCbE.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/5UhuyoOCbE.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2017-mca-corrigenda-gazette.pdf",
+   "bytes": 377359,
+   "pages": 5,
+   "sha256": "d80515d036878ff958c90c0268c3b4f2b740575039997f25e14bbd174a49c448",
+   "used_for": "Corrections to the 2017 elected MCAs; the 2017 nominated members of the National Assembly and the Senate (Notice 8379, read by eye)"
+  },
+  {
+   "id": "iebc-2017-later-polls-gazette",
+   "year": 2017,
+   "title": "Kenya Gazette, 17 November 2017: Gazette Notice 11488, persons elected in Kitutu Chache South, Masalani and Bogichora",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/7I1PWWMrXj.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/7I1PWWMrXj.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2017-later-polls-gazette.pdf",
+   "bytes": 226675,
+   "pages": 2,
+   "sha256": "04684584b6d61e65482988af9a120da836d24242dd8b5fa2ae5c15b4d7c1bc24",
+   "used_for": "2017 MCAs for Masalani and Bogichora wards, elected after 8 August"
+  },
+  {
+   "id": "iebc-2022-december-polls-gazette",
+   "year": 2022,
+   "title": "Kenya Gazette, 16 December 2022: Gazette Notice 15569, persons elected in the by-elections of 8 December 2022 (Bungoma senator; Kyome/Thaana, Oloimasani, Mumias North, South Gem and Utawala wards)",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/Tf9F34eDJZ.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/Tf9F34eDJZ.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2022-december-polls-gazette.pdf",
+   "bytes": 166315,
+   "pages": 3,
+   "sha256": "52aa08e9fd3310f9224cdf784fad03c7562cfd15881c1f28ec27b23246473a4a",
+   "used_for": "2022 MCAs for the five wards whose polls were postponed"
+  },
+  {
+   "id": "iebc-2022-nominated-parliament-gazette",
+   "year": 2022,
+   "title": "Kenya Gazette Vol. CXXIV No. 181, 7 September 2022: Gazette Notice 10537, nominated members to the National Assembly and the Senate",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/yLcuD5a3d6.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/yLcuD5a3d6.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2022-nominated-parliament-gazette.pdf",
+   "bytes": 149957,
+   "pages": 2,
+   "sha256": "cda5690e9b347f50e91d9a4df3a04ee48a11157e0682483e49ab721ac6c53af3",
+   "used_for": "2022 nominated members of the National Assembly and the Senate"
+  },
+  {
+   "id": "iebc-2022-nominated-parliament-corrigenda",
+   "year": 2022,
+   "title": "Kenya Gazette Vol. CXXIV No. 185, 9 September 2022: Gazette Notice 10710, corrigenda to Notice 10537",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/QbzTmxlUZ2.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/QbzTmxlUZ2.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2022-nominated-parliament-corrigenda.pdf",
+   "bytes": 124420,
+   "pages": 1,
+   "sha256": "6e2c3d42e1fc1c8543e966a02b4b3596901ba74970a1d86db955274c112cec60",
+   "used_for": "The 12th nominated seat in the National Assembly"
+  },
+  {
+   "id": "iebc-2022-nominated-county-assemblies-gazette",
+   "year": 2022,
+   "title": "Kenya Gazette Vol. CXXIV No. 186, 9 September 2022: Gazette Notice 10712, nominated members to the county assemblies",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/ynAVARDxzL.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/ynAVARDxzL.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2022-nominated-county-assemblies-gazette.pdf",
+   "bytes": 579147,
+   "pages": 22,
+   "sha256": "58567008cfa5475a21ae0e19ed2a330d08859f617ac50a3c7364b364cf32aca1",
+   "used_for": "2022 nominated members of the 47 county assemblies"
+  },
+  {
+   "id": "iebc-2022-nominated-county-assemblies-addendum",
+   "year": 2022,
+   "title": "Kenya Gazette Vol. CXXIV No. 192, 21 September 2022: Gazette Notice 11259, addendum to Notice 10712",
+   "publisher": "IEBC / Kenya Gazette",
+   "document_type": "Gazette notice",
+   "landing_page": "https://www.iebc.or.ke/uploads/resources/zQhuXV3suD.pdf",
+   "download_url": "https://www.iebc.or.ke/uploads/resources/zQhuXV3suD.pdf",
+   "via": "IEBC website",
+   "file": "raw/iebc-2022-nominated-county-assemblies-addendum.pdf",
+   "bytes": 184402,
+   "pages": 4,
+   "sha256": "7684599794867551d9575dcb6252c924b8347fa618b2fb08e405550761b332f3",
+   "used_for": "Seats filled later and corrections to the 2022 county-assembly lists"
   }
  ]
 }

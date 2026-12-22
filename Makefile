@@ -27,6 +27,9 @@ extract:
 	$(PY) pipeline/extract/eck_1997_president.py
 	$(PY) pipeline/extract/iebc_2017_mca.py
 	$(PY) pipeline/extract/iebc_2013_mca_winners.py
+	$(PY) pipeline/extract/gazette_mca_winners.py
+	$(PY) pipeline/extract/iebc_2013_mca_results.py
+	$(PY) pipeline/extract/iebc_2022_nominated.py
 	$(PY) pipeline/extract/iebc_2026_register_status.py
 	$(PY) pipeline/extract/iebc_2026_ecvr_phase1.py
 

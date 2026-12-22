@@ -111,9 +111,32 @@
    ],
    "csv_sha256": "64d75c0747e0cea2324e23aff72324886a763b36ad28981100b6bb364a1520d7"
   },
+  "nominated_members": {
+   "description": "Members nominated from party lists. 2017: 12 to the National Assembly and 20 to the Senate (Gazette Notice 8379; the 2017 county assembly lists are not included). 2022: 12 to the National Assembly, 20 to the Senate and 726 to the county assemblies (Gazette Notices 10537 and 10712, with 10710 and 11259 applied), plus 3 county seats the notices left unfilled. The notices also print a national ID number; it is not included.",
+   "rows": 793,
+   "columns": [
+    "election_id",
+    "house",
+    "list",
+    "county_code",
+    "position",
+    "status",
+    "name",
+    "sex",
+    "category",
+    "category_group",
+    "party_as_printed",
+    "party",
+    "seats_allocated_to_party",
+    "note",
+    "source_id",
+    "source_page"
+   ],
+   "csv_sha256": "050b947d57c836bad015e9cfa4e49863fd6e7d25bd2ba5cc9277abff74d6889a"
+  },
   "results": {
    "description": "Votes for every candidate in every unit: one row per candidate per unit per office per election.",
-   "rows": 27640,
+   "rows": 37433,
    "columns": [
     "election_id",
     "office",
@@ -131,11 +154,11 @@
     "source_page",
     "quality_flags"
    ],
-   "csv_sha256": "25a0bab721f6a38e55f0febe09ee478fbba1fedfad3b1767341a082ed825d8fb"
+   "csv_sha256": "6954c6995e38cba9abed19f2316f1005dfaf53510dc71cef9adcb13b0abf6d82"
   },
   "result_units": {
    "description": "One row per unit per office per election: totals and whether the source adds up.",
-   "rows": 3413,
+   "rows": 4854,
    "columns": [
     "election_id",
     "office",
@@ -153,11 +176,11 @@
     "source_page",
     "note"
    ],
-   "csv_sha256": "7581c735f93105c9167ff908aff99eb9630b791d9cd8286fbad9376c57e143a5"
+   "csv_sha256": "ecc02de80b34070e6b1dbeb5ef6a046f1b3be117eb59d8296e53ade302dfd201"
   },
   "winners": {
-   "description": "Who was elected: governors, senators, woman reps and MPs in 2013, 2017 and 2022; MCAs (ward representatives) in 2013 and 2017.",
-   "rows": 4169,
+   "description": "Who was elected: governors, senators, woman reps, MPs and MCAs (ward representatives) in 2013, 2017 and 2022.",
+   "rows": 5626,
    "columns": [
     "election_id",
     "office",
@@ -177,7 +200,7 @@
     "quality_flags",
     "winner_in_results_table"
    ],
-   "csv_sha256": "6eed1bebf89bba301bf4f89b537af3b6c67880fe4e17c32dc1f891bf754693c8"
+   "csv_sha256": "8e51d84d33aabb4b6eefd41de4d55e050f99b4937d4b697e868c6bff97650ac4"
   },
   "national_president": {
    "description": "National presidential results, 1992 to 2022, each with the basis of the figure.",
@@ -201,7 +224,7 @@
   },
   "seats_by_party": {
    "description": "Seats won by each party.",
-   "rows": 271,
+   "rows": 320,
    "columns": [
     "election_id",
     "office",
@@ -212,7 +235,7 @@
     "source_id",
     "source_page"
    ],
-   "csv_sha256": "c191204efd45e9408e96c2b77d8c82ae306fd783aec016eaa6facd6c03bd5326"
+   "csv_sha256": "e7038e4790f070b45e718c7404345541cce7dce7871907d796c0c89ba7d6566d"
   },
   "party_aliases": {
    "description": "The party-label cleaning rules: every printed label that was changed, and what it became.",
@@ -226,7 +249,7 @@
   },
   "quality_flags": {
    "description": "Every known defect in the sources and every cleaning step, one row each.",
-   "rows": 655,
+   "rows": 1475,
    "columns": [
     "table",
     "election_id",
@@ -235,7 +258,7 @@
     "handling",
     "source_id"
    ],
-   "csv_sha256": "3308f7d648225288ed14d61d826b039c68ca672d8dff8dc19437c65280fac437"
+   "csv_sha256": "3150edb9c5f6e2508ea917436fe48d6db1989b449fd5a89f609e30f27b2df53b"
   }
  }
 }

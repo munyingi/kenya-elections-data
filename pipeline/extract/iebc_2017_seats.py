@@ -105,6 +105,7 @@ def lines_of(page, col):
     out = []
     for k in sorted(rows):
         ws = sorted(rows[k], key=lambda w: w['x0'])
+        top = min(w['top'] for w in ws)
         votes = None
         if ws and NUM.match(ws[-1]['text']) and ws[-1]['x0'] >= col['votes'][0] - 45:
             votes = int(ws.pop()['text'].replace(',', ''))
@@ -131,36 +132,72 @@ def lines_of(page, col):
         if abbr_tok is not None:
             line['abbr'] = abbr_tok
         line['_votes'] = votes
+        line['_top'] = top
         out.append(line)
     return out
 
 
 def extract(cfg):
+    """Read the rows of one section.
+
+    A name too long for its cell wraps onto extra lines. In these tables the cells are top-aligned, so the extra lines
+    sit below their own row, and a wrapped line is given to the row above it on the same page. (Giving every wrapped
+    line to the row below put "MIGUDO", the last name of Siaya candidate Winja, in front of Kisumu's governor-elect.)
+    Only wrapped lines at the top of a page, before any row, go to the row below.
+    """
     import pdfplumber
     col = cfg['col']
     recs, pend, awaiting = [], {}, None
     with pdfplumber.open(PDF) as pdf:
         for pi in cfg['pages']:
+            last, last_top, waiting = None, None, []   # waiting: wrapped lines not yet given to a row
+
+            def settle(row_top):
+                """Give each waiting wrapped line to the nearer row: the last row, or the row at row_top."""
+                ahead = []
+                for c in waiting:
+                    if last is not None:
+                        if c['oth']: last['oth'].append(c['oth'])
+                        frag = c['sur'].replace(' ', '')
+                        if c['sur'] and len(frag) <= 3 and last['sur'] and all(len(t) <= 2 for t in c['sur'].split()):
+                            # the end of a long surname, letter-spaced onto the next line ("LONYANG'AP" / "U O")
+                            last['sur'][-1] += frag
+                        elif c['sur']:
+                            last['sur'].append(c['sur'])
+                    else:
+                        ahead.append(c)
+                waiting.clear()
+                return ahead
+
             for L in lines_of(pdf.pages[pi], col):
                 votes = L.pop('_votes')
+                top = L.pop('_top')
                 words = {t for v in L.values() if isinstance(v, str) for t in v.upper().split()}
                 if words and words <= HEADER:
                     pend = {}
+                    waiting.clear()
+                    continue
+                text = ' '.join(v for v in L.values() if isinstance(v, str))
+                if re.search(r'\bPage\b|\b\d+ of \d+\b', text):     # the page footer
                     continue
                 unit = (L.get('unit') or '').strip()
                 abbr = (L.get('abbr') or '').strip()
                 sur  = (L.get('surname') or '').strip()
                 oth  = (L.get('other') or '').strip()
 
+                def new_row(u, party, v):
+                    ahead = settle(top)
+                    r = {'unit': u, 'oth': [c['oth'] for c in ahead if c['oth']] + ([oth] if oth else []),
+                         'sur': [c['sur'] for c in ahead if c['sur']] + ([sur] if sur else []), 'party': party, 'votes': v}
+                    return r
+
                 # A complete row whose vote figure sits on the NEXT line. Homa
                 # Bay's ODM woman-rep candidate (476,875) is one: skipping the
                 # row and orphaning the number left the county with a single
                 # candidate and the wrong winner.
                 if re.fullmatch(r'\d{1,3}', unit) and votes is None and (sur or oth) and abbr:
-                    person0 = ' '.join(x for x in [pend.get('other',''), oth,
-                                                   pend.get('surname',''), sur] if x).strip()
-                    awaiting = {'unit': int(unit), 'person': re.sub(r'\s+',' ',person0),
-                                'party': abbr, 'votes': None}
+                    awaiting = new_row(int(unit), abbr, None)
+                    last, last_top = awaiting, top
                     pend = {}
                     continue
                 if votes is not None and awaiting is not None and not unit and not abbr:
@@ -178,18 +215,20 @@ def extract(cfg):
                         recs[-1]['party'] += abbr
                     elif abbr and not votes:
                         pend['abbr'] = abbr
-                    if sur: pend['surname'] = (pend.get('surname','') + ' ' + sur).strip()
-                    if oth: pend['other']   = (pend.get('other','')   + ' ' + oth).strip()
+                    if sur or oth:
+                        waiting.append({'top': top, 'sur': sur, 'oth': oth})
                     continue
                 if not unit.isdigit():
                     pend = {}
+                    waiting.clear()
                     continue
-                person = ' '.join(x for x in [pend.get('other',''), oth,
-                                              pend.get('surname',''), sur] if x).strip()
-                recs.append({'unit': int(unit), 'person': re.sub(r'\s+',' ',person),
-                             'party': abbr or pend.get('abbr','') or None,
-                             'votes': votes})
+                r = new_row(int(unit), abbr or pend.get('abbr', '') or None, votes)
+                recs.append(r)
+                last, last_top = r, top
                 pend = {}
+            settle(None)
+    for r in recs:
+        r['person'] = re.sub(r'\s+', ' ', ' '.join(r.pop('oth') + r.pop('sur'))).strip()
     return recs
 
 

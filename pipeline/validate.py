@@ -139,13 +139,13 @@ def _():
     return len(c) == 4 and got == want, f"gazette {got}; tables {want}"
 
 
-@check("Winners 2022", "Gazette notices give one winner for each of 47 governors, 47 senators, 47 woman reps and 290 MPs, all named")
+@check("Winners 2022", "Gazette notices give one winner for each of 47 governors, 47 senators, 47 woman reps, 290 MPs and 1,450 MCAs, all named")
 def _():
     w = g("winners")
     w = w[w.election_id == "2022-08-09-general"]
     counts = w.groupby("office").size().to_dict()
     unnamed = int(w.winner.isna().sum()) + int(w.party.isna().sum())
-    return counts == {"governor": 47, "mp": 290, "senator": 47, "woman_rep": 47} and unnamed == 0, f"{counts}; {unnamed} missing names or parties"
+    return counts == {"governor": 47, "mca": 1450, "mp": 290, "senator": 47, "woman_rep": 47} and unnamed == 0, f"{counts}; {unnamed} missing names or parties"
 
 
 # ----------------------------------------------------------------------------- 2017
@@ -180,14 +180,14 @@ def _():
     return all(v == 0 for v in diff.values()), f"differences {diff}"
 
 
-@check("Other offices 2013 and 2017", "One winner per unit: 47 counties; 290 MPs in 2013, 289 in 2017; MCAs 1,438 wards in 2013, 1,439 in 2017")
+@check("Other offices 2013 and 2017", "One winner per unit: 47 counties; 290 MPs in 2013, 289 in 2017; MCAs 1,435 wards in 2013, 1,449 in 2017")
 def _():
     w = g("winners")
     w = w[w.election_id.isin(["2013-03-04-general", "2017-08-08-general"])]
     counts = w.groupby(["election_id", "office"]).size().to_dict()
     expect = {(e, o): 47 for e in ("2013-03-04-general", "2017-08-08-general") for o in ("governor", "senator", "woman_rep")}
     expect |= {("2013-03-04-general", "mp"): 290, ("2017-08-08-general", "mp"): 289,
-               ("2013-03-04-general", "mca"): 1438, ("2017-08-08-general", "mca"): 1439}
+               ("2013-03-04-general", "mca"): 1435, ("2017-08-08-general", "mca"): 1449}
     dup = int(w.duplicated(["election_id", "office", "unit_code"]).sum())
     return counts == expect and dup == 0, f"{counts}; {dup} duplicates"
 
@@ -286,36 +286,41 @@ def _():
     return ok, f"{len(m)} candidates, {m.ward_code.nunique()} wards, max number {m.no.max()}"
 
 
-@check("MCAs 2017", "Winners per party against the report's Table 8 (1,448 seats): 14 parties differ, as listed")
+@check("MCAs 2017", "Gazetted winners per party against the report's Table 8 (1,448 seats): 8 parties differ by 1 to 3, as listed")
 def _():
     t8 = b("iebc_2017_mca_seats_table8.csv")
     want = {}
     for r in t8.itertuples():
         k = PARTY_KEY("INDEPENDENT" if r.party_as_printed.strip().upper().startswith("INDEPENDENT") else r.party_as_printed)
         want[k] = want.get(k, 0) + r.seats
+    res = g("results")
+    res = res[(res.office == "mca") & (res.election_id == "2017-08-08-general")]
+    full = res.groupby("party").party_as_printed.agg(lambda x: x.mode()[0]).to_dict()
     w = g("winners")
     w = w[(w.election_id == "2017-08-08-general") & (w.office == "mca")]
-    got = w.party_as_printed.map(PARTY_KEY).value_counts().to_dict()
+    got = w.party.map(lambda p: PARTY_KEY(full.get(p, p))).value_counts().to_dict()
     diff = {k: (want.get(k, 0), got.get(k, 0)) for k in sorted(set(want) | set(got)) if want.get(k, 0) != got.get(k, 0)}
-    expect = {"CHAMACHAMASHINANI": (11, 12), "CHAMACHAUZALENDO": (1, 2), "FEDERALPARTYOFKENY": (3, 2), "FORUMFORRESTORATIO": (46, 48),
-              "FRONTIERALLIANCEPA": (5, 6), "JUBILEEPARTY": (582, 581), "KENYAAFRICANNATION": (37, 35), "MAENDELEOCHAPCHAPP": (22, 21),
-              "NATIONALRAINBOWCOA": (25, 24), "ORANGEDEMOCRATICMO": (339, 338), "PARTYOFNATIONALUNI": (27, 24),
-              "THELABOURPARTYOFKE": (4, 2), "THENATIONALVISIONP": (3, 2), "WIPERDEMOCRATICMOV": (84, 83)}
+    expect = {"CHAMACHAMASHINANI": (11, 12), "FEDERALPARTYOFKENY": (3, 2), "FORUMFORRESTORATIO": (46, 49), "KENYAAFRICANNATION": (37, 35),
+              "KENYAPATRIOTSPARTY": (8, 9), "MAENDELEOCHAPCHAPP": (22, 21), "ORANGEDEMOCRATICMO": (339, 340), "THENATIONALVISIONP": (3, 2)}
     return sum(want.values()) == 1448 and diff == expect, f"Table 8 {sum(want.values())} seats, winners {len(w)}; (table, winners): {diff}"
 
 
-@check("MCAs 2017", "No winner where the source prints a tie (Abothuguchi Central) or some votes could not be read (7 wards)")
+@check("MCAs 2017", "Gazette Notice 8240 against the report's results: the same winner's votes in 1,427 wards; 9 differ in the figure, 2 name another winner")
 def _():
-    u = g("result_units")
-    u = u[(u.election_id == "2017-08-08-general") & (u.office == "mca")]
     w = g("winners")
     w = w[(w.election_id == "2017-08-08-general") & (w.office == "mca")]
-    none = sorted(set(u.unit_code.astype(int)) - set(w.unit_code.astype(int)))
-    partial = int((u.status == "votes not read for some candidates").sum())
-    return len(none) == 8 and partial == 7, f"{len(none)} wards without a winner ({partial} with unread votes): {none}"
+    f = w.quality_flags.fillna("")
+    gz = w[w.method.str.startswith("Gazette")]
+    same = int((~gz.quality_flags.fillna("").str.contains("results table gives|no winner in the results")).sum())
+    figure, other = int(f.str.contains("different figure").sum()), int(f.str.contains("different winner").sum())
+    filled = int(f.str.contains("no winner in the results").sum())
+    not_gz = int(w.method.str.contains("not in the gazette").sum())
+    ok = (len(gz), same, figure, other, filled, not_gz) == (1448, 1427, 9, 2, 10, 1)
+    return ok, (f"{len(gz)} gazetted; {same} agree exactly; {figure} same party, different figure; {other} another winner; "
+                f"{filled} with no winner in the results; {not_gz} not in the gazette (Bahari)")
 
 
-@check("MCAs 2013", "Gazette schedule: 1,438 of 1,450 wards; winners per party against section 12.6, differences as listed")
+@check("MCAs 2013", "Gazette schedule: 1,435 winners (12 wards missing, 3 postponed); per party against section 12.6, differences as listed")
 def _():
     s126 = b("iebc_2013_mca_seats_section126.csv")
     want = dict(zip(s126.party_as_printed, s126.seats))
@@ -323,10 +328,98 @@ def _():
     w = w[(w.election_id == "2013-03-04-general") & (w.office == "mca")]
     got = w.party_as_printed.fillna("(not read)").value_counts().to_dict()
     diff = {k: (want.get(k, 0), got.get(k, 0)) for k in sorted(set(want) | set(got)) if want.get(k, 0) != got.get(k, 0)}
-    expect = {"(not read)": (0, 5), "Forum For Restoration of Democracy-Kenya": (41, 39), "Orange Democratic Movement": (382, 377),
+    expect = {"(not read)": (0, 2), "Forum For Restoration of Democracy-Kenya": (41, 39), "Orange Democratic Movement": (382, 377),
               "The National Alliance": (353, 351), "United Republican Party": (248, 243)}
-    return len(w) == 1438 and sum(want.values()) == 1447 and diff == expect, f"{len(w)} winners; section 12.6 {sum(want.values())}; {diff}"
+    return len(w) == 1435 and sum(want.values()) == 1447 and diff == expect, f"{len(w)} winners; section 12.6 {sum(want.values())}; {diff}"
 
+
+@check("MCAs 2022", "A gazetted winner in all 1,450 wards: 1,441 elected and 2 unopposed (Notice 9956), 2 on 29 August (10535), 5 on 8 December (15569)")
+def _():
+    w = g("winners")
+    w = w[(w.election_id == "2022-08-09-general") & (w.office == "mca")]
+    by = w.method.value_counts().to_dict()
+    unopposed = int(w.elected_unopposed.astype(str).eq("True").sum())
+    named = int(w.winner.notna().sum())
+    ok = (len(w), w.unit_code.nunique(), by.get("Gazette Notice 9956"), by.get("Gazette Notice 10535"), by.get("Gazette Notice 15569"),
+          unopposed, named) == (1450, 1450, 1443, 2, 5, 2, 1450)
+    return ok, f"{len(w)} winners in {w.unit_code.nunique()} wards; {by}; {unopposed} unopposed (the 2022 post-election report states 2)"
+
+
+@check("MCAs 2022", "Notice 9956 prints 7 ward codes that belong to another ward; each is matched to its ward by name, and no ward is left twice")
+def _():
+    gz = b("gazette_2022_mca.csv")
+    moved = gz[gz.flag.fillna("").str.contains("another ward")]
+    got = sorted(zip(moved.ward_code_printed.astype(int), moved.ward_code.astype(int)))
+    expect = [(603, 604), (604, 605), (605, 603), (789, 879), (1118, 1119), (1119, 1120), (1220, 1118)]
+    return got == expect, f"(printed, ward): {got}"
+
+
+
+@check("MCAs 2013", "Section 11 results: 9,793 candidates in 1,441 wards; candidates add up to the printed ward total in 1,364 of 1,419 wards")
+def _():
+    r = b("iebc_2013_mca_results.csv")
+    u = g("result_units")
+    u = u[(u.election_id == "2013-03-04-general") & (u.office == "mca")]
+    st = u.status.value_counts().to_dict()
+    ok = (len(r), r.ward_code.nunique(), st.get("adds up"), st.get("does not add up as read")) == (9793, 1441, 1364, 55)
+    return ok, f"{len(r)} candidates, {r.ward_code.nunique()} wards; {st}"
+
+
+@check("MCAs 2013", "The gazetted winner is the results table's leader in 1,379 of 1,419 wards; the other 40 are listed in quality flags")
+def _():
+    w = g("winners")
+    w = w[(w.election_id == "2013-03-04-general") & (w.office == "mca")]
+    both = int(w.winner_in_results_table.notna().sum())
+    differ = int(w.quality_flags.fillna("").str.contains("most votes went to").sum())
+    return (both, differ) == (1419, 40), f"{both} wards with a leader in the results table; {differ} name someone else"
+
+
+@check("Nominated 2022", "Party lists: 12 National Assembly, 20 Senate (16 women, 2 youth, 2 disability), 726 county assembly "
+                         "members, and 3 county seats left unfilled (Lamu marginalised no. 4, Kitui marginalised nos. 1 and 2)")
+def _():
+    n = g("nominated_members")
+    n = n[n.election_id == "2022-08-09-general"]
+    m = n[n.status == "nominated"]
+    by = m.groupby("house").size().to_dict()
+    sen = m[m.house == "senate"].groupby("list").size().to_dict()
+    gap = sorted((int(r.county_code), int(r.position)) for r in n[n.status != "nominated"].itertuples())
+    return (by == {"county_assembly": 726, "national_assembly": 12, "senate": 20} and int(m.name.notna().sum()) == 758
+            and gap == [(5, 4), (15, 1), (15, 2)]
+            and sen == {"Senate: persons with disabilities": 2, "Senate: women": 16, "Senate: youth": 2}), f"{by}; {sen}; unfilled {gap}"
+
+
+@check("Nominated 2017", "Notice 8379: 12 National Assembly and 20 Senate members; each party's members equal the seats it was allocated")
+def _():
+    n = g("nominated_members")
+    n = n[n.election_id == "2017-08-08-general"]
+    by = n.groupby("house").size().to_dict()
+    off = [(l, p, len(grp), int(grp.seats_allocated_to_party.iloc[0])) for (l, p), grp in n.groupby(["list", "party_as_printed"])
+           if len(grp) != grp.seats_allocated_to_party.iloc[0]]
+    return by == {"national_assembly": 12, "senate": 20} and not off, f"{by}; lists that differ: {off}"
+
+
+@check("Nominated", "No ID number or other digit in any name (2017 and 2022); every member has a sex, a party and a unique number on their list")
+def _():
+    n = g("nominated_members")
+    m = n[n.status == "nominated"]
+    digits = int(n.name.fillna("").str.contains(r"\d").sum() + n.party_as_printed.fillna("").str.contains(r"\d|\*").sum())
+    no_sex, no_party = int(m.sex.isna().sum()), int(n.party.isna().sum())
+    dup = int(n.duplicated(["election_id", "house", "list", "county_code", "position"]).sum())
+    printed_twice = int(n.note.fillna("").str.contains("prints no.").sum())
+    return (digits, no_sex, no_party, dup - printed_twice) == (0, 0, 0, 0), \
+        f"{digits} digits; {no_sex} without sex; {no_party} without party; {dup} repeated numbers, {printed_twice} of them printed twice"
+
+
+@check("Nominated 2022", "Every party's members on each county list equal the seats the notice allocates to it, in all 47 counties")
+def _():
+    n = g("nominated_members")
+    c = n[(n.house == "county_assembly") & (n.election_id == "2022-08-09-general")]
+    off = []
+    for (cc, l), grp in c.groupby(["county_code", "list"]):
+        seats = grp.drop_duplicates(["party_as_printed", "seats_allocated_to_party"]).seats_allocated_to_party.sum()
+        if len(grp) != seats:
+            off.append((int(cc), l, len(grp), int(seats)))
+    return c.county_code.nunique() == 47 and not off, f"{c.county_code.nunique()} counties; lists that differ: {off}"
 
 # ----------------------------------------------------------------------------- 2026 registration
 
@@ -406,15 +499,16 @@ def _():
 # ----------------------------------------------------------------------------- gold integrity
 
 
-@check("Gold tables", "No duplicate candidate rows; votes are whole and not negative; empty only for the 19 unread 2017 MCA figures")
+@check("Gold tables", "No duplicate candidate rows; votes are whole and not negative; empty only for unread MCA figures (19 in 2017, 16 in 2013)")
 def _():
     r = g("results")
     named = r[r.candidate.notna()]
     dup = int(named.duplicated(["election_id", "office", "unit_level", "unit_code", "candidate", "party_as_printed"]).sum())
     neg = int((r.votes < 0).sum())
     empty = r[r.votes.isna()]
-    ok_empty = len(empty) == 19 and set(empty.office) == {"mca"} and empty.quality_flags.str.contains("fallback pattern").all()
-    return dup == 0 and neg == 0 and ok_empty, f"{dup} duplicates, {neg} negative, {len(empty)} empty"
+    by_year = empty.groupby("election_id").size().to_dict()
+    ok_empty = by_year == {"2013-03-04-general": 16, "2017-08-08-general": 19} and set(empty.office) == {"mca"}
+    return dup == 0 and neg == 0 and ok_empty, f"{dup} duplicates, {neg} negative, empty by election {by_year}"
 
 
 @check("Gold tables", "Every county, constituency and ward code in the results exists in the unit tables")

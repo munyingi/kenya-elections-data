@@ -443,8 +443,10 @@ def _letters(x: str) -> list[str]:
     return re.sub(r"[^A-Z ]", " ", str(x).upper()).split()
 
 
-def results_mca_2017(cands, units, winners, wards, F):
-    """IEBC Data Report 2017, section 5.7. Ward names come from the 2022 register (codes unchanged since 2012)."""
+def results_mca_2017(cands, units, wards, F) -> dict:
+    """IEBC Data Report 2017, section 5.7. Ward names come from the 2022 register (codes unchanged since 2012).
+    Returns the candidate with most votes per ward, to check against the gazetted winners."""
+    derived = {}
     eid, src, page = "2017-08-08-general", "iebc-2017-data-report", "section 5.7"
     wname = dict(zip(wards.ward_code, wards.ward_name))
     by_ward: dict[int, list[dict]] = {}
@@ -481,38 +483,178 @@ def results_mca_2017(cands, units, winners, wards, F):
                               "Some vote figures sit in a broken row layout and could not be read; no winner is derived."))
         if not complete:
             F.add("results_units", eid, f"mca, {name}", "Vote figures for some candidates could not be read from the report's row layout.",
-                  "Candidates kept with empty votes; no winner derived.", src)
+                  "Candidates kept with empty votes; the winner comes from the gazette.", src)
             continue
         top = max(x["votes"] for x in rows)
         tops = [x for x in rows if x["votes"] == top]
         if len(tops) > 1:
-            F.add("winners", eid, f"mca, {name}", f"Two candidates are printed with {top:,} votes each.",
-                  "No winner derived from the results table.", src)
+            F.add("results", eid, f"mca, {name}", f"Two candidates are printed with {top:,} votes each.",
+                  "Kept as printed; the winner comes from the gazette.", src)
             continue
-        t = tops[0]
-        winners.append({"election_id": eid, "office": "mca", "unit_level": "ward", "unit_code": code, "unit_name": name,
-                        "county_code": cc, "winner": t["candidate"], "party": t["party"], "party_as_printed": t["party_as_printed"],
-                        "votes": t["votes"], "declared": "", "elected_unopposed": len(rows) == 1,
-                        "method": "most votes in the results table", "source_id": src, "line_as_printed": "",
-                        "quality_flags": t["quality_flags"]})
+        derived[code] = {**tops[0], "county_code": cc, "unit_name": name, "n_candidates": len(rows)}
+    return derived
+
+
+def _mca_row(eid, code, name, cc, winner, party, party_printed, votes, declared, unopposed, method, src, flags, in_results=None):
+    return {"election_id": eid, "office": "mca", "unit_level": "ward", "unit_code": code, "unit_name": name, "county_code": cc,
+            "winner": winner, "party": party, "party_as_printed": party_printed, "votes": votes, "declared": declared,
+            "elected_unopposed": unopposed, "method": method, "source_id": src, "line_as_printed": "",
+            "quality_flags": "; ".join(f for f in flags if f), "winner_in_results_table": in_results}
+
+
+def _gazette_mca(year: int, F) -> dict[int, dict]:
+    """The gazetted winner per ward: the main notice, with corrigenda and later polls applied."""
+    eid = "2017-08-08-general" if year == 2017 else "2022-08-09-general"
+    rows = rcsv(BRONZE / f"gazette_{year}_mca.csv")
+    out: dict[int, dict] = {}
+    seen = set()
+    for r in rows:
+        code = int(r["ward_code"])
+        key = (code, r["winner"], r["votes"], r["notice"], r["corrigendum"])
+        if key in seen:
+            F.add("winners", eid, f"mca, ward {code}", f"The ward is printed twice in Gazette Notice {r['notice']}.", "Kept once.", r["source_id"])
+            continue
+        seen.add(key)
+        if r["corrigendum"] == "delete" or r["status"] == "poll postponed":
+            continue
+        if r["flag"]:
+            F.add("winners", eid, f"mca, ward {code}", f"Gazette Notice {r['notice']}: {r['flag']}.", "Read as described.", r["source_id"])
+        later = r["corrigendum"] == "insert" or not r["status"] == "elected" and r["status"] != "elected unopposed"
+        if code not in out or later:
+            out[code] = r
+    return out
+
+
+def winners_mca_2017(winners, derived, wards, F):
+    """Winners from Gazette Notice 8240 (with its corrigenda and Notice 11488), checked against the results table."""
+    eid = "2017-08-08-general"
+    wname = dict(zip(wards.ward_code, wards.ward_name))
+    gz = _gazette_mca(2017, F)
+    for code in sorted(set(gz) | set(derived)):
+        d = derived.get(code)
+        if code in gz:
+            g = gz[code]
+            party, rule = clean.clean_party(g["party_abbr"], 2017)
+            flags = [f"party: {rule}"] if rule not in ("as printed", "not printed") else []
+            votes = num(g["votes"])
+            if d is None:
+                flags.append("no winner in the results table (a tie, unread votes or a later poll); gazette used")
+            elif d["votes"] != votes:
+                same = d["party"] == party
+                flags.append(f"results table gives {d['candidate']} ({d['party']}) {d['votes']:,} votes"
+                             + ("; same party, different figure" if same else "; a different winner"))
+                F.add("winners", eid, f"mca, {wname[code]}", f"Gazette gives {g['winner']} ({party}) {votes:,} votes; the results table gives "
+                      f"{d['candidate']} ({d['party']}) {d['votes']:,}.", "Gazette used: it is the declaration.", g["source_id"])
+            notice = g["notice"] if g["corrigendum"] != "insert" else "8240 as corrected on 25 August 2017"
+            winners.append(_mca_row(eid, code, wname[code], int(g["county_code"]), g["winner"], party, g["party_name_printed"] or None,
+                                    votes, "22 August 2017" if g["notice"] == "8240" else "17 November 2017 (later poll)" if g["notice"] == "11488" else "25 August 2017 (corrigendum)",
+                                    False, f"Gazette Notice {notice}", g["source_id"], flags, d["candidate"] if d else None))
+        else:
+            F.add("winners", eid, f"mca, {wname[code]}", "The ward is not in Gazette Notice 8240.", "Winner taken from the results table.",
+                  "iebc-2017-data-report")
+            winners.append(_mca_row(eid, code, d["unit_name"], d["county_code"], d["candidate"], d["party"], d["party_as_printed"], d["votes"],
+                                    "", d["n_candidates"] == 1, "most votes in the results table (not in the gazette)",
+                                    "iebc-2017-data-report", [d["quality_flags"]], d["candidate"]))
+
+
+def winners_mca_2022(winners, wards, F):
+    """Gazette Notice 9956 (24 August 2022), Notice 10535 (polls of 29 August) and Notice 15569 (by-elections of 8 December)."""
+    eid = "2022-08-09-general"
+    wname = dict(zip(wards.ward_code, wards.ward_name))
+    for code, g in sorted(_gazette_mca(2022, F).items()):
+        party, rule = clean.clean_party(g["party_abbr"], 2022)
+        flags = [f"party: {rule}"] if rule not in ("as printed", "not printed") else []
+        if g["notice"] != "9956":
+            flags.append("poll postponed on 9 August 2022")
+        declared = {"9956": "24 August 2022", "10535": "29 August 2022 (postponed poll)", "15569": "8 December 2022 (postponed poll)"}[g["notice"]]
+        winners.append(_mca_row(eid, code, wname[code], int(g["county_code"]), g["winner"], party, g["party_name_printed"] or None,
+                                num(g["votes"]), declared, g["status"] == "elected unopposed", f"Gazette Notice {g['notice']}",
+                                g["source_id"], flags))
 
 
 def _hyphen(x: str) -> str:
     return re.sub(r"\s*-\s*", "-", re.sub(r"\s+", " ", x.strip().upper()))
 
 
-def winners_mca_2013(winners, wards, F):
+def _cap(word: str) -> str:
+    return word[:1].upper() + word[1:].lower()
+
+
+def _complete_2013_name(name: str, ward: str, cands: list[str]) -> tuple[str, str]:
+    """Repair a schedule name that lost wrapped first names or picked up words of the ward name.
+
+    Only two faults are repaired, both caused by rows that wrap: words of the ward name inside the member's name, and
+    first names printed on the line above. The schedule name, less any ward words, must appear in full inside exactly
+    one candidate name printed for the same ward in section 11, and that candidate name must itself be clean (no
+    digits, party words or ward words, at most one name more). Names that only differ in order or spelling are left
+    as printed. Returns the name to use and, when it changed, the name as the schedule printed it.
+    """
+    tok = lambda x: re.findall(r"[a-z]+", x.lower().replace("’", "").replace("'", ""))
+    party_words = {"the", "alliance", "party", "democratic", "movement", "national", "union", "kenya", "forum", "congress", "of"}
+    ward_words = tok(ward)
+    is_ward = lambda w: any(w == x or (len(w) >= 2 and w in x) for x in ward_words)
+    words = tok(name)
+    bleed = [w for w in words if is_ward(w)]
+    hits = []
+    for c in cands:
+        if re.search(r"[\d/()]", c):
+            continue
+        cw = tok(c)
+        if set(cw) & party_words or any(is_ward(w) and w not in words for w in cw):
+            continue
+        kept = [w for w in words if w in cw or not is_ward(w)]
+        if len(kept) >= 2 and all(w in cw for w in kept) and len(cw) <= len(kept) + 2:
+            hits.append((c, kept, cw))
+    if len(hits) == 1:
+        c, kept, cw = hits[0]
+        if set(cw) != set(words) and (bleed or len(cw) > len(kept)):
+            # keep the schedule's word order for the names it printed; put the names it lost in front
+            lost = [w for w in c.split() if tok(w) and tok(w)[0] not in kept]
+            printed = [w for w in name.split() if tok(w) and tok(w)[0] in kept]
+            return " ".join([_cap(w) for w in lost] + printed), name
+    # Fallback: the end of a wrapped ward name ("ma" of Nyang'oma) at the front of the name, with two names left
+    if bleed and words and words[0] in bleed and len(words) >= 3 and not any(words[0] in tok(c) for c in cands):
+        rest = name.split()[1:]
+        return " ".join(rest), name
+    return name, ""
+
+
+def winners_mca_2013(winners, wards, F, top13=None):
     """Gazette schedule of County Assembly Ward Representatives, as reproduced in IEBC 2013 Election Data."""
     eid, src = "2013-03-04-general", "iebc-2013-election-data"
     wname = dict(zip(wards.ward_code, wards.ward_name))
     abbr = {_hyphen(k): v for k, v in clean.GAZETTE_2013_ABBR.items()}
     seen = set()
+    # Candidates in section 11 (results by ward), used to complete names that wrap in the schedule rows
+    cands13: dict[int, list[str]] = {}
+    for c in rcsv(BRONZE / "iebc_2013_mca_results.csv"):
+        cands13.setdefault(int(c["ward_code"]), []).append(c["name"])
     for r in rcsv(BRONZE / "iebc_2013_mca_winners.csv"):
         code = int(r["ward_code"])
         seen.add(code)
+        r = dict(r)
+        r["winner"], fix = _complete_2013_name(r["winner"], wname.get(code, ""), cands13.get(code, []))
+        if fix:
+            F.add("winners", eid, f"mca, {wname[code]}", f"Schedule row prints the name as '{fix}' (part of the name wraps "
+                  "onto the line above, or the ward name runs into it).", f"Name completed from the section 11 results: {r['winner']}.", src)
+        if r["flag"] == "poll postponed":
+            F.add("winners", eid, f"mca, {wname[code]}", "The schedule prints the poll as postponed.", "No winner.", src)
+            continue
         full = r["party"].strip()
         party = abbr.get(_hyphen(full), _hyphen(full)) if full else None
         flags = ["party: could not be read from the schedule"] if not full else []
+        if r["flag"] and r["flag"] != "party not read":
+            flags.append(f"name: {r['flag']}")
+        if fix:
+            flags.append("name: completed from the section 11 results (the schedule row wraps)")
+        elif len(r["winner"].split()) < 2:
+            flags.append("name: only one part of the name could be read where the row wraps")
+        t = (top13 or {}).get(code)
+        in_results = t["candidate"] if t else None
+        if t:
+            gw = set(re.findall(r"[a-z]+", r["winner"].lower()))
+            if len(gw & set(re.findall(r"[a-z]+", (t["candidate"] or "").lower()))) == 0:
+                flags.append(f"results table: most votes went to {t['candidate']} ({t['party']}, {t['votes']:,})")
         if not full:
             F.add("winners", eid, f"mca, {wname[code]}", "The party in this schedule row could not be read (wrapped over several lines).",
                   "Party left empty.", src)
@@ -520,7 +662,7 @@ def winners_mca_2013(winners, wards, F):
                         "county_code": int(r["county_code"]), "winner": r["winner"], "party": party, "party_as_printed": full or None,
                         "votes": None, "declared": "", "elected_unopposed": None,
                         "method": "gazette schedule of elected County Assembly Ward Representatives", "source_id": src,
-                        "line_as_printed": "", "quality_flags": "; ".join(flags)})
+                        "line_as_printed": "", "quality_flags": "; ".join(flags), "winner_in_results_table": in_results})
     for code in sorted(set(wname) - seen):
         F.add("winners", eid, f"mca, {wname[code]}", "The ward is not in the gazette schedule.", "No winner.", src)
 
@@ -590,6 +732,109 @@ def place_in_counties(c97, constituencies):
         how.append(h)
     c97["county_code"], c97["county_match"] = codes, how
     return c97
+
+
+
+def results_mca_2013(cands, units, wards, F) -> dict:
+    """IEBC 2013 Election Data, section 11: every MCA candidate, with the ward total printed under each ward."""
+    eid, src, page = "2013-03-04-general", "iebc-2013-election-data", "section 11"
+    wname = dict(zip(wards.ward_code, wards.ward_name))
+    printed = {int(r["ward_code"]): int(r["total_printed"]) for r in rcsv(BRONZE / "iebc_2013_mca_ward_totals.csv")}
+    by: dict[int, list[dict]] = {}
+    for r in rcsv(BRONZE / "iebc_2013_mca_results.csv"):
+        by.setdefault(int(r["ward_code"]), []).append(r)
+    top = {}
+    for code in sorted(by):
+        rs = by[code]
+        cc = int(rs[0]["county_code"])
+        rows = []
+        for r in rs:
+            person, flags = clean.clean_person(r["name"])
+            party, rule = clean.clean_party(r["party"], 2013)
+            if rule not in ("as printed", "not printed"):
+                flags.append(f"party: {rule}")
+            rows.append(cand_row(eid, "mca", "ward", code, wname[code], cc, person, r["party"] or None, num(r["votes"]), src, page, flags,
+                                 person_printed=r["name"], party=party, party_rule=rule))
+        cands.extend(rows)
+        complete = all(x["votes"] is not None for x in rows)
+        s = sum(x["votes"] for x in rows) if complete else None
+        p = printed.get(code)
+        if not complete:
+            status = "votes not read for some candidates"
+        elif p is None:
+            status = "votes only"
+        elif p == s:
+            status = "adds up"
+        else:
+            status = "does not add up as read"
+            F.add("results_units", eid, f"mca, {wname[code]}", f"Candidates add up to {s:,}; the ward total printed is {p:,}.",
+                  "Kept as read. The difference may be in the source or in reading its wrapped rows.", src)
+        units.append(unit_row(eid, "mca", "ward", code, wname[code], cc, None, None, None, p, s, status, src, page,
+                              note="The source prints candidate votes and a ward total only."))
+        if complete:
+            best = max(rows, key=lambda x: x["votes"])
+            if sum(x["votes"] == best["votes"] for x in rows) == 1:
+                top[code] = best
+    return top
+
+
+# The special-interest category as printed, to one of a few groups (the printed wording stays in `category`)
+CATEGORY_GROUP = [
+    (r"disab|pwd", "Persons with disabilities"), (r"youth", "Youth"), (r"minority|ethnic", "Ethnic minority"),
+    (r"marginali", "Marginalised"), (r"worker", "Workers"), (r"woman|women", "Women"), (r"special interest", "Special interest"),
+]
+
+
+def category_group(cat: str, lst: str) -> str | None:
+    if lst == "Senate: persons with disabilities":
+        return "Persons with disabilities"
+    if lst == "Senate: youth":
+        return "Youth"
+    if lst in ("Senate: women", "gender_top_up"):
+        return None
+    for pat, grp in CATEGORY_GROUP:
+        if cat and re.search(pat, cat, re.I):
+            return grp
+    return None
+
+
+def nominated_members():
+    """2022 party-list members: Gazette Notices 10537 and 10712, with Notices 10710 and 11259 applied (no ID numbers).
+    Seats a notice left unfilled, and no later notice filled, are kept with status "not allocated" and no name."""
+    rows = []
+    for r in rcsv(BRONZE / "iebc_2022_nominated.csv"):
+        party_raw = re.sub(r"\s*-\s*", "-", re.sub(r"\s+", " ", r["party"])).strip()
+        rows.append({"election_id": "2022-08-09-general", "house": r["house"], "list": r["list"],
+                     "county_code": num(r["county_code"]), "position": int(r["no"]),
+                     "status": "nominated" if r["status"] == "nominated" else "not allocated", "name": r["name"] or None,
+                     "sex": r["sex"] or None, "category": r["category"] or None,
+                     "category_group": category_group(r["category"], r["list"]), "party_as_printed": r["party"],
+                     "party": PARTY_2022_FULL.get(party_raw.upper(), party_raw), "seats_allocated_to_party": num(r["seats_allocated_to_party"]),
+                     "note": r["note"] or None, "source_id": r["source_id"], "source_page": int(r["page"])})
+    # 2017 Parliament (Gazette Notice 8379, transcribed by eye; county assembly lists for 2017 are not included)
+    for r in rcsv(TRANSCRIBED / "iebc_2017_nominated_parliament.csv"):
+        rows.append({"election_id": "2017-08-08-general", "house": r["house"], "list": r["list"], "county_code": None,
+                     "position": int(r["no"]), "status": "nominated", "name": r["name"], "sex": r["sex"],
+                     "category": r["category"] or None, "category_group": category_group(r["category"], r["list"]),
+                     "party_as_printed": r["party"], "party": PARTY_2017_FULL.get(r["party"], r["party"]),
+                     "seats_allocated_to_party": int(r["seats_allocated_to_party"]), "note": None,
+                     "source_id": "iebc-2017-mca-corrigenda-gazette", "source_page": int(r["page_reference"].rsplit(" ", 1)[-1])})
+    return pd.DataFrame(rows)
+
+
+PARTY_2017_FULL = {"Ford-Kenya": "Forum for Restoration of Democracy-Kenya", "KANU": "Kenya African National Union",
+                   "Wiper Democratic Movement-Kenya": "Wiper Democratic Movement", "Wiper Democratic Movement Party": "Wiper Democratic Movement"}
+
+
+# 2022 party names as printed in the party-list notices, to one spelling
+PARTY_2022_FULL = {
+    "JUBILEE": "Jubilee Party", "ORANGE DEMOCRATIC PARTY": "Orange Democratic Movement",
+    "DEMOCRATIC ACTION PARTY-KENYA": "Democratic Action Party-Kenya", "NARC-KENYA": "National Rainbow Coalition-Kenya",
+    "NATIONAL RAINBOW COALITION KENYA": "National Rainbow Coalition-Kenya", "SAFINA": "Safina",
+    "FORUM FOR RESTORATION OF DEMOCRACY-KENYA": "Forum for Restoration of Democracy-Kenya",
+    "UNITED PARTY OF INDEPENDENT ALLIANCE": "United Party of Independent Alliance", "PROGRESSIVE PARTY OF KENYA": "Progressive Party of Kenya",
+    "NATIONAL AGENDA PARTY OF KENYA": "National Agenda Party of Kenya", "DEMOCRATIC PARTY OF KENYA": "Democratic Party of Kenya",
+}
 
 
 def seats_by_party(winners):
@@ -662,8 +907,11 @@ def build() -> dict:
     results_feed(cands, units, winners, "feed-2013-president.json", "2013-03-04-general", "president", "constituency",
                  counties, constituencies, pc, F, 2013)
     mp_names_2013(winners, F)
-    results_mca_2017(cands, units, winners, wards, F)
-    winners_mca_2013(winners, wards, F)
+    derived = results_mca_2017(cands, units, wards, F)
+    winners_mca_2017(winners, derived, wards, F)
+    top13 = results_mca_2013(cands, units, wards, F)
+    winners_mca_2013(winners, wards, F, top13)
+    winners_mca_2022(winners, wards, F)
     results_2007(cands, units, pc, F)
     results_2002(cands, units, pc)
     results_1997(cands, units, pc, F)
@@ -694,6 +942,7 @@ def build() -> dict:
         "register_2022": register,
         "register_2026": register_2026(counties, constituencies),
         "registration_drive_2026": registration_drive_2026(counties),
+        "nominated_members": nominated_members(),
         "results": sort(results, ["election_id", "office", "unit_level", "unit_code"]),
         "result_units": sort(pd.DataFrame(units), ["election_id", "office", "unit_level", "unit_code"]),
         "winners": sort(pd.DataFrame(winners), ["election_id", "office", "unit_code"]),

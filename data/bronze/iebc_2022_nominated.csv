@@ -1,0 +1,762 @@
+house,list,county_code,no,name,sex,category,party,seats_allocated_to_party,status,note,source_id,notice,page
+national_assembly,National Assembly,,1,Jackson Kipkemoi Kosgei,Male,Person with Disability,United Democratic Alliance,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,1
+national_assembly,National Assembly,,2,Teresia Wanjiru Mwangi,Female,Youth,United Democratic Alliance,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,1
+national_assembly,National Assembly,,3,Abdisirat Khalif Ali,Male,Marginalized,United Democratic Alliance,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,1
+national_assembly,National Assembly,,4,Dorothy Muthoni Ikiara,Female,Worker,United Democratic Alliance,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,1
+national_assembly,National Assembly,,5,Joseph Wainaina Iraya,Male,Worker,United Democratic Alliance,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,1
+national_assembly,National Assembly,,6,Irene Nyakerario Mayaka,Female,Worker,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,7,John Mbadi Ngongo,Male,Worker,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,8,Umulkher Harun Mohamed,Female,Youth,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,9,Joseph Hamisi Denar,Male,Community Worker,Amani National Congress,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,10,Sabina Wanjiru Chege,Female,Woman,Jubilee Party,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,11,Suleka Hulbale Harun,Female,Woman,United Democratic Movement,,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+national_assembly,National Assembly,,12,Abubakar Ahmed Talib,Male,Ethnic Minority,Wiper Democratic Movement,1,nominated,seat filled by Gazette Notice 10710 (was: Not allocated due to an interim court order restraining the - Commission from allocating the seat.),iebc-2022-nominated-parliament-corrigenda,10537,2
+senate,Senate: women,,1,Veronica Waheti Nduati,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,2,Roselinda Soipan Tuya,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,3,Miraj Abdillahi Abdulrahman,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,4,Gloria Magoma Orwoba,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,5,Joyce Chepkoech Korir,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,6,Nyamu Karen Njeri,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,7,Peris Pesi Tobiko,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,8,Maureen Tabitha Mutinda,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,9,Catherine Muyeka Mumma,Female,,Orange Democratic Movement,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,10,Beatrice Akinyi Oyomo,Female,,Orange Democratic Movement,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,11,Hamida Ali Kibwana,Female,,Orange Democratic Movement,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,12,Betty Batuli Montet,Female,,Orange Democratic Movement,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,13,Beth Kalunda Syengo,Female,,Orange Democratic Movement,5,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,14,Margaret Jepkoech Kamar,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,15,Mariam Sheikh Omar,Female,,United Democratic Movement,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: women,,16,Shakila Abdalla Mohamed,Female,,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: youth,,1,Hezena M. Lemaletian,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: youth,,2,Raphael Chimera Mwinzagu,Male,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: persons with disabilities,,1,Crystal Kagehi Asige,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+senate,Senate: persons with disabilities,,2,George Mungai Mbugua,Male,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-parliament-gazette,10537,2
+county_assembly,marginalised,1,1,Solomon Ngugi,Male,PWD,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,1,2,Hawa Adulrahaman Omar,Female,Youth,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,1,3,Mohamed Hamid,Male,Ethnicity,Orange Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,1,4,Naeem Shafiq Mohamed,Male,Ethnic Minority,United Democratic Alliance,1,nominated,sex corrected by Gazette Notice 11259 (was Female),iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,2,1,Fartun Mohamed Musa,Female,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,2,2,Josephine Wairimu Kinyanjui,Female,Marginalized,Pamoja African Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,2,3,Augustine Ndegwa,Female,Minority group,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,2,4,Mulki Abdullahi Adan,Male,Ethnic Minority,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,3,1,Justine Rafiki Kaingu,Female,Ethnicity,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,3,2,Betty Kache Mwavuo,Male,Youth,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,3,3,Joseph Munyoki Nzioka,Male,Marginalised Community,Pamoja African Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,3,4,Sammy Mariam Mkubi,Female,Youth,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,4,1,Boru Mahmud Abbas,Male,Youth,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,4,2,Abdulhakim Shehe,Male,PWD,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,4,3,Said Kuri Godana,Male,PWD,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,4,4,Halima Galtuma Mohamed,Female,Marginalised,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,5,1,Ahmed Omar Hamid,Male,Youth,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,5,2,Fahd Dini Adnan,Female,Minority,Forum For Restoration of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,5,3,Husni Alawy Mohamed,Male,PWD,Orange Democratic Movement,1,nominated,sex corrected by Gazette Notice 11259 (was Female),iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,5,4,,,PWD,Safina,1,not allocated in this notice,Not allocated- female certification of disability not provided,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,6,1,Mohamed Omar,Female,Marginalised,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,6,2,Patricia Chao Mwashighadi,Female,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,6,3,Rose Matumbuchu Sarik,Female,Marginalised,Pamoja African Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,6,4,Josephat Peter Shambi,Male,Ethnic Minority,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,2
+county_assembly,marginalised,7,1,Rukia Abdullahi Ali,Female,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,7,2,Zamzam Mohamed Hassan,Female,Youth,National Agenda Party of Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,7,3,Abdi Gedi Adow,Male,PWD,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,7,4,Dekow Mohamed Duale,Male,PWD,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,8,1,Maryan Abdullahi Aden,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,8,2,Adan Ali Issack,Male,Youth,Narc-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,8,3,Abdirahim Dahir,Male,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,8,4,Sheikh Feiza Ahmed,Female,Ethnicity,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,9,1,Abdow Bishar Maalim,Male,Youth,United Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,9,2,Sokorey Maalim Isaakow,Female,Special interest,United Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,9,3,Bishar Hussein Farah,Male,Youth,United Democratic Movement,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,9,4,Nur Hussein Adan,Male,PWD,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,10,1,Hisidin Ali Abdullahi,Female,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,10,2,Araru Sadia Osman,Male,Minority,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,10,3,Kiya Jillo Chana,Male,Youth,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,10,4,Danila Ntalason Lenatiyama,Female,Minority,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,11,1,Nura Mohamed Huka,Female,Youth,United Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,11,2,Fozia Jibril Bore,Male,Youth,United Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,11,3,Francisco Haji Letimalo,Female,Marginalised,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,11,4,Waruguru Kelvin Mbuthia,Female,Minority,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,12,1,Kiriinya Benson Mwenda,Male,Youth,Devolution Empowerment Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,12,2,Kenneth Maingi Mutwiri,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,12,3,Edith Makena Mgaine,Female,Special Interest,Party of National Unity,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,12,4,Jeremiah Catherine Kamathi,Female,Marginalised,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,13,1,Mwaura Joel Mwangi,Male,Marginalised,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,3
+county_assembly,marginalised,13,2,Kathuni Risper Gakii,Female,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,13,3,Njagi Zacharia Mwaniki,Male,Minority Group,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,13,4,Lucy Muthoni Ndiga,Female,Marginalised,The Service Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,14,1,Muthoni Susan Mwende,Female,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,14,2,Githinji Daniel,Male,Minority,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,14,3,Njued Jane Karimi,Female,Marginalised,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,14,4,James Njeru Augustin,Male,PWD,Devolution Empowerment Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,15,1,,,,Wiper Democratic Movement,2,not allocated in this notice,To re-submit the correct list - pursuant to the PPDT Order,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,15,2,,,,Wiper Democratic Movement,2,not allocated in this notice,To re-submit the correct list - pursuant to the PPDT Order,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,15,3,Charity Kathathi Musyoka,Female,PWD,National Rainbow Coalition,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,15,4,Mutuku Deborah Katungwa,Female,Youth,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,16,1,Mutisya Dee Kivuva,Male,Ethnic Minority,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,16,2,Farhiya Haji Abdi,Female,Ethnic Minority,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,16,3,Mutua Loyd,Male,Ethnic Community,Maendeleo Chap Chap Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,16,4,Benjamin Rose Wavinya,Female,Minority,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,17,1,Urbanus Kyalo Wambua,Male,Ethnic minority,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,17,2,Elizabeth Muthike Muli,Female,Ethnic minority,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,17,3,Kevin Munene Njagi,Male,Ethnic minority,Maendeleo Chap Chap Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,17,4,Jonathan Muoki Mwaniki,Male,Minority,Muungano Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,18,1,Patrick Muhindi Kariuki,Male,Marginalised,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,18,2,Munyua Joyce Wanjiru,Female,PWD,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,18,3,Stephen Muriithi Matimu,Male,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,18,4,Benson Kiarie Njoki,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,19,1,Maina Patrick Karanja,Male,Ethnicity,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,19,2,Gichuki Pauline Nyokabi,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,19,3,Wambui Kelvin Kariithi,Male,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,19,4,Agnes Wanjiru Macharia,Female,Ethnicity,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,4
+county_assembly,marginalised,20,1,Muriuki Bernard Gichangi,Male,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,20,2,Susan Nduta Ndirangu,Female,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,20,3,Kariuki Harrison Bundi,Male,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,20,4,Mitaru Beatrice Njoki,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,21,1,Wainaina Mark Gicheru,Male,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,21,2,Esther Nyawira Kamindo,Female,PWD,United Democratic Alliance,4,nominated,seat filled by Gazette Notice 11259 (was: Not allocated- certification of Female disability not provided),iebc-2022-nominated-county-assemblies-addendum,10712,5
+county_assembly,marginalised,21,3,Chege Anthony Marubu,Male,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,21,4,Maina Grace Sharleen Wambui,Female,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,22,1,Mungai Stephen Churu,Male,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,22,2,Bacha Jacinta Wambui,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,22,3,Kihara Ezra Kabuga,Male,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,22,4,Ongecha Pacifica Lucy,Female,Ethnicity,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,23,1,Loitanit Amina,Female,Minority,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,23,2,Esokon Patrick Losuru,Male,Minority group,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,23,3,Akamais Abok,Female,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,23,4,Gacibi Christopher Kobi,Male,Marginalized,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,24,1,Ahmed Desi Isaack Ali,Male,Minority,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,24,2,Loria Veronica Chalatan,Female,Marginalised,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,24,3,Bruno Wamkota Lomenwo,Male,Youth,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,24,4,Rashid Sharif Kiptalam,Male,Youth,Kenya Union Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,25,1,Osman Adan Dube,Male,PWD,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,25,2,Stacy Nareyo Lekirimpoto,Female,Youth,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,25,3,Loregae Jane Nakinyi,Female,Minority,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,25,4,Ngigi Stephen Kagiri,Male,Minority,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,26,1,Ibrahim Nasir Adan,Male,Minority,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,26,2,Kemunto Lydia Mecha,Female,Minority,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,5
+county_assembly,marginalised,26,3,Ann Anjiko Wanjala,Female,Youth,Democratic Action Party- Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,26,4,Margret Sabina Wanjala,Female,Minority,Forum For Restoration Of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,27,1,Wachira James Maina,Male,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,27,2,Tirop Belinda Chebichii,Female,Ethnic Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,27,3,Waiganjo David Waweru,Male,Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,27,4,Tirop Evarlyne Chepkoech,Female,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,28,1,Ng’etich Gilbert Kipkosgei,Male,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,28,2,Bowen Stellah Jeruto,Female,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,28,3,Biwott Davies Kimutai,Male,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,28,4,Lai Victoria Chemutai,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,29,1,Tarbei Josphat Kipchumba,Male,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,29,2,Songok Brigid Jeptum,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,29,3,Kipkoech John Bitok,Male,Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,29,4,Faraj Salima Ali,Female,Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,30,1,Seuri Evans Kipyegon,Male,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,30,2,Jerop Venaline,Female,Youth,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,30,3,Cheruiyot Kiplagat,Male,Ethnicity,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,30,4,Peter Akimat,Male,Youth,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,31,1,Yusuf Amina Leila Hussein,Female,Minority,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,31,2,Mwangi Benson Kuria,Male,Minority,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,31,3,Moile Eunice Salaten,Female,Ethnicity,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,31,4,Catherine Umija,Female,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,32,1,Ali Hassan Abdi,Male,Minority,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,32,2,Chepkirui Evalyne,Female,PWD,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,32,3,Kanure George,Male,Marginalised,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,32,4,Michael Njenga Nding'uri,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,6
+county_assembly,marginalised,33,1,Langat Kipkirui Jefferson,Male,Youth,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,33,2,Meibuko Nayianoi Caroline,Female,Youth,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,33,3,Henry Titimet Siololo,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,33,4,Simon Lenguiyia Kilonga,Male,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,34,1,Adan Hussein Ali,Male,Marginalised,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,34,2,Betty Mula Taany,Female,PWD,United Democratic Alliance,2,nominated,seat filled by Gazette Notice 11259 (was: Not allocated- certification of disability not provided),iebc-2022-nominated-county-assemblies-addendum,10712,7
+county_assembly,marginalised,34,3,Jean-Louis David Musonera,Male,Youth,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,34,4,Phoebe Makungu Ndanyi,Female,Ethnicity,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,35,1,Koskey Kipng’etich Vincent,Male,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,35,2,Opile Noela Omollo,Female,Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,35,3,Issack Matkeir,Male,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,35,4,Mercy Njeri Gikonyo,Female,Marginalised,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,36,1,Vincent K. Mutai,Male,Minority,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,36,2,Cherotich Lily,Female,PWD,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,36,3,Rop Victor,Male,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,36,4,Chepkirui Felody,Female,Youth,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,37,1,Roselyne Katibi Akoyi,Female,PWD,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,37,2,Amos Liyayi Munasya,Male,Youth,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,37,3,Timothy Aseka,Male,PWD,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,37,4,Joel Castine Okwako,Male,Youth,Democratic Action Party-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,38,1,Joyce Mayodi,Female,PWD,Amani National Congress,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,38,2,Fela Ajega Miheso,Male,Minority,Amani National Congress,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,38,3,Jacob O Odera,Male,Youth,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,38,4,Mishell Stika,Female,Youth,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,39,1,Mildred Apiyo Barasa,Female,Minority,Forum For Restoration of Democracy-Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,39,2,John Kennedy Wanyama,Male,Marginalised,Forum For Restoration of Democracy-Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,7
+county_assembly,marginalised,39,3,Allan Nyongesa Wanyama,Male,Youth,Democratic Action Party- Kenya,1,nominated,seat filled by Gazette Notice 11259 (was: Not allocated- conflicting IDRM orders.),iebc-2022-nominated-county-assemblies-addendum,10712,8
+county_assembly,marginalised,39,4,Aggrey Onyiego Bosire,Male,Minority,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,40,1,Agnes Adikinyi Nangame,Female,Youth,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,40,2,George Wesonga Ojwang,Male,PWD,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,40,3,Said Jelle Ali,Female,Youth,Democratic Action Party- Kenya,1,nominated,seat filled by Gazette Notice 11259 (was: Not allocated- conflicting IDRM orders),iebc-2022-nominated-county-assemblies-addendum,10712,8
+county_assembly,marginalised,40,4,Joseph Odhiambo Okoth,Male,Youth,Movement For Democracy and Growth,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,41,1,Dorothy Awino Oinga,Female,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,41,2,Fredrick Odhiambo Oloo,Male,PWD,Orange Democratic Movement,4,nominated,seat filled by Gazette Notice 11259 (was: Not allocated- certification of Male disability not provided),iebc-2022-nominated-county-assemblies-addendum,10712,8
+county_assembly,marginalised,41,3,Ann Wanzila Osoo,Female,Ethnicity,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,41,4,Shalom Oduor Otieno,Male,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,42,1,Regina Atieno Kizito,Female,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,42,2,Kennedy Otieno Ajwang,Male,PWD,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,42,3,Mariam Atieno Ochieng,Female,Ethnicity,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,42,4,Peter Henry Obaso,Male,Ethnicity,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,43,1,Eric Otieno Owidhi,Male,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,43,2,Lilian Awuor Omolo Kochola,Female,PWD,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,43,3,Daniel Omondi Ogada,Male,PWD,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,43,4,Pauline Christine Achieng,Female,Ethnicity,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,44,1,Mercy A. Onyango,Female,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,44,2,Kemege Tyson Gabriel,Male,PWD,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,44,3,Kiyeye Ann Beryl,Female,Ethnic Minority,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,44,4,Chris Hani Kwenya,Male,Youth,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,45,1,Alfred Asande Ongoro,Male,Party Disability,Kenya National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,8
+county_assembly,marginalised,45,2,Michael Moseti Omari,Male,PWD,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,45,3,Orina Nicholas Anyona,Male,PWD,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,45,4,Hellen Nyamoita,Female,PWD,United Progressive Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,46,1,Elijah Sagwe Abere,Male,Minority,United Progressive Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,46,2,Abigael Matini Nyanduko,Female,Marginalised,Forum For Restoration of Democracy- Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,46,3,Dickson Machungo Mogaka,Male,Youth,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,46,4,Evans Juma Matunda,Male,Minority,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,47,1,Jeckoniah Junga Onyango,Male,Ethnicity,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,47,2,Nasra Shehan Harilal Nanda,Female,Ethnicity,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,47,3,Farhiya Daud Aden,Female,Marginalised,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,marginalised,47,4,Ndavua Brian Itenya,Male,Youth,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,1,Mwaka Bakari Mulondonda,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,2,Milka Moraa Ngare,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,3,Hamida Noor Sheikh Ali,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,4,Pamela Arwa Ojala,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,5,Maimuna Salim Mwawasi,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,6,Shuhudia Abdalla Shalehe,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,1,7,Kachumbo Florence Mkanjala,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,1,Khadija Ngala,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,2,Melder J. Nyakiti,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,3,Kengo Juddy Chizi,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,4,Ruwa Elizabeth Mwangolo,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,5,Teresia B. Muoki,Female,,Pamoja African Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,2,6,Rachael Katumbi Mutisya,Female,,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,1,Patrice Shikuku Abong,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,2,Faith Jane Keyah,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,3,Felista Auma Meso,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,4,Tatu Salim Khamisi,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,5,Lilian Vijenderwa,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,6,Abdillahi Chacha Sofia,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,7,Mary Anzazi Maneno,Female,,Orange Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,9
+county_assembly,gender_top_up,3,8,Radhia Ali Omar,Female,,Pamoja African Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,3,9,Umi Abu Mohamed,Female,,Pamoja African Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,3,10,Mwangi Grace Wambui,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,3,11,Samini Elina Mapenzi,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,3,12,Amina Sahara Shalle Bulle,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,1,Mwanaamu Haoda,Female,,Orange Democratic Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,2,Lucy D. David,Female,,Orange Democratic Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,3,Abadada Fatumo Diramo,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,4,Jarra Mayaa Linnah,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,5,Riziki Hamaro Ruhu,Female,,Forum For Restoration Of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,6,Zahira Hageyo Kor,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,4,7,Maka Maimuna,Female,,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,1,Aisha Abdulrahman,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,2,Amina Hassan Bwana,Female,,Forum For Restoration of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,3,Hope Wanjiku Mwaura,Female,,National Rainbow Coalition-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,4,Mohamed Zahara Shee,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,5,Beatrice Wamaitha Munge,Female,,SAFINA,1,nominated,"sex not printed: the notice prints an ID number in the gender column; recorded as Female, like every other member of this gender top-up list",iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,5,6,Mercy Wangeci Nyambura,Female,,United Party Of Independent Alliance,1,nominated,"sex not printed: the notice prints an ID number in the gender column; recorded as Female, like every other member of this gender top-up list",iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,1,Nancy Mghoi Mwakio,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,2,Hope Anisa Sanguli Mwakio,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,3,Rose Zighe Shingira,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,4,Constance Mwandawiro,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,5,Lilian Mkanyika Mwangoi,Female,,Pamoja African Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,6,Lilian Machocho Kidali,Female,,Pamoja African Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,7,Margaret Kawuki Mwale,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,6,8,Kusania Sakina Nabighi,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,1,Amina Mohamed Bullo,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,2,Farhia Buro Idow,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,3,Ayan Mohamed Dahir Werah,Female,,National Agenda Party Of Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,4,Fatuma Aden Abdi,Female,,National Agenda Party Of Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,5,Timira Bishar Ahmed,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,6,Hamdi Ahmed Ali,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,7,Hassan Marian Mohamed,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,8,Hakar Fatuma,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,9,Mana Abdirahman Maulid,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,10,Khadija Idriss Mohamed Idle,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,11,Fatuma Mohamed Shide,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,12,Hussein Gure Halima,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,13,Khatra Iman Sigat,Female,,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,7,14,Fardosa Jelle Ibrahim,Female,,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,10
+county_assembly,gender_top_up,8,1,Nimo Ahmed Saney,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,2,Habiba Issack Yussuf,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,4,Mohamed Amina Ibrahim,Male,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,5,Jimale Shamsa Issa,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,6,Fatuma Fille Elmi,Female,,Forum For Restoration of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,7,Amina Mohamed Noor,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,8,Umulkaltuma Abdisalan,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,9,Fatuma Sheikh Abass,Female,,National Rainbow Coalition Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,10,Mariam Abdi Mahamud,Female,,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,11,Rahma Omar Osman,Female,,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,8,12,Fardowsa Abdullahi Mohamed,Female,,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,1,Maryam Issak Hussein,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,2,Sahara Adan Mohamed,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,3,Maryam Khalif Adan,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,4,Amran Adan Abdirahman,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,5,Zeituna Omar Osman,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,6,Halima Khalif Sheikh,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,7,Fardosa Mohamed Hassan,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,8,Samia Hassan Abdi,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,9,Zeituna Abdi Hassan,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,10,Quresha Gedi Samatar,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,11,Khadra Abdullahi Mohamed,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,12,Muntaza Ahmed Haji,Female,,United Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,13,Zeinab Mude Hussein,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,14,Shukri Abdireheman Abdi,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,15,Mohamed Khali Salad,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,9,16,Nasteha Abdi Ibrahim,Female,,United Party of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,1,Hadija Ibrahim Kontoma,Female,,United Party of Independent Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,2,Darare Gonche Salessa,Female,,United Party of Independent Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,3,Rosemary Adhi Bino,Female,,United Party of Independent Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,4,Golicha Ebise Waqo,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,5,Chawle Miriam Mindisayo,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,6,Lucy Kargiya Obeile,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,7,Diram Hussein Roba,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,8,Josephine Nchukunye Leado,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,10,9,Hindia Salat Mohamed,Female,,United Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,11,1,Kamila Warsame Suku,Female,,United Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,11,2,Amina Omar Enow,Female,,United Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,11,3,Rahma Abdikadir,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,11,4,Boncha Dekha,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,11
+county_assembly,gender_top_up,12,1,Mati Janerose Nguta,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,2,Kagwiria Dorosen,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,3,Kaberia Sarah Gakii,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,4,Koome Faith Kananu,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,5,Nkonge Doris Gakii,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,6,Kinya Zipporah,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,7,Gitobu Fridah Naito,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,8,Ruth Kananu Limungi,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,9,Agnes Karimi Guantai,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,10,Secondina Kanini Bundi,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,11,Grace Kambura Thuranira,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,12,Salome Kirito Mutua,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,13,Lucy Makena Jason,Female,,Devolution Empowerment Party,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,14,Nelly Mukami,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,15,Nazareth Ruby Tonia,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,16,Gacheri Muthoni Muthuri,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,17,Karimi Kilingo,Female,,Party of National Unity,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,18,Sophia Kajuju Meeme,Female,,Party of National Unity,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,19,Ireen Makena,Female,,Democratic Party Of Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,12,20,Zipporah Gakii Manyara,Female,,National Ordinary Peoples Empowerment Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,13,1,Karuku Wanja,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,13,2,Riungu Nancy Muthoni,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,13,3,Murungi Rael Fatuma,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,13,4,Purity Wanja M’Rithaa,Female,,The Service Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,1,Nyaga Maureen Kagendo,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,2,Kavinda Mary Igoki,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,3,Jimiah Jennifer,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,4,Yvone Karambu Mati,Female,,Devolution Empowerment Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,5,Anne Lily Njiru,Female,,Devolution Empowerment Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,14,6,Agnes Wanjiru Gakungugu,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,1,Jacquelyne Cate Kalenga,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,2,Fastina Mwende Solomon,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,3,Mary Mbithi Ndumbu,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,4,Priscilla Martha Makumi,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,5,Mary Mbithe Musili,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,6,Elizabeth Ndunge Peter,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,7,Jacinta Mary Mwoni,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,8,Mercy Muliwa Muema,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,9,Grace Syoindo Mulandi,Female,,National Rainbow Coalition,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,10,Munira Mohamed,Female,,National Rainbow Coalition,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,11,Charity Mwangangi,Female,,National Rainbow Coalition,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,12,Kalamba Musau,Female,,National Rainbow Coalition,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,13,Mutinda Frida Maua,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,12
+county_assembly,gender_top_up,15,14,Karigi Ciambutra,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,15,15,Mary Mwende Mutune,Female,,Chama Cha Uzalendo,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,15,16,Immaculate Wanza John,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,1,Winfred Syonindi Mutua,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,2,Hellen Mueni Ndeti,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,3,Irene Mbithe Mulu,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,4,Rosina Kanini Wambua,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,5,Catherine Kyee Wambua,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,6,Anastasia Nundu Mutevu,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,7,Catherine Mutio Muia,Female,,Wiper Democratic Movement,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,8,Ndalana Mutheu Margaret,Female,,Maendeleo Chap Chap Party,5,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,9,Mercy M Njagi,Female,,Maendeleo Chap Chap Party,5,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,10,Phoebi Koki Mawa,Female,,Maendeleo Chap Chap Party,5,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,11,Constance Mbula Nzioka,Female,,Maendeleo Chap Chap Party,5,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,12,Caroline Ndinda Mutuku,Female,,Maendeleo Chap Chap Party,5,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,13,Ndilo Anna Nthenya,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,14,Kituku Mary Nthenya,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,15,Ruth Wanjiru Kamau,Female,,Chama Cha Uzalendo,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,16,16,Penninah Kanini Kisangai,Female,,Peoples Trust Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,1,Elizabeth Mutindi Kiio,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,2,Joyce Mwende Wambua,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,3,Serah Nduku Mbilo,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,4,Jackline Muthini Kamula,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,5,Magdalena Nduku Mulwa,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,6,Fiametta Mwikali Ndunda,Female,,Wiper Democratic Movement,8,nominated,member replaced by Gazette Notice 11259 (was: Janet Kanini Kioko),iebc-2022-nominated-county-assemblies-addendum,10712,13
+county_assembly,gender_top_up,17,7,Sharon Mueni Mutinda,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,8,Janiffer Kamanthe Mwanthi,Female,,Wiper Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,9,Janet Mwikali Kitunga,Female,,Muungano Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,10,Esther Mbithe Ngila,Female,,Muungano Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,11,Mercy Ndinda Mutuku,Female,,Muungano Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,12,Martina Ngusye Kimilu,Female,,Muungano Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,13,Magdalene Kamene Nguluku,Female,,Maendeleo Chap Chap Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,17,14,Ndambuki Josephine Muasa,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,1,Mwangi Milka Nyambura,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,2,Kabiru Mary Wanjiku,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,3,Wangari Esther Waithera,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,4,Njarara Carolyne Wangu,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,5,Njoroge Beth Wahito,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,6,Mugaki Maureen Wairimu,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,7,Kithinji Lucy Kageni,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,8,Ngatia Naomi Muthoni,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,9,Manga Patience Nyambura,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,10,Mathenge Cathryn Nyawira,Female,,United Democratic Alliance,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,11,Sasha Sarah Ngima Wamae,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,18,12,Babu Juliana Mugure,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,13
+county_assembly,gender_top_up,19,1,Wanyitu Lucy Mugure,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,2,Wachira Agnes Wanjiku,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,3,Nderitu Fidelis Wangui,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,4,Kamiru Janet Muthoni,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,5,Thumbi Ann Muthoni,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,6,Mwangi Jane Wandia,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,7,Mwangi Priscilla Thanji,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,19,8,Nyawira Emma Wangui,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,1,Kamau Pauline Wairimu,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,2,Thoithi Milker Mumbi,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,3,Githinji Daisy Grace Nyaguthii,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,4,Gathuku Irene Muthoni,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,5,Kamau Grace Wanja,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,6,Mwaniki Lucy Njeri,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,7,Mugo Jane Wangu,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,20,8,Lydiah Wambui Muriithi,Female,,The Service Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,1,Kagiri Dinah Damaris Muthoni,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,2,Hanah Wairimu Kamau,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,3,Muchiri Pauline,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,4,Kigotho Jane Mukami,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,5,Waikau Gladys Wambui,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,6,Mwangi Priscilla Njeri,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,7,Njiri Julian,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,21,8,Loise Mary Muthoni Mbogo,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,1,Kamau Alice Wangui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,2,Kinyanjui Margaret Njambi,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,3,Mwaura Susan Wanjiru,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,4,Njeri Tabitha Wangui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,5,Zipporah Wanjiru Ndua,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,6,Kinuthia Jane Wambui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,7,Kariuki Ann Wacera,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,8,Esther Wambui Nyaga,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,9,Chege Gladys Wambui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,10,Kiai Rebecca Nyaruai,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,11,Gateru Juliana Wangeci,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,12,Mburu Susan Njeri,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,13,Wanjiru Winnie Wambui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,14,Ngure Celestine Wanjiru,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,15,Gathoni Sheila Wangui,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,16,Ann Wairimu Njoroge,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,17,Priscah Wanjiku Muturi,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,18,Esther Muthoni Irungu,Female,,United Democratic Alliance,18,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,19,Rahab Mwaura Wanjiku,Female,,Tujibebe Wakenya Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,14
+county_assembly,gender_top_up,22,20,Monicah Wanjiru Kiguru,Female,,Tujibebe Wakenya Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,22,21,Josphine Wangui,Female,,Chama Cha Kazi,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,22,22,Lucy Wanjiku Gichana,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,1,Maraka Jacinta Abenyo,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,2,Idoko Selina,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,3,Eruwan Ruth,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,4,Esekon Hellen Kaile,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,5,Lokale Dorcas Epusiye,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,6,Eyanae Selina Lokope,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,7,Mana Esther Apetet,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,8,Rebecca Asinyon Esekon,Female,,United Democratic Alliance,8,nominated,seat filled by Gazette Notice 11259 (was: Not allocated–Party list exhausted),iebc-2022-nominated-county-assemblies-addendum,10712,15
+county_assembly,gender_top_up,23,9,Mary Arupe Nakapwan,Female,,Jubilee,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,10,Lydia Okuru Ejure,Female,,Jubilee,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,11,Mrs Rebecca Epae Longole,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,12,Martha Namii Longor,Female,,Forum For Restoration of Democracy-Kenya,1,nominated,printed as no. 11; renumbered by Gazette Notice 11259,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,23,13,Sarah Abdi Abdillahi,Female,,Mabadiliko Party of Kenya,1,nominated,seat filled by Gazette Notice 11259 (was: Party list mix up the Party to re-submit the list for this category),iebc-2022-nominated-county-assemblies-addendum,10712,15
+county_assembly,gender_top_up,24,1,Simon Paulina Cheptoyo,Female,,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,2,Joshua Mary Cherop,Female,,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,3,Chepution Esther Joseph,Female,,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,4,Loupa Grace Cherop,Female,,United Democratic Alliance,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,5,Chepatey Korii Gladys,Female,,Kenya African National Union,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,6,Cheptorus Mariach Mary,Female,,Kenya African National Union,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,7,Cheruto L Marshana,Female,,Kenya Union Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,24,8,Agneta Chemning Kalipo,Female,,Kenya Union Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,1,Silapia Lenamatiyo,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,2,Esther Lenolkulal,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,3,Eunice Serah Lekirenyei,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,4,Agnes Wambui Nganga,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,5,Lolosoli Rebecca Samaria,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,6,Lenyakopiro Charity Pleipa,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,25,7,Hassan Asha Mohamed,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,26,1,Taragon Hellen Chemelil,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,26,2,Gitu Tabitha Waruguru,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,26,3,Barbra Kisuya,Female,,Democratic Action Party-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,26,4,Ann Khakasa Situma,Female,,Forum For Restoration of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,27,1,Serem Naomi Chepkemboi,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,27,2,Kemboi Roda Jelagat,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,15
+county_assembly,gender_top_up,27,3,Rebecca Jerop,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,4,Kiboi Chemtai Nancy,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,5,Hassan Saida Chepkoech,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,6,Aidid Sahra Abdi,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,7,Kebenei Magrinah Chebet,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,8,Chelimo Juliet,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,9,Cherono Caroline,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,27,10,Mercy Jepkurui,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,1,Kiptoo Evalyne Jepchumba,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,2,Cherop Rosa,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,3,Eddah Jebet Rotich,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,4,Kiptoo Peris Jelagat,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,5,Kimoning Tabitha Jepkurui,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,6,Kosgei Sally Jebet,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,7,Koech Jelagat Karen,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,28,8,Kimitto Salina Jemosop,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,1,Chepkemboi Lizah,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,2,Chumba Milka Jerobon,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,3,Lydia Jeptoo,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,4,Jesang Sheila,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,5,Jeptoo Susan,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,6,Magutt Pamelah Jebichiy,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,7,Jebet Joan,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,8,Chepkemoi Stancy,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,9,Chemutai Valentine,Female,,United Democratic Alliance,9,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,29,10,Lidya Matuli,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,1,Kumbelel Juliah,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,2,Kiptui Cynthia Jerotich,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,3,Korir Everlyne Jepkoech,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,4,Jeruto Kiptalla,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,5,Lesaaya Caroline Sumerian,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,6,Cherop Jane Jerutich,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,7,Chirchir Repher Jepkoech,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,8,Kipseba Loice Jepkorir,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,9,Jerotich Sharon Keter,Female,,Kenya African National Union,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,10,Katurkana Miriam,Female,,Kenya African National Union,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,30,11,Linah Chebet,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,31,1,Kihika Caroline Wanjiku,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,31,2,Muriuki Mary Gathoni,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,16
+county_assembly,gender_top_up,32,1,Kagecha Loise Njeri,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,2,Cynthia Mukami,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,3,Mwangi Catherine Wanjeri,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,4,Jebiwot Doreen Korir,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,5,Wambui Zipporah,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,6,Gathere Dorcas Wangui,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,7,Serem Leah Jepkoech,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,8,Mercy Chepkirui Kilel,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,9,Ann Wamaitha,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,10,Kitur Chepkorir Hellen,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,11,Ann Muthoni Gite,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,12,Njoroge Mary Wanjiku,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,13,Irene Jerop Cheboi,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,14,Ann Wanjiru Njaguara,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,15,Bethsheba Kerubo Onkoba,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,32,16,Keziah Akinyi Okumu,Female,,Orange Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,1,Supuko Leah Naikanae,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,2,Liaram Grace Nyamalo Ntutu,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,3,Yenko Margaret Nenkai,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,4,Tompo Angela Pererwan,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,5,Nanana Alice,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,6,Nangeya Caroline,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,7,Kutingala Susana,Female,,United Democratic Alliance,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,8,Maria Kiserian Meriki,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,9,Alice Chepkirui Kering,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,10,Linda Katimwa Ntutu,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,11,Immaculate Pisoi Sonkoi,Female,,Jubilee Party,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,13,Cynthia Sintei Nchoe,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,14,Christine M Lemen,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,15,Lilian Muringo Mbuthia,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,33,16,Mercy Resiato Keiwa,Female,,Chama Cha Mashinani,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,1,Karanja Tabitha Wambui,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,2,Lemarron Ann Ntatai,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,3,Karia Rebecca Naisiae,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,4,Muli Everlyn Payiaton Milia,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,5,Nchari Peninnah Teresi,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,6,Sunte Joyce Yiapaso,Female,,United Democratic Alliance,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,7,Jacinta Mamalai Lepaiton,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,8,Hamida Yare Haji,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,9,Judy Nkaabata Komite,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,10,Mildred Milanoi Risancho,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,11,Carolyne Karuki Ndeti,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,34,12,Grace Nkonene Parantai,Female,,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,35,1,Keino Chepngetich Dorah,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,17
+county_assembly,gender_top_up,35,2,Chepkirui Edinah Tonui,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,3,Beatrice Chepkemoi,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,4,Korir Fancy Chepkorir,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,5,Langat Chepkoech Winny,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,6,Chelangat Monica,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,7,Chebwogen Evaline,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,8,Chepkurui Bavina Chepkurui,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,9,Bett Gladys Chesang,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,10,Chepng’eno Chepng’eno Jesca,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,11,Langat Irine Chebet,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,12,Sirma Lily Chepkemoi,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,35,13,Chepngeno Gabriela,Female,,United Democratic Alliance,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,1,Chelangat Caroline,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,2,Mibei Evaline Chelangat,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,3,Koskei Olivia Cherono,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,4,Catherine Chepngetich,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,5,Cherono Caren,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,6,Chemutai Naomi,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,7,Sang Chebet Evaline,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,8,Manyey Monica Chepngetich,Female,,United Democratic Alliance,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,36,7,Emily Chepkemboi Cheruiyot,Female,,Chama Cha Mashinani,1,nominated,the notice prints no. 7 twice; this is the later row,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,1,Bervelyne Lilian Osiemo,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,2,Zurack Nyongesa,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,3,Jael Omunami Omunyang'oli,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,4,Anne Mulwale Ong'ute,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,5,Beatrice Shikhule,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,6,Joyce Namusai Situma,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,7,Phaustine Werimo,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,8,Angela Nelima Makokha,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,9,Godliver Omondi,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,10,Sylvia Atamba Muteshi,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,11,Sarah Watsula Netia,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,12,Everlyne Were Shitanda,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,13,Isabell Amaiza Mung'asia,Female,,Orange Democratic Movement,13,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,14,Ruth Ombayo,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,15,Doris Atuo Matere,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,16,Niver Oluchiri,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,17,Truphena Asembo,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,18,Mary Victorina Mukalani,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,19,Rosemary Chambula Emonde,Female,,Amani National Congress,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,20,Victoria Zilah Ungai,Female,,Democratic Action Party-Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,21,Doreen Muyonga,Female,,Democratic Action Party-Kenya,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,22,Luseno Mercy Shitsugane,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,23,Daphniey Lihavi Masinza,Female,,United Democratic Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,24,Cynthia Livoli,Female,,Kenya African National Union,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,25,Scholastic Shiraku,Female,,Maendeleo Democratic Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,37,26,Christine Imbosa Mbogua,Female,,United Democratic Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,18
+county_assembly,gender_top_up,38,1,Caroline Alosa Angote,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,2,Janet Avigoke Fundi,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,3,Hellen G. Mwanika,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,4,Truphena Angila Anyolo,Female,,Orange Democratic Movement,4,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,5,Rita Atieno,Female,,Amani National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,6,Gertrude Kagai Lumere,Female,,Amani National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,38,7,Venna Ubagga,Female,,Amani National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,1,Catherine Mating Kituyi,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,2,Dorcas Nakhumicha Ndasaba,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,3,Linda Kharakha Wekesa,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,4,Everlyne Wabwire Anyango,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,5,Metrine Nangila Wilson,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,6,Moureen Khanjila Wafula,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,7,Bridgit Lusike Katasi,Female,,Forum For Restoration of Democracy-Kenya,7,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,8,Florence Theresia Juma,Female,,Democratic Action Party- Kenya,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,9,Metrine Nanjala Nangalama,Female,,Democratic Action Party- Kenya,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,10,Alice Nanyama Kibaba,Female,,Democratic Action Party- Kenya,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,11,Kirui Eunice Yeko,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,12,Rugut Angeline Chelagat,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,39,10,Sifuma Sheila,Female,,United Democratic Alliance,3,nominated,the notice prints no. 10 twice; this is the later row,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,1,Mary B. Ingunyi Odongo,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,2,Judith Mbone Onamu,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,3,Concepta Akoth Omondi,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,4,Angeline Wasike,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,5,Beatrice Akinyi Opwapo,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,6,Hellen Achieng Odwuor,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,7,Judith Odeda,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,8,Irene Victoria Eduwa,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,9,Rose Amoit,Female,,Democratic Action Party- Kenya,2,nominated,seat filled by Gazette Notice 11259 (was: Not allocated conflicting IDRM orders),iebc-2022-nominated-county-assemblies-addendum,10712,19
+county_assembly,gender_top_up,40,10,Rachael Joy Wanga,Female,,Democratic Action Party- Kenya,2,nominated,seat filled by Gazette Notice 11259 (was: Not allocated conflicting IDRM orders),iebc-2022-nominated-county-assemblies-addendum,10712,19
+county_assembly,gender_top_up,40,11,Monica Mung'ala Apio,Female,,Movement For Democracy and Growth,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,12,Moureen Achieng Ochieng,Female,,Movement For Democracy and Growth,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,13,Mercy Saraphine Wanyonyi,Female,,National Reconstruction Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,40,14,Wanyamah Juliane Nafula,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,1,Emily Agnes Awitta,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,2,Wilfrida Ogundha Arunda,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,3,Onyango Rose Awino Rabinya,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,4,Dorah Abonyo Ochieng,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,5,Julie Akinyi Okelo,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,6,Cynthia Akinyi Onyango,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,7,Alice Achieng Odhiambo,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,41,8,Lorna Achieng Ochieng Adida,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,19
+county_assembly,gender_top_up,42,1,Alice Wajewa Odek,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,2,Nancy Vivienne Matara,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,3,Emily Anyango Oginga,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,4,Carolyne Lawino Opar,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,5,Henrietta Atieno Bodo,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,6,Eunice Atieno Alandoh,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,7,Mickey Awuor Ochieng,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,42,8,Anne Atieno Ocholla,Female,,Orange Democratic Movement,8,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,1,Wilikester Aketch Andhu,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,2,Florence Ouma,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,3,Milcah Adoyo Achieng,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,4,Pamela Akinyi Okoth,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,5,Nancy Anyango Orina,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,6,Caroline Atieno Odundo,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,7,Otieno Evalyne Achieng,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,8,Margaret Akinyi Oweje,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,9,Jessica Achieng Otieno,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,43,10,Yvonne Atieno Abonyo,Female,,Orange Democratic Movement,10,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,1,Elizabeth Ochaye,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,2,Clarice Oyoo,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,3,Beatrice Adhiambo Odhiambo,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,4,Rose Achieng Aoro,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,5,Beatrice Anyango Okumu,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,6,Jane Ngoli,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,7,Derine Dande Indah,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,8,Ruth Atieno Onyango,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,9,Caroline Akinyi Okere,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,10,Phelister Atieno Makabongo,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,11,Alice Achieng Amolo,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,12,Anjilina Adhiambo Opiyo,Female,,Orange Democratic Movement,12,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,13,Ghati Lydiah Gimonge,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,14,Chagoche Matinde,Female,,Progressive Party of Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,44,15,Stela Akinyi K Ombonya,Female,,United Party Of Independent Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,1,Lilian Nyakerario Omundi,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,2,Gaudence Moraa Omariba,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,3,Mariam Musa Egge,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,4,Everlyne Moraa Mogire,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,5,Vanice Moraa Nyambane,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,6,Gaudencia Sigara Nyanganga,Female,,Orange Democratic Movement,6,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,7,Lillian Anyango Gor,Female,,Kenya National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,8,Halima Hussein Kahiya,Female,,Kenya National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,9,Grace Bosibori Ongwae,Female,,Kenya National Congress,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,10,Nyabuto Dolifine Bwaki,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,11,Nyabuto Edinah Kwamboka,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,20
+county_assembly,gender_top_up,45,12,Mose Celistine Bonareri,Female,,United Democratic Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,13,Ruth Nyagechanga,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,14,Clare Moraa Obino,Female,,Jubilee Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,15,Fartuna Ibrahim Alio,Female,,Kenya Social Congress,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,16,Brendah Kerubo Kengere,Female,,Kenya Social Congress,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,17,Isabellah Nyaboke Oigara,Female,,Peoples Democratic Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,18,Karen Nyamoita Magara,Female,,Peoples Democratic Party,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,19,Bethsheba Sanaya,Female,,United Progressive Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,20,Damaris Nyanchoka,Female,,United Progressive Alliance,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,21,Giteya Bosibori Brenda,Female,,Maendeleo Chap Chap Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,45,22,Rabera Oteyo,Female,,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,1,Ednah Moraa Obara,Female,,United Progressive Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,2,Beatrice Kerubo Onyancha,Female,,United Progressive Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,3,Jeria Kerubo Nyakangi,Female,,United Progressive Alliance,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,4,Josephine Atunga,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,5,Jenrose Nafula Nyakundi,Female,,Orange Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,6,Lydia Nyaboke Mosiere,Female,,Forum For Restoration Of Democracy-Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,7,Dolphine Nyangara,Female,,Jubilee Party,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,8,Priscillah Nyatichi Mokora,Female,,Progressive Party Of Kenya,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,9,Nyamanga Doris Magoma,Female,,United Democratic Alliance,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,10,Zipporah Kerubo Matundura,Female,,Wiper Democratic Movement,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,46,11,Martha Kembo Marwa,Female,,Amani National Congress,1,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,1,Benter Juma Obiero,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,2,Joyce Jamosa Lugonzo,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,3,Hannah Wanjiru Muriuki,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,4,Hellen Awuor Okello,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,5,Emmy Khatemeshi Isalambo,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,6,Emily Oduor,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,7,Malyun Ali Abdi,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,8,Ami Peres Auma Ambala,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,9,Naomi Kerubo Bosire,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,10,Catherine Okoth,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,11,Perpetua Mponjiwa,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,12,Fatuma Abdiwahid Abey,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,13,Fathiya Abdilahi Mohamed,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,14,Lily Akoth Kidenda,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,15,Agnes Wambui Njeri,Female,,Orange Democratic Movement,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,16,Njathi Ciciliah Wairimu,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,17,Virginia Waitherero,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,18,Mwangangi Diana Katile,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,19,Mwangi Joy Muthoni,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,20,Muthoni Agnes Njeri,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,21,Mwaura Nancy Nyambura,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,21,Maina Rachel Wanjiru,Female,,United Democratic Alliance,15,nominated,the notice prints no. 21 twice; this is the later row,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,22,Mungai Grace Kaheti,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,23,Otieno Lydia Akoth,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,24,Kamau Joyce Muthoni,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,25,Beatrice Wandai Khungwa,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,26,Doreen Mugambi,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,27,Kanyi Jane Waruguru,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,21
+county_assembly,gender_top_up,47,28,Omuro Kame Adano,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,29,Tricer Jeptoo Ayabei,Female,,United Democratic Alliance,15,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,31,Jane Wanjiru,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,32,Asli Muhamud Mohamed,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,33,Mary Wanjiru Kariuki,Female,,Jubilee Party,3,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,34,Jane Muasya,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
+county_assembly,gender_top_up,47,35,Jane Musangi Muthembwa,Female,,Wiper Democratic Movement,2,nominated,,iebc-2022-nominated-county-assemblies-gazette,10712,22
