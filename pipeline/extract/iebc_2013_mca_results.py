@@ -23,6 +23,8 @@ PDF = ROOT / "raw" / "iebc-2013-election-data.pdf"
 BRONZE = ROOT / "data" / "bronze"
 
 ANCHOR = re.compile(r"^\s*(\d{2,3})\s+(\D+?)\s+(\d{3})\s+(\D+?)\s+(\d{4})(?=\s)(.*)$")
+# Bulla Mpya, a part of Mandera town, is printed beside the Township ward name
+EXTRA_PLACE_WORDS = {"BULLA", "MPYA"}
 NUM = re.compile(r"^\d{1,3}(?:,\d{3})*$")
 
 
@@ -157,6 +159,73 @@ def main() -> int:
                     break
         rows.append({"county_code": int(m.group(1)), "constituency_code": int(m.group(3)), "ward_code": code,
                      "no": no, "name": " ".join(name), "party": " ".join(party), "votes": votes, "page": pno})
+    # The ward name and the running number are printed in the name column on some pages, and a ward name that wraps
+    # onto the next line ("Matopeni/Spring" on the row, "Valley" below) lands in every candidate's name. Bare numbers
+    # are removed from names. A word is removed when every candidate of the ward carries it and it is either close to a
+    # word of a ward or constituency name in the county (the PDF spells some differently, or prints a neighbour's
+    # name) or printed right before a running number in some candidate's name. Shared personal names stay.
+    from difflib import SequenceMatcher
+    place_words = {}
+    with open(BRONZE / "iebc_2022_register_ward.csv", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            words = re.findall(r"[A-Z]+", (r["ward_name"] + " " + r["constituency_name"]).upper())
+            joined = re.sub(r"[^A-Z]", "", r["ward_name"].upper())
+            place_words.setdefault(int(r["county_code"]), set()).update(words + [joined])
+    def is_place(word, county):
+        w = re.sub(r"[^A-Z]", "", word.upper())
+        if not w:
+            return True
+        return any(w == p or len(w) >= 4 and SequenceMatcher(None, w, p).ratio() >= 0.8 or len(w) >= 6 and w in p
+                   for p in place_words.get(county, ()))
+    by_ward = {}
+    for r in rows:
+        by_ward.setdefault(r["ward_code"], []).append(r)
+    stripped = 0
+    for code, rs in by_ward.items():
+        toks = [r["name"].split() for r in rs]
+        before_num = {t[i].upper() for t in toks for i in range(len(t) - 1) if re.fullmatch(r"\d{1,2}", t[i + 1])}
+        common = set(w.upper() for w in toks[0]).intersection(*({w.upper() for w in t} for t in toks[1:])) if len(rs) > 1 else set()
+        drop = {w for w in common if w in before_num or is_place(w, rs[0]["county_code"]) or w in EXTRA_PLACE_WORDS}
+        grew = True
+        while grew:                                     # a shared word printed next to a removed word in every name
+            grew = False
+            for w in common - drop:
+                if all(any(t[i].upper() == w and ((i > 0 and t[i - 1].upper() in drop) or (i + 1 < len(t) and t[i + 1].upper() in drop))
+                           for i in range(len(t))) for t in toks):
+                    drop.add(w)
+                    grew = True
+        for r, t in zip(rs, toks):
+            kept = [w for w in t if w.upper() not in drop and not re.fullmatch(r"\d{1,3}", w)
+                    and not ("/" in w and is_place(w, rs[0]["county_code"]))]
+            if len(kept) > 2 and kept[1] == "/" and is_place(kept[0], rs[0]["county_code"]):
+                kept = kept[2:]                         # the end of a wrapped ward name, "North /"
+            if kept != t:
+                stripped += 1
+                r["name"] = " ".join(kept)
+    print(f"ward names or running numbers removed from {stripped} candidate names")
+    # On a few Nairobi pages the name is printed inside the party column ("PAUL GRAND NATIONAL WACHIRA UNION PARTY
+    # KARIUKI"). Where the name column is empty, the longest party name printed elsewhere in the section whose words
+    # appear in order in that text is the party, and the remaining words are the name.
+    parties = sorted({r["party"] for r in rows if r["name"] and r["party"]}, key=lambda x: -len(x.split()))
+    def split_party(text):
+        t = text.split()
+        for party in parties:
+            pw, i, used = party.split(), 0, []
+            for j, w in enumerate(t):
+                if i < len(pw) and w == pw[i]:
+                    used.append(j)
+                    i += 1
+            if i == len(pw) and len(t) > len(pw):
+                return party, " ".join(w for j, w in enumerate(t) if j not in used)
+        return None
+    moved = 0
+    for r in rows:
+        if not r["name"] and r["party"] and not r["party"].startswith("UNOPPOSED"):
+            got = split_party(r["party"])
+            if got:
+                r["party"], r["name"] = got
+                moved += 1
+    print(f"names taken out of the party column in {moved} rows")
     for name, data in (("iebc_2013_mca_results.csv", rows), ("iebc_2013_mca_ward_totals.csv", totals)):
         with open(BRONZE / name, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(data[0]))

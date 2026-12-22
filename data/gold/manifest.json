@@ -154,7 +154,7 @@
     "source_page",
     "quality_flags"
    ],
-   "csv_sha256": "6954c6995e38cba9abed19f2316f1005dfaf53510dc71cef9adcb13b0abf6d82"
+   "csv_sha256": "e522a9095d218cbdc96e3d820e25b9f57593060665ca78a6bae56ca9a19fd951"
   },
   "result_units": {
    "description": "One row per unit per office per election: totals and whether the source adds up.",
@@ -200,7 +200,7 @@
     "quality_flags",
     "winner_in_results_table"
    ],
-   "csv_sha256": "8e51d84d33aabb4b6eefd41de4d55e050f99b4937d4b697e868c6bff97650ac4"
+   "csv_sha256": "0a594b0290f85739eea9c79e5219127cb5f43bff8167e1d2a8617b023ec0acd7"
   },
   "national_president": {
    "description": "National presidential results, 1992 to 2022, each with the basis of the figure.",
@@ -249,7 +249,7 @@
   },
   "quality_flags": {
    "description": "Every known defect in the sources and every cleaning step, one row each.",
-   "rows": 1475,
+   "rows": 1451,
    "columns": [
     "table",
     "election_id",
@@ -258,7 +258,7 @@
     "handling",
     "source_id"
    ],
-   "csv_sha256": "3150edb9c5f6e2508ea917436fe48d6db1989b449fd5a89f609e30f27b2df53b"
+   "csv_sha256": "5acbd7fded5e1f269f7c98b8a647def935a9168ec84d08d34cb9f3da62446061"
   }
  }
 }

@@ -4,6 +4,14 @@ Every change to a published figure is listed here, newest first. This file will 
 
 ## Unreleased
 
+- Cleaned 2013 MCA candidate names (section 11). On some pages the ward name and the running number are printed in
+  the name column, so names read "Gangoni 01 Albert Kiraga Hare" or "Valley Abdi Ibrahim Hassan" (the end of
+  "Matopeni/Spring Valley"). A word is now removed only when every candidate of the ward carries it and it matches a
+  ward or constituency name in the county, or stands before a running number; bare numbers are removed. On four
+  Nairobi pages (Embakasi wards) the names were printed inside the party column; they are now separated using the
+  party names printed elsewhere in the section. 388 candidate names and 35 party entries changed, and 7 gazetted winner names; no vote
+  figure changed. The gazetted winner now matches the results leader in 1,386 of 1,422 wards (previously 1,379 of
+  1,419).
 - Corrected 2017 governor, senator, woman rep and MP candidate names. The extractor gave every wrapped name line to
   the row below it, so a name could lose its last part and the next candidate could gain it ("Migudo Peter Nyong'o"
   for Peter Anyang' Nyong'o; "Omar Hassan Ali Joho" for Hassan Ali Joho). Each wrapped line now goes to its own row,

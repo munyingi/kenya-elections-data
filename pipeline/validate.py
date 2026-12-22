@@ -365,13 +365,13 @@ def _():
     return ok, f"{len(r)} candidates, {r.ward_code.nunique()} wards; {st}"
 
 
-@check("MCAs 2013", "The gazetted winner is the results table's leader in 1,379 of 1,419 wards; the other 40 are listed in quality flags")
+@check("MCAs 2013", "The gazetted winner is the results table's leader in 1,386 of 1,422 wards; the other 36 are listed in quality flags")
 def _():
     w = g("winners")
     w = w[(w.election_id == "2013-03-04-general") & (w.office == "mca")]
     both = int(w.winner_in_results_table.notna().sum())
     differ = int(w.quality_flags.fillna("").str.contains("most votes went to").sum())
-    return (both, differ) == (1419, 40), f"{both} wards with a leader in the results table; {differ} name someone else"
+    return (both, differ) == (1422, 36), f"{both} wards with a leader in the results table; {differ} name someone else"
 
 
 @check("Nominated 2022", "Party lists: 12 National Assembly, 20 Senate (16 women, 2 youth, 2 disability), 726 county assembly "
