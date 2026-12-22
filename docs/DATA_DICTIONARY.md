@@ -252,7 +252,7 @@ The party-label cleaning rules: every printed label that was changed, and what i
 
 ## quality_flags
 
-Every known defect in the sources and every cleaning step, one row each. 1,475 rows.
+Every known defect in the sources and every cleaning step, one row each. 1,451 rows.
 
 | Column | Meaning |
 |---|---|
